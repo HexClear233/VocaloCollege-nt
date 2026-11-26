@@ -101,16 +101,16 @@ section('Works library - structure');
   `, 'works.html');
 
   ok(!r.__error, 'loads without error' + (r.__error ? ' -> ' + String(r.__error).slice(0, 160) : ''));
-  ok(r.initial === 155, 'initial render 155 works (got ' + r.initial + ')');
+  ok(r.initial === 375, 'initial render 375 works (got ' + r.initial + ')');
   ok(r.hasSearch, 'search box present');
   ok(r.facets === 7, '7 facet groups (got ' + r.facets + ')');
   ok(r.types === 5, '5 type options (OC/RT/VC/IC/DW) (got ' + r.types + ')');
   ok(r.editions === 6, '6 edition options (got ' + r.editions + ')');
   ok(r.vocals === 33, '33 vocal options (got ' + r.vocals + ')');
-  ok(r.schools === 57, '57 school options (got ' + r.schools + ')');
-  ok(r.clubs === 64, '64 club options (got ' + r.clubs + ')');
+  ok(r.schools === 96, '96 school options (got ' + r.schools + ')');
+  ok(r.clubs === 103, '103 club options (got ' + r.clubs + ')');
   ok(r.sortOptions === 4, '4 sort options (got ' + r.sortOptions + ')');
-  ok(/155/.test(r.count), 'count text has 155 ("' + r.count.trim() + '")');
+  ok(/375/.test(r.count), 'count text has 375 ("' + r.count.trim() + '")');
 }
 
 // ============================================================ 2. filter/search
@@ -122,14 +122,14 @@ section('Works library - filter and search');
     ['works.html?types=VC', 47, 'type=VC'],
     ['works.html?types=IC', 5, 'type=IC'],
     ['works.html?editions=2024', 10, 'edition=2024'],
-    ['works.html?editions=2026-vol2', 33, 'edition=2026-vol2'],
+    ['works.html?editions=2026-vol2', 144, 'edition=2026-vol2'],
     ['works.html?sp=1', 4, 'SP only'],
     ['works.html?onair=1', 77, 'on-air only'],
     ['works.html?q=' + encodeURIComponent('烟花说'), 1, 'search title'],
     ['works.html?q=' + encodeURIComponent('南京邮电'), 2, 'search school'],
     ['works.html?q=' + encodeURIComponent('柒世纪'), 2, 'search club'],
     ['works.html?q=' + encodeURIComponent('4000光年'), 1, 'search producer'],
-    ['works.html?q=' + encodeURIComponent('初音未来'), 11, 'search vocal'],
+    ['works.html?q=' + encodeURIComponent('初音未来'), 12, 'search vocal'],
     ['works.html?q=BV1jvVf6hEia', 1, 'search BV full'],
     ['works.html?q=BV1jvVf6h', 1, 'search BV prefix'],
     ['works.html?types=OC&editions=2026-vol2', 9, 'combined OC + 2026-vol2']
@@ -147,8 +147,8 @@ section('Works library - filter and search');
 section('Archives - list and detail');
 {
   const kinds = [
-    ['schools', 'school', 57, 'school-sysu', '中山大学'],
-    ['clubs', 'club', 64, 'club-sysu-zhongshu', '中术大学'],
+    ['schools', 'school', 96, 'school-sysu', '中山大学'],
+    ['clubs', 'club', 103, 'club-sysu-zhongshu', '中术大学'],
     ['vocals', 'vocal', 33, 'vocal-miku', '初音未来']
   ];
 
@@ -263,8 +263,8 @@ section('Files and data integrity');
   const nSchool = fs.readdirSync(path.join(SITE, 'schools')).filter(f => f.endsWith('.html')).length;
   const nClub = fs.readdirSync(path.join(SITE, 'clubs')).filter(f => f.endsWith('.html')).length;
   const nVocal = fs.readdirSync(path.join(SITE, 'vocals')).filter(f => f.endsWith('.html')).length;
-  ok(nSchool === 58, 'schools/ has 58 pages (got ' + nSchool + ')');
-  ok(nClub === 65, 'clubs/ has 65 pages (got ' + nClub + ')');
+  ok(nSchool === 97, 'schools/ has 97 pages (got ' + nSchool + ')');
+  ok(nClub === 104, 'clubs/ has 104 pages (got ' + nClub + ')');
   ok(nVocal === 34, 'vocals/ has 34 pages (got ' + nVocal + ')');
 }
 

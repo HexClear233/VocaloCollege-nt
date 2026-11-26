@@ -19,7 +19,7 @@
     "collect_window": {
       "start": "2026-07-01T00:00:00+08:00",
       "end": "2026-10-01T00:00:00+08:00",
-      "raw": "2026-07-01 0:00 ~ 2026-10-01 0:00",
+      "raw": "2026-07-01 00:00:00 至 2026-10-01 00:00:00",
       "kind": "range"
     },
     "video": {
@@ -88,23 +88,13 @@
         "kind": "page_note",
         "title": null,
         "decided_by": "encoder",
-        "text": "本期为首次大批量收录 DW（衍生创作）的期数。依栏目方 2026-09-28 审定，DW 在网站上予以展示，以粗略条目形式呈现，不与 OC/RT/VC/IC 同级。",
-        "_src": {
-          "file": "2026-3/resource.csv"
-        }
-      },
-      {
-        "id": "note-2026-vol3-02",
-        "kind": "page_note",
-        "title": null,
-        "decided_by": "encoder",
         "text": "本期出现虚拟歌手 + 真人乐队的组合形式（《光与影的对白》，第九卦限乐队为洛天依伴奏）。",
         "_src": {
           "file": "src/constants_2026-3.ts"
         }
       },
       {
-        "id": "note-2026-vol3-03",
+        "id": "note-2026-vol3-02",
         "kind": "page_note",
         "title": null,
         "decided_by": "encoder",
@@ -114,21 +104,21 @@
         }
       },
       {
-        "id": "note-2026-vol3-04",
+        "id": "note-2026-vol3-03",
         "kind": "page_note",
         "title": null,
         "decided_by": "encoder",
-        "text": "受收录时间范围较短影响，本期投稿量明显少于秋冬季刊与春季刊。本期共调查社团 419 个、视频 424 件。",
+        "text": "受收录时间范围较短影响，本期投稿量明显少于秋冬季刊与春季刊。",
         "_src": {
           "file": "src/constants_2026-3.ts"
         }
       },
       {
-        "id": "note-2026-vol3-05",
+        "id": "note-2026-vol3-04",
         "kind": "page_note",
         "title": null,
         "decided_by": "encoder",
-        "text": "《千里邀月》参考的是真人本家（泠鸢yousa 等），但原曲存在虚拟歌手本家，依步骤 6 蓝本校验判定合规，故收录。",
+        "text": "《千里邀月》参考的是真人本家（泠鸢yousa 等），但原曲存在虚拟歌手本家，依校验判定合规，故收录。",
         "_src": {
           "file": "src/constants_2026-3.ts"
         }
@@ -1116,12 +1106,6 @@
           "people": [
             "MeRC4urY0",
             "lyf"
-          ]
-        },
-        {
-          "role": "策划",
-          "people": [
-            "ilem十二周年投稿庆典"
           ]
         }
       ],

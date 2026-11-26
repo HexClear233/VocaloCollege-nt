@@ -1,7 +1,7 @@
 {
   "schema": "vocalocollege/statistics/1.0",
-  "generated_at": "2026-10-02T10:32:16+08:00",
-  "generated_date": "2026-10-02",
+  "generated_at": "2026-11-26T21:02:00+08:00",
+  "generated_date": "2026-11-26",
   "source": "data/*.json",
   "note": "本文件由 scripts/build_statistics.js 自动生成，请勿手工编辑。",
   "policy": {
@@ -12,35 +12,35 @@
     "statement": "数据用于描述收录情况，不用于评价作品质量。平台指标（播放/点赞等）另存 bilibili_stats.json，本站不展示、不聚合。bySchool / byClub 按名称排序，按作品数的院校与社团排行已按要求移除。"
   },
   "overview": {
-    "works": 155,
+    "works": 375,
     "editions": 6,
-    "schools": 57,
-    "clubs": 64,
+    "schools": 96,
+    "clubs": 103,
     "vocals": 33,
     "engines": 6,
     "OC": 44,
     "RT": 26,
     "VC": 47,
     "IC": 5,
-    "DW": 33,
+    "DW": 253,
     "typeUnknown": 0,
     "sp": 4,
     "onAir": 77,
-    "listedOnly": 78,
+    "listedOnly": 298,
     "collaborations": 8,
     "crossSchoolWorks": 8,
     "multiClubWorks": 9
   },
   "coverage": {
-    "worksTotal": 155,
-    "worksTyped": 155,
+    "worksTotal": 375,
+    "worksTyped": 375,
     "worksUntyped": 0,
     "typeCoverage": 1,
-    "withPublishedAt": 155,
+    "withPublishedAt": 375,
     "withCover": 108,
-    "withStaff": 98,
-    "withSchool": 148,
-    "withClub": 146,
+    "withStaff": 99,
+    "withSchool": 318,
+    "withClub": 316,
     "withVocal": 69,
     "withChart": 13,
     "spWithNote": 4,
@@ -51,9 +51,9 @@
     "RT": 26,
     "VC": 47,
     "IC": 5,
-    "DW": 33,
+    "DW": 253,
     "unknown": 0,
-    "total": 155
+    "total": 375
   },
   "byYear": [
     {
@@ -142,29 +142,29 @@
     },
     {
       "year": 2025,
-      "total": 37,
+      "total": 125,
       "OC": 15,
       "RT": 9,
       "VC": 11,
       "IC": 2,
-      "DW": 0,
+      "DW": 88,
       "unknown": 0,
-      "schools": 20,
-      "clubs": 22,
+      "schools": 43,
+      "clubs": 47,
       "vocals": 14,
       "sp": 1
     },
     {
       "year": 2026,
-      "total": 95,
+      "total": 227,
       "OC": 18,
       "RT": 10,
       "VC": 31,
       "IC": 3,
-      "DW": 33,
+      "DW": 165,
       "unknown": 0,
-      "schools": 38,
-      "clubs": 41,
+      "schools": 72,
+      "clubs": 75,
       "vocals": 23,
       "sp": 3
     }
@@ -225,15 +225,15 @@
       "label": "2025 高校术力口之声 Vol.2",
       "year": 2025,
       "volume": 2,
-      "works": 20,
+      "works": 74,
       "OC": 7,
       "RT": 6,
       "VC": 5,
       "IC": 2,
-      "DW": 0,
+      "DW": 54,
       "unknown": 0,
-      "schools": 8,
-      "clubs": 9,
+      "schools": 28,
+      "clubs": 30,
       "vocals": 11,
       "sp": 1,
       "onAir": 7,
@@ -250,15 +250,15 @@
       "label": "2026 高校术力口之声 Vol.1",
       "year": 2026,
       "volume": 1,
-      "works": 23,
+      "works": 78,
       "OC": 8,
       "RT": 5,
       "VC": 10,
       "IC": 0,
-      "DW": 0,
+      "DW": 55,
       "unknown": 0,
-      "schools": 11,
-      "clubs": 12,
+      "schools": 35,
+      "clubs": 36,
       "vocals": 11,
       "sp": 1,
       "onAir": 10,
@@ -275,15 +275,15 @@
       "label": "2026 高校术力口之声 Vol.2",
       "year": 2026,
       "volume": 2,
-      "works": 33,
+      "works": 144,
       "OC": 9,
       "RT": 4,
       "VC": 18,
       "IC": 2,
-      "DW": 0,
+      "DW": 111,
       "unknown": 0,
-      "schools": 22,
-      "clubs": 22,
+      "schools": 53,
+      "clubs": 53,
       "vocals": 16,
       "sp": 1,
       "onAir": 18,
@@ -315,7 +315,7 @@
       "collect_window": {
         "start": "2026-07-01T00:00:00+08:00",
         "end": "2026-10-01T00:00:00+08:00",
-        "raw": "2026-07-01 0:00 ~ 2026-10-01 0:00",
+        "raw": "2026-07-01 00:00:00 至 2026-10-01 00:00:00",
         "kind": "range"
       },
       "video_status": "available"
@@ -920,34 +920,54 @@
     {
       "id": "school-csv-102",
       "name": "安徽大学",
-      "works": 2,
+      "works": 4,
       "OC": 0,
       "RT": 0,
       "VC": 0,
       "IC": 0,
-      "DW": 2,
+      "DW": 4,
       "clubs": 1,
       "vocals": 0,
-      "firstYear": 2026,
+      "firstYear": 2025,
       "editionIds": [
+        "2026-vol1",
         "2026-vol3"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-341",
+      "name": "安徽农业大学",
+      "works": 5,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 5,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol2"
       ],
       "ambiguity": null
     },
     {
       "id": "school-pku",
       "name": "北京大学",
-      "works": 2,
+      "works": 3,
       "OC": 1,
       "RT": 0,
       "VC": 1,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "clubs": 1,
       "vocals": 2,
       "firstYear": 2023,
       "editionIds": [
         "2025-vol1",
+        "2026-vol1",
         "2026-vol2"
       ],
       "ambiguity": null
@@ -1007,21 +1027,92 @@
     {
       "id": "school-bjtu",
       "name": "北京交通大学",
-      "works": 8,
+      "works": 12,
       "OC": 5,
       "RT": 0,
       "VC": 0,
       "IC": 0,
-      "DW": 3,
+      "DW": 7,
       "clubs": 1,
       "vocals": 5,
       "firstYear": 2021,
       "editionIds": [
         "2024",
         "2025-vol1",
+        "2025-vol2",
         "2026-vol1",
         "2026-vol2",
         "2026-vol3"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-127",
+      "name": "北京科技大学",
+      "works": 3,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 3,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol1"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-048",
+      "name": "北京林业大学",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-257",
+      "name": "北京师范大学",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol1",
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-263",
+      "name": "北京体育大学",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2"
       ],
       "ambiguity": null
     },
@@ -1045,16 +1136,17 @@
     {
       "id": "school-csv-125",
       "name": "成都理工大学",
-      "works": 1,
+      "works": 3,
       "OC": 0,
       "RT": 0,
       "VC": 1,
       "IC": 0,
-      "DW": 0,
+      "DW": 2,
       "clubs": 1,
       "vocals": 0,
       "firstYear": 2026,
       "editionIds": [
+        "2026-vol1",
         "2026-vol3"
       ],
       "ambiguity": null
@@ -1062,16 +1154,17 @@
     {
       "id": "school-dlmu",
       "name": "大连海事大学",
-      "works": 1,
+      "works": 3,
       "OC": 0,
       "RT": 0,
       "VC": 1,
       "IC": 0,
-      "DW": 0,
+      "DW": 2,
       "clubs": 1,
       "vocals": 0,
       "firstYear": 2025,
       "editionIds": [
+        "2025-vol2",
         "2026-vol1"
       ],
       "ambiguity": null
@@ -1079,16 +1172,17 @@
     {
       "id": "school-csv-343",
       "name": "电子科技大学",
-      "works": 3,
+      "works": 7,
       "OC": 0,
       "RT": 0,
       "VC": 0,
       "IC": 0,
-      "DW": 3,
+      "DW": 7,
       "clubs": 1,
       "vocals": 0,
-      "firstYear": 2026,
+      "firstYear": 2025,
       "editionIds": [
+        "2025-vol2",
         "2026-vol3"
       ],
       "ambiguity": null
@@ -1111,14 +1205,32 @@
       "ambiguity": null
     },
     {
+      "id": "school-csv-226",
+      "name": "东南大学",
+      "works": 3,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 3,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol1",
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
       "id": "school-fjnu",
       "name": "福建师范大学",
-      "works": 2,
+      "works": 3,
       "OC": 0,
       "RT": 0,
       "VC": 2,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "clubs": 1,
       "vocals": 0,
       "firstYear": 2026,
@@ -1128,14 +1240,33 @@
       "ambiguity": null
     },
     {
+      "id": "school-csv-302",
+      "name": "福州大学",
+      "works": 6,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 6,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol1",
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
       "id": "school-fudan",
       "name": "复旦大学",
-      "works": 9,
+      "works": 10,
       "OC": 2,
       "RT": 7,
       "VC": 0,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "clubs": 8,
       "vocals": 18,
       "firstYear": 2026,
@@ -1146,8 +1277,25 @@
       "ambiguity": null
     },
     {
-      "id": "school-csv-310",
-      "name": "河南中医药大学",
+      "id": "school-csv-276",
+      "name": "广东工贸职业技术学院",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-394",
+      "name": "广东海洋大学",
       "works": 1,
       "OC": 0,
       "RT": 0,
@@ -1158,7 +1306,181 @@
       "vocals": 0,
       "firstYear": 2026,
       "editionIds": [
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-116",
+      "name": "广东科学技术职业学院",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol1"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-198",
+      "name": "桂林旅游学院",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-160",
+      "name": "杭州职业技术学院",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2026-vol1"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-228",
+      "name": "河北大学",
+      "works": 3,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 3,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-273",
+      "name": "河海大学",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-310",
+      "name": "河南中医药大学",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2",
         "2026-vol3"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-207",
+      "name": "河源职业技术学院",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-262",
+      "name": "湖北师范大学",
+      "works": 3,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 3,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol1"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-027",
+      "name": "湖北中医药大学",
+      "works": 5,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 5,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-137",
+      "name": "湖南大学",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2"
       ],
       "ambiguity": null
     },
@@ -1180,6 +1502,23 @@
       "ambiguity": null
     },
     {
+      "id": "school-csv-288",
+      "name": "湖南工业职业技术学院",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
       "id": "school-ncepu-bd",
       "name": "华北电力大学（保定）",
       "works": 1,
@@ -1193,6 +1532,41 @@
       "firstYear": 2024,
       "editionIds": [
         "2025-vol1"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-015",
+      "name": "华东师范大学",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol1",
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-231",
+      "name": "华东政法大学",
+      "works": 8,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 8,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
       ],
       "ambiguity": null
     },
@@ -1216,6 +1590,43 @@
     {
       "id": "school-csv-135",
       "name": "华南师范大学",
+      "works": 5,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 5,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2",
+        "2026-vol3"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-hust",
+      "name": "华中科技大学",
+      "works": 3,
+      "OC": 0,
+      "RT": 0,
+      "VC": 2,
+      "IC": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol1",
+        "2025-vol2",
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-037",
+      "name": "华中农业大学",
       "works": 1,
       "OC": 0,
       "RT": 0,
@@ -1226,24 +1637,6 @@
       "vocals": 0,
       "firstYear": 2026,
       "editionIds": [
-        "2026-vol3"
-      ],
-      "ambiguity": null
-    },
-    {
-      "id": "school-hust",
-      "name": "华中科技大学",
-      "works": 2,
-      "OC": 0,
-      "RT": 0,
-      "VC": 2,
-      "IC": 0,
-      "DW": 0,
-      "clubs": 1,
-      "vocals": 0,
-      "firstYear": 2025,
-      "editionIds": [
-        "2025-vol1",
         "2026-vol2"
       ],
       "ambiguity": null
@@ -1251,12 +1644,12 @@
     {
       "id": "school-jlu",
       "name": "吉林大学",
-      "works": 15,
+      "works": 16,
       "OC": 1,
       "RT": 1,
       "VC": 13,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "clubs": 3,
       "vocals": 7,
       "firstYear": 2024,
@@ -1269,6 +1662,41 @@
         "2026-vol3"
       ],
       "ambiguity": "unknown"
+    },
+    {
+      "id": "school-csv-319",
+      "name": "吉林动画学院",
+      "works": 5,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 5,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol1"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-006",
+      "name": "江南大学",
+      "works": 3,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 3,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "ambiguity": null
     },
     {
       "id": "school-ldu",
@@ -1307,16 +1735,17 @@
     {
       "id": "school-njit",
       "name": "南京工程学院",
-      "works": 2,
+      "works": 5,
       "OC": 0,
       "RT": 0,
       "VC": 0,
       "IC": 1,
-      "DW": 1,
+      "DW": 4,
       "clubs": 1,
       "vocals": 0,
-      "firstYear": 2026,
+      "firstYear": 2025,
       "editionIds": [
+        "2026-vol1",
         "2026-vol2",
         "2026-vol3"
       ],
@@ -1336,6 +1765,23 @@
       "firstYear": 2024,
       "editionIds": [
         "2025-vol1"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-384",
+      "name": "南京师范大学",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2026-vol1"
       ],
       "ambiguity": null
     },
@@ -1376,12 +1822,12 @@
     {
       "id": "school-nankai",
       "name": "南开大学",
-      "works": 13,
+      "works": 14,
       "OC": 5,
       "RT": 7,
       "VC": 1,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "clubs": 9,
       "vocals": 18,
       "firstYear": 2024,
@@ -1395,26 +1841,25 @@
       "ambiguity": null
     },
     {
-      "id": "school-tsinghua",
-      "name": "清华大学",
-      "works": 2,
-      "OC": 2,
+      "id": "school-csv-140",
+      "name": "宁波大学",
+      "works": 1,
+      "OC": 0,
       "RT": 0,
       "VC": 0,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "clubs": 1,
-      "vocals": 2,
-      "firstYear": 2015,
+      "vocals": 0,
+      "firstYear": 2025,
       "editionIds": [
-        "2024",
-        "2025-vol1"
+        "2026-vol1"
       ],
       "ambiguity": null
     },
     {
-      "id": "school-csv-337",
-      "name": "山东财经大学",
+      "id": "school-csv-076",
+      "name": "青岛理工大学",
       "works": 1,
       "OC": 0,
       "RT": 0,
@@ -1425,6 +1870,43 @@
       "vocals": 0,
       "firstYear": 2026,
       "editionIds": [
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-tsinghua",
+      "name": "清华大学",
+      "works": 4,
+      "OC": 2,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "clubs": 1,
+      "vocals": 2,
+      "firstYear": 2015,
+      "editionIds": [
+        "2024",
+        "2025-vol1",
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-337",
+      "name": "山东财经大学",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol1",
         "2026-vol3"
       ],
       "ambiguity": null
@@ -1432,20 +1914,73 @@
     {
       "id": "school-sdu",
       "name": "山东大学",
-      "works": 4,
+      "works": 8,
       "OC": 3,
       "RT": 0,
       "VC": 1,
       "IC": 0,
-      "DW": 0,
+      "DW": 4,
       "clubs": 3,
       "vocals": 3,
       "firstYear": 2025,
       "editionIds": [
         "2025-vol1",
+        "2025-vol2",
         "2026-vol2"
       ],
       "ambiguity": "campus"
+    },
+    {
+      "id": "school-csv-279",
+      "name": "山东第一医科大学",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2026-vol1",
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-148",
+      "name": "山东建筑大学",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-210",
+      "name": "山东师范大学",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol1"
+      ],
+      "ambiguity": null
     },
     {
       "id": "school-csv-332",
@@ -1482,19 +2017,71 @@
       "ambiguity": null
     },
     {
+      "id": "school-csv-283",
+      "name": "上海科技大学",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-233",
+      "name": "上海师范大学",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
       "id": "school-cnu",
       "name": "首都师范大学",
-      "works": 1,
+      "works": 2,
       "OC": 0,
       "RT": 1,
       "VC": 0,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "clubs": 1,
       "vocals": 1,
       "firstYear": 2022,
       "editionIds": [
-        "2025-vol1"
+        "2025-vol1",
+        "2026-vol1"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-312",
+      "name": "首都医科大学",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
       ],
       "ambiguity": null
     },
@@ -1572,16 +2159,17 @@
     {
       "id": "school-csv-118",
       "name": "武汉大学",
-      "works": 4,
+      "works": 5,
       "OC": 0,
       "RT": 0,
       "VC": 2,
       "IC": 1,
-      "DW": 1,
+      "DW": 2,
       "clubs": 1,
       "vocals": 0,
-      "firstYear": 2026,
+      "firstYear": 2025,
       "editionIds": [
+        "2026-vol1",
         "2026-vol3"
       ],
       "ambiguity": null
@@ -1589,18 +2177,35 @@
     {
       "id": "school-whpu",
       "name": "武汉轻工大学",
-      "works": 5,
+      "works": 8,
       "OC": 0,
       "RT": 0,
       "VC": 3,
       "IC": 0,
-      "DW": 2,
+      "DW": 5,
       "clubs": 1,
       "vocals": 0,
       "firstYear": 2026,
       "editionIds": [
         "2026-vol2",
         "2026-vol3"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-173",
+      "name": "武汉职业技术学院",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
       ],
       "ambiguity": null
     },
@@ -1660,14 +2265,31 @@
       "ambiguity": null
     },
     {
+      "id": "school-csv-196",
+      "name": "西北工业大学",
+      "works": 6,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 6,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
       "id": "school-nwafu",
       "name": "西北农林科技大学",
-      "works": 3,
+      "works": 7,
       "OC": 0,
       "RT": 0,
       "VC": 3,
       "IC": 0,
-      "DW": 0,
+      "DW": 4,
       "clubs": 1,
       "vocals": 0,
       "firstYear": 2024,
@@ -1678,20 +2300,38 @@
       "ambiguity": null
     },
     {
+      "id": "school-csv-042",
+      "name": "宜宾学院",
+      "works": 4,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 4,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
       "id": "school-chd",
       "name": "长安大学",
-      "works": 3,
+      "works": 11,
       "OC": 0,
       "RT": 1,
       "VC": 1,
       "IC": 1,
-      "DW": 0,
+      "DW": 8,
       "clubs": 1,
       "vocals": 1,
       "firstYear": 2024,
       "editionIds": [
         "2025-vol1",
         "2025-vol2",
+        "2026-vol1",
         "2026-vol2"
       ],
       "ambiguity": null
@@ -1699,35 +2339,71 @@
     {
       "id": "school-zju",
       "name": "浙江大学",
-      "works": 5,
+      "works": 15,
       "OC": 0,
       "RT": 3,
       "VC": 2,
       "IC": 0,
-      "DW": 0,
+      "DW": 10,
       "clubs": 1,
       "vocals": 6,
       "firstYear": 2025,
       "editionIds": [
         "2025-vol1",
+        "2025-vol2",
         "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-011",
+      "name": "浙江工商大学",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-286",
+      "name": "浙江经贸职业技术学院",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol1"
       ],
       "ambiguity": null
     },
     {
       "id": "school-zzu",
       "name": "郑州大学",
-      "works": 2,
+      "works": 4,
       "OC": 0,
       "RT": 0,
       "VC": 1,
       "IC": 0,
-      "DW": 1,
+      "DW": 3,
       "clubs": 1,
       "vocals": 0,
       "firstYear": 2025,
       "editionIds": [
         "2025-vol2",
+        "2026-vol1",
         "2026-vol3"
       ],
       "ambiguity": null
@@ -1769,12 +2445,12 @@
     {
       "id": "school-cjlu",
       "name": "中国计量大学",
-      "works": 1,
+      "works": 2,
       "OC": 0,
       "RT": 0,
       "VC": 1,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "clubs": 1,
       "vocals": 0,
       "firstYear": 2026,
@@ -1786,12 +2462,12 @@
     {
       "id": "school-ustc",
       "name": "中国科学技术大学",
-      "works": 3,
+      "works": 5,
       "OC": 0,
       "RT": 3,
       "VC": 0,
       "IC": 0,
-      "DW": 0,
+      "DW": 2,
       "clubs": 2,
       "vocals": 9,
       "firstYear": 2025,
@@ -1822,29 +2498,85 @@
     {
       "id": "school-cau",
       "name": "中国农业大学",
-      "works": 1,
+      "works": 3,
       "OC": 1,
       "RT": 0,
       "VC": 0,
       "IC": 0,
-      "DW": 0,
+      "DW": 2,
       "clubs": 1,
       "vocals": 1,
       "firstYear": 2022,
       "editionIds": [
-        "2024"
+        "2024",
+        "2026-vol2"
       ],
       "ambiguity": null
     },
     {
       "id": "school-ruc",
       "name": "中国人民大学",
-      "works": 1,
+      "works": 2,
       "OC": 0,
       "RT": 0,
       "VC": 0,
       "IC": 1,
-      "DW": 0,
+      "DW": 1,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-cup-bj",
+      "name": "中国石油大学（北京）",
+      "works": 6,
+      "OC": 0,
+      "RT": 0,
+      "VC": 1,
+      "IC": 0,
+      "DW": 5,
+      "clubs": 1,
+      "vocals": 0,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol2",
+        "2026-vol3"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-cpu",
+      "name": "中国药科大学",
+      "works": 4,
+      "OC": 0,
+      "RT": 1,
+      "VC": 0,
+      "IC": 0,
+      "DW": 3,
+      "clubs": 1,
+      "vocals": 1,
+      "firstYear": 2022,
+      "editionIds": [
+        "2024",
+        "2026-vol2"
+      ],
+      "ambiguity": null
+    },
+    {
+      "id": "school-csv-335",
+      "name": "中国政法大学",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
       "clubs": 1,
       "vocals": 0,
       "firstYear": 2026,
@@ -1854,55 +2586,22 @@
       "ambiguity": null
     },
     {
-      "id": "school-cup-bj",
-      "name": "中国石油大学（北京）",
-      "works": 2,
-      "OC": 0,
-      "RT": 0,
-      "VC": 1,
-      "IC": 0,
-      "DW": 1,
-      "clubs": 1,
-      "vocals": 0,
-      "firstYear": 2026,
-      "editionIds": [
-        "2026-vol2",
-        "2026-vol3"
-      ],
-      "ambiguity": null
-    },
-    {
-      "id": "school-cpu",
-      "name": "中国药科大学",
-      "works": 1,
-      "OC": 0,
-      "RT": 1,
-      "VC": 0,
-      "IC": 0,
-      "DW": 0,
-      "clubs": 1,
-      "vocals": 1,
-      "firstYear": 2022,
-      "editionIds": [
-        "2024"
-      ],
-      "ambiguity": null
-    },
-    {
       "id": "school-znufe",
       "name": "中南财经政法大学",
-      "works": 4,
+      "works": 6,
       "OC": 0,
       "RT": 1,
       "VC": 1,
       "IC": 0,
-      "DW": 2,
+      "DW": 4,
       "clubs": 1,
       "vocals": 2,
       "firstYear": 2015,
       "editionIds": [
         "2024",
         "2025-vol1",
+        "2025-vol2",
+        "2026-vol1",
         "2026-vol3"
       ],
       "ambiguity": null
@@ -1949,20 +2648,150 @@
       "collaboratorCount": 0
     },
     {
+      "id": "club-csv-257",
+      "name": "北京师范大学漫有引力动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-257",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol1",
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-048",
+      "name": "北林Wander动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-048",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-127",
+      "name": "贝壳动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-127",
+      "works": 3,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 3,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol1"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-263",
+      "name": "本我动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-263",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-042",
+      "name": "布拉斯托邦动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-042",
+      "works": 4,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 4,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-207",
+      "name": "朝之雾动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-207",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
       "id": "club-cnu-chunri",
       "name": "春日诸白动漫社",
       "kind": "anime",
       "school_id": "school-cnu",
-      "works": 1,
+      "works": 2,
       "OC": 0,
       "RT": 1,
       "VC": 0,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "schools": 1,
       "firstYear": 2022,
       "editionIds": [
-        "2025-vol1"
+        "2025-vol1",
+        "2026-vol1"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-148",
+      "name": "迪兰动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-148",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
       ],
       "collaboratorCount": 0
     },
@@ -1971,16 +2800,35 @@
       "name": "电子科技大学动漫社",
       "kind": "anime",
       "school_id": "school-csv-343",
-      "works": 3,
+      "works": 7,
       "OC": 0,
       "RT": 0,
       "VC": 0,
       "IC": 0,
-      "DW": 3,
+      "DW": 7,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol3"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-011",
+      "name": "顶点动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-011",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
       "schools": 1,
       "firstYear": 2026,
       "editionIds": [
-        "2026-vol3"
+        "2026-vol2"
       ],
       "collaboratorCount": 0
     },
@@ -2024,6 +2872,42 @@
       "collaboratorCount": 0
     },
     {
+      "id": "club-csv-137",
+      "name": "动漫能源社",
+      "kind": "anime",
+      "school_id": "school-csv-137",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-312",
+      "name": "飞翼动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-312",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
       "id": "club-sjtu-fuze",
       "name": "浮泽动漫协会",
       "kind": "anime",
@@ -2042,16 +2926,36 @@
       "collaboratorCount": 0
     },
     {
+      "id": "club-csv-302",
+      "name": "福州大学团子动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-302",
+      "works": 6,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 6,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol1",
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
       "id": "club-fudan-feidian",
       "name": "复旦沸点漫画社",
       "kind": "anime",
       "school_id": "school-fudan",
-      "works": 5,
+      "works": 6,
       "OC": 1,
       "RT": 4,
       "VC": 0,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "schools": 3,
       "firstYear": 2026,
       "editionIds": [
@@ -2060,10 +2964,119 @@
       "collaboratorCount": 2
     },
     {
+      "id": "club-csv-358",
+      "name": "共振动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-006",
+      "works": 3,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 3,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-116",
+      "name": "广科彩翼动漫协会",
+      "kind": "anime",
+      "school_id": "school-csv-116",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol1"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-160",
+      "name": "杭职Phoenix动漫协会",
+      "kind": "anime",
+      "school_id": "school-csv-160",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2026-vol1"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-402",
+      "name": "浩天漫研社",
+      "kind": "anime",
+      "school_id": "school-csv-140",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2026-vol1"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-228",
+      "name": "河北大学青靥动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-228",
+      "works": 3,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 3,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
       "id": "club-csv-102",
       "name": "红月动漫社",
       "kind": "anime",
       "school_id": "school-csv-102",
+      "works": 4,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 4,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2026-vol1",
+        "2026-vol3"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-339",
+      "name": "华东师大七草动漫协会",
+      "kind": "anime",
+      "school_id": "school-csv-015",
       "works": 2,
       "OC": 0,
       "RT": 0,
@@ -2073,7 +3086,26 @@
       "schools": 1,
       "firstYear": 2026,
       "editionIds": [
-        "2026-vol3"
+        "2026-vol1",
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-231",
+      "name": "华政天野动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-231",
+      "works": 8,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 8,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
       ],
       "collaboratorCount": 0
     },
@@ -2082,16 +3114,17 @@
       "name": "华中大风蓝动漫社",
       "kind": "anime",
       "school_id": "school-hust",
-      "works": 2,
+      "works": 3,
       "OC": 0,
       "RT": 0,
       "VC": 2,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "schools": 1,
       "firstYear": 2025,
       "editionIds": [
         "2025-vol1",
+        "2025-vol2",
         "2026-vol2"
       ],
       "collaboratorCount": 0
@@ -2101,12 +3134,12 @@
       "name": "婳羽动漫社",
       "kind": "anime",
       "school_id": "school-cjlu",
-      "works": 1,
+      "works": 2,
       "OC": 0,
       "RT": 0,
       "VC": 1,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "schools": 1,
       "firstYear": 2026,
       "editionIds": [
@@ -2115,19 +3148,39 @@
       "collaboratorCount": 0
     },
     {
+      "id": "club-csv-319",
+      "name": "幻醒旅团",
+      "kind": "anime",
+      "school_id": "school-csv-319",
+      "works": 5,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 5,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol1"
+      ],
+      "collaboratorCount": 0
+    },
+    {
       "id": "club-njit-jimuzhisen",
       "name": "积木之森动漫社",
       "kind": "anime",
       "school_id": "school-njit",
-      "works": 2,
+      "works": 5,
       "OC": 0,
       "RT": 0,
       "VC": 0,
       "IC": 1,
-      "DW": 1,
+      "DW": 4,
       "schools": 1,
-      "firstYear": 2026,
+      "firstYear": 2025,
       "editionIds": [
+        "2026-vol1",
         "2026-vol2",
         "2026-vol3"
       ],
@@ -2138,16 +3191,17 @@
       "name": "吉-ACG现视研",
       "kind": "anime",
       "school_id": "school-jlu",
-      "works": 1,
+      "works": 2,
       "OC": 1,
       "RT": 0,
       "VC": 0,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "schools": 1,
       "firstYear": 2024,
       "editionIds": [
-        "2025-vol1"
+        "2025-vol1",
+        "2025-vol2"
       ],
       "collaboratorCount": 0
     },
@@ -2170,20 +3224,57 @@
       "collaboratorCount": 0
     },
     {
+      "id": "club-csv-384",
+      "name": "极地娘的回忆录",
+      "kind": "anime",
+      "school_id": "school-csv-384",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2026-vol1"
+      ],
+      "collaboratorCount": 0
+    },
+    {
       "id": "club-ruc-jiejie",
       "name": "界娘love临界动漫协会",
       "kind": "anime",
       "school_id": "school-ruc",
-      "works": 1,
+      "works": 2,
       "OC": 0,
       "RT": 0,
       "VC": 0,
       "IC": 1,
-      "DW": 0,
+      "DW": 1,
       "schools": 1,
-      "firstYear": 2026,
+      "firstYear": 2025,
       "editionIds": [
+        "2025-vol2",
         "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-196",
+      "name": "荆棘鸟_Official",
+      "kind": "anime",
+      "school_id": "school-csv-196",
+      "works": 6,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 6,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2"
       ],
       "collaboratorCount": 0
     },
@@ -2202,6 +3293,25 @@
       "firstYear": 2025,
       "editionIds": [
         "2025-vol1"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-198",
+      "name": "狂热动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-198",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol2"
       ],
       "collaboratorCount": 0
     },
@@ -2246,28 +3356,10 @@
       "name": "漫联萌official",
       "kind": "anime",
       "school_id": "school-csv-310",
-      "works": 1,
+      "works": 2,
       "OC": 0,
       "RT": 0,
       "VC": 0,
-      "IC": 0,
-      "DW": 1,
-      "schools": 1,
-      "firstYear": 2026,
-      "editionIds": [
-        "2026-vol3"
-      ],
-      "collaboratorCount": 0
-    },
-    {
-      "id": "club-whpu-manlin",
-      "name": "漫临天下动漫社",
-      "kind": "anime",
-      "school_id": "school-whpu",
-      "works": 5,
-      "OC": 0,
-      "RT": 0,
-      "VC": 3,
       "IC": 0,
       "DW": 2,
       "schools": 1,
@@ -2279,16 +3371,53 @@
       "collaboratorCount": 0
     },
     {
+      "id": "club-whpu-manlin",
+      "name": "漫临天下动漫社",
+      "kind": "anime",
+      "school_id": "school-whpu",
+      "works": 8,
+      "OC": 0,
+      "RT": 0,
+      "VC": 3,
+      "IC": 0,
+      "DW": 5,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2",
+        "2026-vol3"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-hunan-voc",
+      "name": "某次元动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-288",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
       "id": "club-nankai-nanfeng",
       "name": "南风动漫社",
       "kind": "anime",
       "school_id": "school-nankai",
-      "works": 9,
+      "works": 10,
       "OC": 4,
       "RT": 4,
       "VC": 1,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "schools": 4,
       "firstYear": 2024,
       "editionIds": [
@@ -2373,6 +3502,24 @@
       "collaboratorCount": 0
     },
     {
+      "id": "club-csv-276",
+      "name": "沁恒动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-276",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
       "id": "club-csv-272",
       "name": "青枫_official",
       "kind": "anime",
@@ -2387,6 +3534,25 @@
       "firstYear": 2026,
       "editionIds": [
         "2026-vol3"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-279",
+      "name": "青鸟动漫社-三年Z班",
+      "kind": "anime",
+      "school_id": "school-csv-279",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2026-vol1",
+        "2026-vol2"
       ],
       "collaboratorCount": 0
     },
@@ -2414,17 +3580,18 @@
       "name": "清华学生次世代动漫社",
       "kind": "anime",
       "school_id": "school-tsinghua",
-      "works": 2,
+      "works": 4,
       "OC": 2,
       "RT": 0,
       "VC": 0,
       "IC": 0,
-      "DW": 0,
+      "DW": 2,
       "schools": 1,
       "firstYear": 2015,
       "editionIds": [
         "2024",
-        "2025-vol1"
+        "2025-vol1",
+        "2026-vol2"
       ],
       "collaboratorCount": 0
     },
@@ -2447,19 +3614,92 @@
       "collaboratorCount": 0
     },
     {
+      "id": "club-csv-394",
+      "name": "三味百草动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-394",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-210",
+      "name": "山师集英动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-210",
+      "works": 2,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 2,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol1"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-283",
+      "name": "上科大Prism漫研社",
+      "kind": "anime",
+      "school_id": "school-csv-283",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-233",
+      "name": "上师大AS动漫协会",
+      "kind": "anime",
+      "school_id": "school-csv-233",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
       "id": "club-sdu-shiyi",
       "name": "世伊漫协",
       "kind": "anime",
       "school_id": "school-sdu",
-      "works": 2,
+      "works": 6,
       "OC": 1,
       "RT": 0,
       "VC": 1,
       "IC": 0,
-      "DW": 0,
+      "DW": 4,
       "schools": 1,
-      "firstYear": 2026,
+      "firstYear": 2025,
       "editionIds": [
+        "2025-vol2",
         "2026-vol2"
       ],
       "collaboratorCount": 2
@@ -2469,16 +3709,17 @@
       "name": "朔夜动漫社",
       "kind": "anime",
       "school_id": "school-cpu",
-      "works": 1,
+      "works": 4,
       "OC": 0,
       "RT": 1,
       "VC": 0,
       "IC": 0,
-      "DW": 0,
+      "DW": 3,
       "schools": 1,
       "firstYear": 2022,
       "editionIds": [
-        "2024"
+        "2024",
+        "2026-vol2"
       ],
       "collaboratorCount": 0
     },
@@ -2538,6 +3779,24 @@
       "collaboratorCount": 0
     },
     {
+      "id": "club-csv-273",
+      "name": "天央动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-273",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
       "id": "club-csv-282",
       "name": "天也动漫社_official",
       "kind": "anime",
@@ -2593,19 +3852,38 @@
       "collaboratorCount": 0
     },
     {
-      "id": "club-csv-118",
-      "name": "武汉大学动漫协会",
+      "id": "club-csv-173",
+      "name": "无月动漫社",
       "kind": "anime",
-      "school_id": "school-csv-118",
-      "works": 4,
+      "school_id": "school-csv-173",
+      "works": 1,
       "OC": 0,
       "RT": 0,
-      "VC": 2,
-      "IC": 1,
+      "VC": 0,
+      "IC": 0,
       "DW": 1,
       "schools": 1,
       "firstYear": 2026,
       "editionIds": [
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-118",
+      "name": "武汉大学动漫协会",
+      "kind": "anime",
+      "school_id": "school-csv-118",
+      "works": 5,
+      "OC": 0,
+      "RT": 0,
+      "VC": 2,
+      "IC": 1,
+      "DW": 2,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2026-vol1",
         "2026-vol3"
       ],
       "collaboratorCount": 0
@@ -2674,12 +3952,12 @@
       "name": "西农YUI动漫社",
       "kind": "anime",
       "school_id": "school-nwafu",
-      "works": 3,
+      "works": 7,
       "OC": 0,
       "RT": 0,
       "VC": 3,
       "IC": 0,
-      "DW": 0,
+      "DW": 4,
       "schools": 1,
       "firstYear": 2024,
       "editionIds": [
@@ -2693,17 +3971,18 @@
       "name": "新空动漫社",
       "kind": "anime",
       "school_id": "school-chd",
-      "works": 3,
+      "works": 11,
       "OC": 0,
       "RT": 1,
       "VC": 1,
       "IC": 1,
-      "DW": 0,
+      "DW": 8,
       "schools": 1,
       "firstYear": 2024,
       "editionIds": [
         "2025-vol1",
         "2025-vol2",
+        "2026-vol1",
         "2026-vol2"
       ],
       "collaboratorCount": 0
@@ -2713,15 +3992,16 @@
       "name": "星骑动漫社",
       "kind": "anime",
       "school_id": "school-csv-337",
-      "works": 1,
+      "works": 2,
       "OC": 0,
       "RT": 0,
       "VC": 0,
       "IC": 0,
-      "DW": 1,
+      "DW": 2,
       "schools": 1,
       "firstYear": 2026,
       "editionIds": [
+        "2026-vol1",
         "2026-vol3"
       ],
       "collaboratorCount": 0
@@ -2763,20 +4043,59 @@
       "collaboratorCount": 0
     },
     {
-      "id": "club-csv-411",
-      "name": "翼年动漫",
+      "id": "club-csv-226",
+      "name": "异度沸腾动漫俱乐部",
       "kind": "anime",
-      "school_id": "school-csv-135",
-      "works": 1,
+      "school_id": "school-csv-226",
+      "works": 3,
       "OC": 0,
       "RT": 0,
       "VC": 0,
       "IC": 0,
-      "DW": 1,
+      "DW": 3,
       "schools": 1,
       "firstYear": 2026,
       "editionIds": [
+        "2026-vol1",
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-411",
+      "name": "翼年动漫",
+      "kind": "anime",
+      "school_id": "school-csv-135",
+      "works": 5,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 5,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2",
         "2026-vol3"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-262",
+      "name": "樱云流火动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-262",
+      "works": 3,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 3,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol1"
       ],
       "collaboratorCount": 0
     },
@@ -2785,16 +4104,17 @@
       "name": "元火originalfire",
       "kind": "anime",
       "school_id": "school-pku",
-      "works": 2,
+      "works": 3,
       "OC": 1,
       "RT": 0,
       "VC": 1,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "schools": 1,
       "firstYear": 2023,
       "editionIds": [
         "2025-vol1",
+        "2026-vol1",
         "2026-vol2"
       ],
       "collaboratorCount": 0
@@ -2804,16 +4124,17 @@
       "name": "中国农业大学sky动漫社",
       "kind": "anime",
       "school_id": "school-cau",
-      "works": 1,
+      "works": 3,
       "OC": 1,
       "RT": 0,
       "VC": 0,
       "IC": 0,
-      "DW": 0,
+      "DW": 2,
       "schools": 1,
       "firstYear": 2022,
       "editionIds": [
-        "2024"
+        "2024",
+        "2026-vol2"
       ],
       "collaboratorCount": 0
     },
@@ -2822,12 +4143,12 @@
       "name": "中科大LEO动漫协会",
       "kind": "anime",
       "school_id": "school-ustc",
-      "works": 2,
+      "works": 4,
       "OC": 0,
       "RT": 2,
       "VC": 0,
       "IC": 0,
-      "DW": 0,
+      "DW": 2,
       "schools": 4,
       "firstYear": 2025,
       "editionIds": [
@@ -2841,17 +4162,19 @@
       "name": "中南大东西动漫社",
       "kind": "anime",
       "school_id": "school-znufe",
-      "works": 4,
+      "works": 6,
       "OC": 0,
       "RT": 1,
       "VC": 1,
       "IC": 0,
-      "DW": 2,
+      "DW": 4,
       "schools": 1,
       "firstYear": 2015,
       "editionIds": [
         "2024",
         "2025-vol1",
+        "2025-vol2",
+        "2026-vol1",
         "2026-vol3"
       ],
       "collaboratorCount": 0
@@ -2879,15 +4202,16 @@
       "name": "中石大SUKI动漫社",
       "kind": "anime",
       "school_id": "school-cup-bj",
-      "works": 2,
+      "works": 6,
       "OC": 0,
       "RT": 0,
       "VC": 1,
       "IC": 0,
-      "DW": 1,
+      "DW": 5,
       "schools": 1,
-      "firstYear": 2026,
+      "firstYear": 2025,
       "editionIds": [
+        "2025-vol2",
         "2026-vol2",
         "2026-vol3"
       ],
@@ -2919,17 +4243,18 @@
       "name": "佐佑动漫社",
       "kind": "anime",
       "school_id": "school-bjtu",
-      "works": 8,
+      "works": 12,
       "OC": 5,
       "RT": 0,
       "VC": 0,
       "IC": 0,
-      "DW": 3,
+      "DW": 7,
       "schools": 1,
       "firstYear": 2021,
       "editionIds": [
         "2024",
         "2025-vol1",
+        "2025-vol2",
         "2026-vol1",
         "2026-vol2",
         "2026-vol3"
@@ -2941,12 +4266,12 @@
       "name": "Cfour动漫社",
       "kind": "anime",
       "school_id": "school-fjnu",
-      "works": 2,
+      "works": 3,
       "OC": 0,
       "RT": 0,
       "VC": 2,
       "IC": 0,
-      "DW": 0,
+      "DW": 1,
       "schools": 1,
       "firstYear": 2026,
       "editionIds": [
@@ -2959,16 +4284,35 @@
       "name": "CG动漫协会",
       "kind": "anime",
       "school_id": "school-csv-125",
-      "works": 1,
+      "works": 3,
       "OC": 0,
       "RT": 0,
       "VC": 1,
       "IC": 0,
-      "DW": 0,
+      "DW": 2,
       "schools": 1,
       "firstYear": 2026,
       "editionIds": [
+        "2026-vol1",
         "2026-vol3"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-335",
+      "name": "CUPL法大风云动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-335",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
       ],
       "collaboratorCount": 0
     },
@@ -2995,16 +4339,53 @@
       "name": "DarkBlue深蓝动漫社",
       "kind": "anime",
       "school_id": "school-dlmu",
-      "works": 1,
+      "works": 3,
       "OC": 0,
       "RT": 0,
       "VC": 1,
       "IC": 0,
-      "DW": 0,
+      "DW": 2,
       "schools": 1,
       "firstYear": 2025,
       "editionIds": [
+        "2025-vol2",
         "2026-vol1"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-286",
+      "name": "Dk动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-286",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol1"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-076",
+      "name": "EF动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-076",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
       ],
       "collaboratorCount": 0
     },
@@ -3013,16 +4394,17 @@
       "name": "FANTASY动漫社",
       "kind": "anime",
       "school_id": "school-zju",
-      "works": 5,
+      "works": 15,
       "OC": 0,
       "RT": 3,
       "VC": 2,
       "IC": 0,
-      "DW": 0,
+      "DW": 10,
       "schools": 4,
       "firstYear": 2025,
       "editionIds": [
         "2025-vol1",
+        "2025-vol2",
         "2026-vol2"
       ],
       "collaboratorCount": 0
@@ -3032,17 +4414,36 @@
       "name": "FLY动漫社",
       "kind": "anime",
       "school_id": "school-zzu",
-      "works": 2,
+      "works": 4,
       "OC": 0,
       "RT": 0,
       "VC": 1,
       "IC": 0,
-      "DW": 1,
+      "DW": 3,
       "schools": 1,
       "firstYear": 2025,
       "editionIds": [
         "2025-vol2",
+        "2026-vol1",
         "2026-vol3"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-037",
+      "name": "FOM动漫协会",
+      "kind": "anime",
+      "school_id": "school-csv-037",
+      "works": 1,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 1,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
       ],
       "collaboratorCount": 0
     },
@@ -3063,6 +4464,43 @@
         "2026-vol2"
       ],
       "collaboratorCount": 2
+    },
+    {
+      "id": "club-csv-027",
+      "name": "SEED动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-027",
+      "works": 5,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 5,
+      "schools": 1,
+      "firstYear": 2026,
+      "editionIds": [
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
+    },
+    {
+      "id": "club-csv-341",
+      "name": "TNT动漫社",
+      "kind": "anime",
+      "school_id": "school-csv-341",
+      "works": 5,
+      "OC": 0,
+      "RT": 0,
+      "VC": 0,
+      "IC": 0,
+      "DW": 5,
+      "schools": 1,
+      "firstYear": 2025,
+      "editionIds": [
+        "2025-vol2",
+        "2026-vol2"
+      ],
+      "collaboratorCount": 0
     },
     {
       "id": "club-cuc-try",

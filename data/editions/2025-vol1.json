@@ -59,36 +59,6 @@
     ],
     "notes": [
       {
-        "id": "note-2025-vol1-01",
-        "kind": "page_note",
-        "title": null,
-        "text": "本期无 [OC]/[RT]/[VC]/[IC] 分段标注，分类信息仅存在于 img[title] 的『属性：』行。",
-        "decided_by": "encoder",
-        "_src": {
-          "file": "2025/index.html"
-        }
-      },
-      {
-        "id": "note-2025-vol1-02",
-        "kind": "page_note",
-        "title": null,
-        "text": "『论外虚拟歌手作品』段为跨期补录，其作品发布时间与本期收录窗口不符，故 tier 标记为 extra。",
-        "decided_by": "encoder",
-        "_src": {
-          "file": "2025/index.html"
-        }
-      },
-      {
-        "id": "note-2025-vol1-03",
-        "kind": "asset_note",
-        "title": null,
-        "text": "论外段音频使用泛用文件名 1.mp3 / 2.mp3 / 3.mp3，封面使用 L1.jpg / L2.jpg / L3.jpg，无法由 BV 推断。",
-        "decided_by": "encoder",
-        "_src": {
-          "file": "2025/index.html"
-        }
-      },
-      {
         "id": "note-2025-vol1-04",
         "kind": "page_note",
         "title": null,
@@ -131,7 +101,7 @@
     {
       "id": "work-2025-vol1-bv1dofyekexw",
       "title": "【言和原创】玉京北斗【PV付】【2025联合拜年祭单品】",
-      "title_short": "玉京北斗",
+      "title_short": "【言和原创】玉京北斗【PV付】【2025联合拜年祭单品】",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲\n\n策划/作词：言妄\n作词指导：山矾\n作曲/调教：和岚\n编曲：言妄，bili_67169714501\n混音：bili_67169714501\n编曲指导：Redefiner\n架子鼓：モカモカモ\nbass：兰\n琵琶：zzy\n曲绘：漫天Skies﻿\nPV：言妄\n一般路过：蔡蔡 秋霓雪戏 斜阳陌\n                        ",
       "type": "OC",
@@ -387,7 +357,7 @@
     {
       "id": "work-2025-vol1-bv1zc41117ye",
       "title": "【元火动漫社】25周年社庆原创OP《星愿之音》",
-      "title_short": "星愿之音",
+      "title_short": "【元火动漫社】25周年社庆原创OP《星愿之音》",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲\n\n作曲、编曲、策划：朧香落月\n调教：飙尘Konoyo\n作词、吉他、和声编写：圣经\n曲绘：Sin.、Sergay，璃璃子，Qing_He\nPV：Qing_He、忘忧北萱草、基督山的传教士、何子安\n混音：炼锑术士\n鸣谢：kuka、兰屏钙、花丁、丘、轩辕识桤七十元、维格纳的朋友、winfridx、沃沃头、小白不白QvQ、jiaol\n参考：だんだん早くなる   爱杀宝贝  猫咪日常  孤独摇滚\n                        ",
       "type": "OC",
@@ -706,7 +676,7 @@
     {
       "id": "work-2025-vol1-bv1vhl2zkes1",
       "title": "【Fantasy动漫社】调校-我多想说再见啊【2025“花火幻梦”幻想新年会】",
-      "title_short": "我多想说再见啊",
+      "title_short": "【Fantasy动漫社】调校-我多想说再见啊【2025“花火幻梦”幻想新年会】",
       "title_alt": [],
       "description_raw": "\n                        属性：翻唱曲\n原曲：《我多想说再见啊》\n本家：BV1dP4y1T7TU\n作词/作曲/原pv：柯立可\n\n翻调：\np1：Xary - 乐正绫\np2：生升x - 洛天依\np3：泠 - 洛天依\n混音：依恋\npv：塔风\n特别感谢：千叶珏\n                        ",
       "type": "RT",
@@ -899,7 +869,7 @@
     {
       "id": "work-2025-vol1-bv1br4y1p7in",
       "title": "共诗仙一品人生《诗酒》，潇洒醉笑云和月【天燃动漫社|寄明月翻填】",
-      "title_short": "诗酒/寄明月",
+      "title_short": "共诗仙一品人生《诗酒》，潇洒醉笑云和月【天燃动漫社|寄明月翻填】",
       "title_alt": [],
       "description_raw": "\n                        属性：翻唱曲（中文重填词）\n\n调教：焓Enthalpy@焓Enthalpy，柳子堇@柳子堇，琪少@倾灬奏鸣月，MANY@绣花拳言师傅，寂寞云@欧阳流沐子，玫兰@玫兰莎喵，江瞑nico@江瞑nico\n混音：沄飏@zyhc1234123\n填词：柳子堇@柳子堇，MANY@绣花拳言师傅\n曲绘：琲世@林锁子，甜阿瓜@爆裂西瓜丸，米莫@麋鹭总是在迷路，权衡@权衡子w，吊瓜藤@吊瓜藤，小渔@小渔呜啦啦，阿黄@DrYellow黄，lomo.李\nPV：大元、江瞑nico、辛字、古明地心、狒、简州熊猫\n                        ",
       "type": "RT",
@@ -1230,7 +1200,7 @@
     {
       "id": "work-2025-vol1-bv114d5yee3n",
       "title": "【翻调】【洛天依XS】屑屑【长安大学新鲜空气动漫社二十代迎新会单品】",
-      "title_short": "屑屑",
+      "title_short": "【翻调】【洛天依XS】屑屑【长安大学新鲜空气动漫社二十代迎新会单品】",
       "title_alt": [],
       "description_raw": "\n                        属性：翻唱曲\n原曲：《屑屑》\n原作者：ChiliChill\n\n混音/翻调/PV：\n我不会注册的ID\n                        ",
       "type": "RT",
@@ -1377,7 +1347,7 @@
     {
       "id": "work-2025-vol1-bv1sg411q7h4",
       "title": "【春日诸白动漫社】如果你能握住我的手 中文填词❤miku15周年生贺❤",
-      "title_short": "キミが手を握ってくれるのなら",
+      "title_short": "【春日诸白动漫社】如果你能握住我的手 中文填词❤miku15周年生贺❤",
       "title_alt": [],
       "description_raw": "\n                        属性：翻唱曲（中文填词）\n\n中文填词：昼伏Juphur\n翻唱：水水子、食用盐精\n调教：西西\n字幕后期：诺\n                        ",
       "type": "RT",
@@ -1686,7 +1656,7 @@
     {
       "id": "work-2025-vol1-bv1dzr9y7evk",
       "title": "【原创术曲/重音テト】内卷审判！【青柠现视研 2025 春日晚会】",
-      "title_short": "内卷审判",
+      "title_short": "【原创术曲/重音テト】内卷审判！【青柠现视研 2025 春日晚会】",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲\n\nMusic: 钓乌龟的大攻稽\nLyrics: doki\nIllustration/曲绘: 黑猫烤薄饼\nVocal Edit: 一只p & 钓乌龟的大攻稽\nPlan/策划: 明潭 & 钓乌龟的大攻稽\nPV: 钓乌龟的大攻稽\n                        ",
       "type": "OC",
@@ -1860,7 +1830,7 @@
     {
       "id": "work-2025-vol1-bv1wgdlYMexd",
       "title": "【西农YUI动漫社】Mr.showtime-朝星堇、梦比姆、烧洋芋、菠萝哀歌",
-      "title_short": "Mr. Showtime",
+      "title_short": "【西农YUI动漫社】Mr.showtime-朝星堇、梦比姆、烧洋芋、菠萝哀歌",
       "title_alt": [],
       "description_raw": "\n                        属性：人声翻唱\n原曲：《Mr. Showtime》\n\n演唱者：朝星堇，梦比姆，烧洋芋，菠萝哀歌\n摄影：祈星の愚者\n                        ",
       "type": "VC",
@@ -1992,7 +1962,7 @@
     {
       "id": "work-2025-vol1-bv1zjfneqevb",
       "title": "⟪恭喜发财⟫ [洛天依] ”礼多人不怪“ [2025九重天动漫社演出部拜年祭单品]",
-      "title_short": "恭喜发财",
+      "title_short": "⟪恭喜发财⟫ [洛天依] ”礼多人不怪“ [2025九重天动漫社演出部拜年祭单品]",
       "title_alt": [],
       "description_raw": "\n                        属性：翻唱曲\n\n原曲：《恭喜发财》\n原唱：刘德华\n作词：刘德华/李安修\n曲：陈德建\n\n\n调校：饺子\n混音：饺子\n视频：饺子\n                        ",
       "type": "RT",
@@ -2236,7 +2206,7 @@
     {
       "id": "work-2025-vol1-bv1tx4y147ts",
       "title": "【乐正绫原创】边缘音噪【吉林大学ACG音研部/吉林大学第三届ACG星光音乐节单品】",
-      "title_short": "边缘音噪",
+      "title_short": "【乐正绫原创】边缘音噪【吉林大学ACG音研部/吉林大学第三届ACG星光音乐节单品】",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲\n\n作词：子燮\n作曲：\n绵绵狼、萌溴、seri%\n编曲：绵绵狼 ID\n混音：ID\n调教：Margroyst\n曲绘：鸭鸭人 日召\nPV：负负 流火\n                        ",
       "type": "OC",
@@ -2419,7 +2389,7 @@
     {
       "id": "work-2025-vol1-bv16xwjeyer6",
       "title": "【东西放课后乐队演奏】猛独が襲う／初音ミク cover 6.8次元之门",
-      "title_short": "猛独が襲う",
+      "title_short": "【东西放课后乐队演奏】猛独が襲う／初音ミク cover 6.8次元之门",
       "title_alt": [],
       "description_raw": "\n                        属性：人声翻唱\n原曲：《猛独が襲う》\n\n演职人员：\n歌手：壹二\n电吉他：阿玛，狂笑，error\n贝斯：小何\n架子鼓：河豚又炸了\n                        ",
       "type": "VC",
@@ -2560,7 +2530,7 @@
     {
       "id": "work-2025-vol1-bv1llqsyqeyy",
       "title": "【洛天依原创feat.乐正绫、言和】丹心落【中术大学一周年庆单品】|“丹心焚作北辰星，烽火千古铭”",
-      "title_short": "丹心落",
+      "title_short": "【洛天依原创feat.乐正绫、言和】丹心落【中术大学一周年庆单品】|“丹心焚作北辰星，烽火千古铭”",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲\n\n作词：三叁九玖awa 、VC家的柚梨\n作曲：凌蝶 、洛天依P、江初年\n和声编写：凌蝶\n调教：和和\n编曲：白星P\n混音/母带：linkfqy\n曲绘/PV：穗月黎花\n策划/监制：洛天依P\n和声：乐正绫 、言和\n                        ",
       "type": "OC",
@@ -2788,7 +2758,7 @@
     {
       "id": "work-2025-vol1-bv11hgezjevh",
       "title": "29.翻唱-blessing【财复同萌2025单品】",
-      "title_short": "Blessing",
+      "title_short": "29.翻唱-blessing【财复同萌2025单品】",
       "title_alt": [],
       "description_raw": "\n                        属性：人声翻唱\n原曲：《Blessing》\n\n演唱：棵松，kiri，sako，SHIN，咲弦\n口风琴：风雨留些白\n                        ",
       "type": "VC",
@@ -2917,7 +2887,7 @@
     {
       "id": "work-2025-vol1-bv1u3hpeqenj",
       "title": "【重音Teto原创】白日梦【清华大学学生次世代动漫社2024社庆OP】",
-      "title_short": "白日梦",
+      "title_short": "【重音Teto原创】白日梦【清华大学学生次世代动漫社2024社庆OP】",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲\n\n策划：Simpson\n作词：Aeterrno Amora\n作曲：晨羽\n编曲：klk、喵点、圣光、小桦\n音乐制作：小桦\n调教：Aeterrno Amora\n曲绘：藤子、囧子、何樣、Coffea\nPV：Simpson\n特别鸣谢：次世代组织部和全体社友\n                        ",
       "type": "OC",
@@ -3114,7 +3084,7 @@
     {
       "id": "work-2025-vol1-bv1k2xayxedi",
       "title": "【洛天依·言和原创曲】流星与雏菊——约定在净土之上【原创PV付】",
-      "title_short": "流星与雏菊——约定在净土之上",
+      "title_short": "【洛天依·言和原创曲】流星与雏菊——约定在净土之上【原创PV付】",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲\n\n作词：照桥月子\n作曲/编曲/混音：KOWA\n调教：流光Achernar\n曲绘：一树羊羊\nPV：天沢一夏夏夏\n特别感谢：久穗\n                        ",
       "type": "OC",
@@ -3289,7 +3259,7 @@
     {
       "id": "work-2025-vol1-bv1hj4m1m71p",
       "title": "【永夜Minus】多普勒与终尽之空【原创曲PV付】",
-      "title_short": "多普勒与终尽之空",
+      "title_short": "【永夜Minus】多普勒与终尽之空【原创曲PV付】",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲\n\n作曲/编曲/混音：Otaka_P\n作词：举烛\n策划/调声：InkFea墨墨羽\n曲绘：未确认_Sora\nPV：Amethyst直肠\n                        ",
       "type": "OC",
@@ -3474,7 +3444,7 @@
     {
       "id": "work-2025-vol1-bv1pr421c7zu",
       "title": "【Kaleidos Kawaii 电音动漫夜】groovy planet / 如月青藍 feat. 初音ミク",
-      "title_short": "groovy planet",
+      "title_short": "【Kaleidos Kawaii 电音动漫夜】groovy planet / 如月青藍 feat. 初音ミク",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲\n\n作/编/混/调：\n如月青藍\n曲绘：引 (@我最喜欢的马赛克卷 )\nPV制作：玖 (@玖J1U9 )\n                        ",
       "type": "OC",
@@ -3638,7 +3608,7 @@
     {
       "id": "work-2025-vol1-bv1xnjuzfe3f",
       "title": "【洛天依原创】《佑托邦》feat. 初音未来“这里容得下所有踉跄”【佐佑动漫社26周年社庆单品】",
-      "title_short": "佑托邦",
+      "title_short": "【洛天依原创】《佑托邦》feat. 初音未来“这里容得下所有踉跄”【佐佑动漫社26周年社庆单品】",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲\n\n策划：尤歈\n作词：尤歈/瑶瑶山药\n作曲：四叶草P\n编曲：冰河寒风/蓝屿/四叶草P\n调校：白音/雨迹泠\n混音/母带：不笑猫Yuki\n曲绘：喜马拉雅疯/∑ぼっちちゃんかわいいℓ\nPV：尤歈\n协力：季夏/霖/麻布/游离/云影长歌\n鸣谢：爱音全肯定bot/衡暗/洛雨竹LoiChu/qwerrrty\n和声：乐正绫V3\n                        ",
       "type": "OC",
@@ -3923,15 +3893,6 @@
         "file": "2025/index.html",
         "line": 78
       }
-    }
-  ],
-  "moved_out": [
-    {
-      "work_id": "work-2026-vol1-mouciyuan-shulikou",
-      "to": "2026-vol1",
-      "reason": "原误置于本期。2025 Vol.1 的 V8 实为《白日梦》；《术力口》的注释在 2026-vol2 页面中，描述的段落属于 2026 Vol.1（该期序号恰好从 V7 跳到 V9，缺 V8）",
-      "decided_by": "correction",
-      "original_id": "work-2025-vol1-bv-mouciyuan-shulikou"
     }
   ]
 }

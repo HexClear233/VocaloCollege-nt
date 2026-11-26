@@ -63,6 +63,14 @@
         "work_count": 10
       },
       {
+        "title": "衍生创作 [DW]",
+        "types_declared": [
+          "DW"
+        ],
+        "table_id": "oc",
+        "work_count": 55
+      },
+      {
         "title": "SPECIAL PICK",
         "types_declared": [],
         "table_id": "oc",
@@ -74,7 +82,7 @@
         "id": "note-2026-vol1-01",
         "kind": "page_note",
         "title": null,
-        "text": "H7 序号为『H7 [VC/RT]』，为本栏目首次出现的双分类标记，已记入 type=VC、type_secondary=[RT]。",
+        "text": "H7 序号为『H7 [VC/RT]』，为本栏目首次出现的双分类标记。",
         "decided_by": "encoder",
         "_src": {
           "file": "2026-vol1/index.html"
@@ -84,37 +92,7 @@
         "id": "note-2026-vol1-02",
         "kind": "page_note",
         "title": null,
-        "text": "本期封面路径不统一：H4-H10 引用 ./cover_2026-1_type2/，其余引用 ./cover_display/。",
-        "decided_by": "encoder",
-        "_src": {
-          "file": "2026-vol1/index.html"
-        }
-      },
-      {
-        "id": "note-2026-vol1-03",
-        "kind": "page_note",
-        "title": null,
-        "text": "V2/V3/V12 的歌手引擎原文带『猜测』前缀，engine_ids 已解析但 status 标 inferred。",
-        "decided_by": "encoder",
-        "_src": {
-          "file": "2026-vol1/index.html"
-        }
-      },
-      {
-        "id": "note-2026-vol1-04",
-        "kind": "page_note",
-        "title": null,
-        "text": "V7《如果世界在明天会毁灭》与 2026-vol2 V7《社恐Disco》同属中术大学、同一作者 ILLISH，但为不同作品。",
-        "decided_by": "encoder",
-        "_src": {
-          "file": "2026-vol1/index.html"
-        }
-      },
-      {
-        "id": "note-2026-vol1-05",
-        "kind": "page_note",
-        "title": null,
-        "text": "V10-V13 关联社团原文均为『南风动漫社...』，尾部省略号表示存在未列出的其他社团。",
+        "text": "V2/V3/V12 的歌手引擎原文带『猜测』前缀，属于官方未直接说明，为栏目策展人推测。",
         "decided_by": "encoder",
         "_src": {
           "file": "2026-vol1/index.html"
@@ -194,19 +172,20 @@
       }
     ],
     "stats": {
-      "works": 23,
-      "typed": 23,
+      "works": 78,
+      "typed": 78,
       "untyped": 0,
       "sp": 1,
-      "schools": 12,
-      "clubs": 13,
+      "schools": 35,
+      "clubs": 36,
       "vocals": 13,
       "engines": 4,
       "cross_unit": 0,
       "oc": 8,
       "rt": 5,
       "vc": 10,
-      "ic": 0
+      "ic": 0,
+      "dw": 55
     },
     "status": {
       "sp_work_id": "ok",
@@ -224,7 +203,7 @@
     {
       "id": "work-2026-vol1-bv1cshgz3e7c",
       "title": "【永夜原创曲】夏枯蝉雨 【现充爆炸乐队】",
-      "title_short": "夏枯蝉雨",
+      "title_short": "【永夜原创曲】夏枯蝉雨 【现充爆炸乐队】",
       "title_alt": [],
       "description_raw": "\n                        作词：空连\n作曲：青草墨\n编曲：青草墨\n调教：空连 青草墨\n曲绘：水边儿\n视频制作：水边儿\n混音：青草墨\n",
       "type": "OC",
@@ -389,7 +368,7 @@
     {
       "id": "work-2026-vol1-bv1q9fjb4efn",
       "title": "【南时薰原创】薰风来时【午时华岁~2026三校联合拜年祭单品】",
-      "title_short": "薰风来时",
+      "title_short": "【南时薰原创】薰风来时【午时华岁~2026三校联合拜年祭单品】",
       "title_alt": [],
       "description_raw": "出品：南风动漫社@南风动漫社  \n作曲/编曲/混音：IronQ@IronQ_四氧化三铁  \n调校：绿绿@绿_Midori  \n曲绘：星子@星子又叫星璇子  \nPV：浮铃幽幽子@浮铃幽幽子  \n策划/作词：小榭又清发@小榭又清发  \n演唱：南时薰\n《时间之外的往事》作者：白上祭@白上祭祭子  \n特别鸣谢：呵呵呵ppqq、东风、玖二、子虚",
       "type": "OC",
@@ -592,7 +571,7 @@
     {
       "id": "work-2026-vol1-bv1k3ztbgemc",
       "title": "【洛天依原创】佐梦星澜 “具象一场 星和月闪耀的梦想”【佐佑2026拜年纪单品】",
-      "title_short": "佐梦星澜",
+      "title_short": "【洛天依原创】佐梦星澜 “具象一场 星和月闪耀的梦想”【佐佑2026拜年纪单品】",
       "title_alt": [],
       "description_raw": "策划：@冰河寒风    @尤歈    \n策划/作曲/编曲：@蓝蓝蓝蓝蓝屿    \n作词：[DATAERROR_DELETED]    \n混音/视频：@sentiment_悠远P    \n调教：@天成纵贯线    \n曲绘：@Hi_Cora    @硝酸曦同学    \n协力：@奥德赛Outside    \n和声：@蕾米莉亚亚亚亚    @Hi_Cora    @LaAkue    @流莹liya    @外派罗德岛的锦依卫    @蓝蓝蓝蓝蓝屿     @凌洛尘OAO    @--小禾--    @小螃蟹Pang_xie    @youci_    @梓歆251",
       "type": "OC",
@@ -821,7 +800,7 @@
     {
       "id": "work-2026-vol1-bv1hycgzeefh",
       "title": "【洛天依/乐正绫原创】岁暮歌【西安高校Vocaloid联合创作会】",
-      "title_short": "岁暮歌",
+      "title_short": "【洛天依/乐正绫原创】岁暮歌【西安高校Vocaloid联合创作会】",
       "title_alt": [],
       "description_raw": "曲/混：StranieroKyokune\n词：白琳\n调：HCl口服液\n绘/影：MeRC4urY0",
       "type": "OC",
@@ -983,7 +962,7 @@
     {
       "id": "work-2026-vol1-bv1mtmjbqe7x",
       "title": "【徵羽摩柯七周年】请为我画一只绵羊【LV7：循风轻旅】",
-      "title_short": "请为我画一只绵羊",
+      "title_short": "【徵羽摩柯七周年】请为我画一只绵羊【LV7：循风轻旅】",
       "title_alt": [],
       "description_raw": "徵羽摩柯七周年同人生日会【LV7：循风轻旅】单品 请为我画一只绵羊\n策划/作曲/调校/监制：我只笑笑不说话@我只笑笑不说话鸭  \n编曲：信弦@丶信弦  \n作词：零舸@零舸  \n曲绘：若冰@安千犬  \n混音：Joker_P@Joker_Cannon  \nPV：穗月黎花@穗月黎花  \n特别感谢@ppl019录音混音接单中",
       "type": "OC",
@@ -1170,7 +1149,7 @@
     {
       "id": "work-2026-vol1-bv14n2xbkem7",
       "title": "【徵羽摩柯七周年】柯目七：唠唠柯【LV7：循风轻旅】",
-      "title_short": "柯目七：唠唠柯",
+      "title_short": "【徵羽摩柯七周年】柯目七：唠唠柯【LV7：循风轻旅】",
       "title_alt": [],
       "description_raw": "策划：@洛天依P 、@中术大学 \n编剧：@洛天依P @xyuuwt @沙雕P \n语调：@空诩_ \n混音：@欧洲风明 \n画师：@沧渊的内个海 \n视频制作：@言和P \n",
       "type": "OC",
@@ -1347,7 +1326,7 @@
     {
       "id": "work-2026-vol1-bv1kufezmef7",
       "title": "【洛天依原创】如果世界在明天会毁灭",
-      "title_short": "如果世界在明天会毁灭",
+      "title_short": "【洛天依原创】如果世界在明天会毁灭",
       "title_alt": [],
       "description_raw": "词/曲/调教/混音/PV：@ILLISH  \n绘：@安千犬  \n演唱：洛天依ACE\n",
       "type": "OC",
@@ -1512,7 +1491,7 @@
     {
       "id": "work-2026-vol1-bv1yc4azyenz",
       "title": "【飞梦ACE COVER】404 NOT FOUND【飞梦ACG联萌秋季百团应援曲】",
-      "title_short": "404 NOT FOUND",
+      "title_short": "【飞梦ACE COVER】404 NOT FOUND【飞梦ACG联萌秋季百团应援曲】",
       "title_alt": [],
       "description_raw": "调教：@浪隐波风   \nmidi：@星痕starorbit  \n混音：@陈年咸菜Jun  \n本家：BV1vE411R7iD\n",
       "type": "RT",
@@ -1650,7 +1629,7 @@
     {
       "id": "work-2026-vol1-bv14nf3brehr",
       "title": "【重音テト】有你的江湖【Synthesizer V cover】",
-      "title_short": "有你的江湖",
+      "title_short": "【重音テト】有你的江湖【Synthesizer V cover】",
       "title_alt": [],
       "description_raw": "原曲：风灵玉秀ED\n原唱：岚aya\n作词：Haku\n作曲编曲：DMYoung\n\nvocal：重音テト\n翻调：苯人\n",
       "type": "RT",
@@ -1775,7 +1754,7 @@
     {
       "id": "work-2026-vol1-bv14pf3bxeot",
       "title": "【夏语遥】马赛克卷er【Synthesizer V cover】",
-      "title_short": "モザイクロール",
+      "title_short": "【夏语遥】马赛克卷er【Synthesizer V cover】",
       "title_alt": [],
       "description_raw": "原曲： DECO*27-モザイクロール (Reloaded)\nLyrics & Music: DECO*27\nArrangement: Rockwell\nMovie by OTOIRO\n\n翻调vocal：夏语遥\n和声：音街una、Mai、重音teto\n翻调：苯人\n",
       "type": "RT",
@@ -1905,7 +1884,7 @@
     {
       "id": "work-2026-vol1-bv1cdf3bdexf",
       "title": "【午时华岁~2026三校联合拜年祭单品】夜行少女（南时薰cover）",
-      "title_short": "夜行少女",
+      "title_short": "【午时华岁~2026三校联合拜年祭单品】夜行少女（南时薰cover）",
       "title_alt": [],
       "description_raw": "原作：BV1Xx41117Tz\n作词：林晓 作曲编曲：小野道 英文作词/演唱：花近 PV:青年萨玛\n\n曲绘&翻调：绿绿\n混音：呵呵呵ppqq\n",
       "type": "RT",
@@ -2061,7 +2040,7 @@
     {
       "id": "work-2026-vol1-bv1wgf3bheh2",
       "title": "【音街ウナ＆重音テト】カワユイ星【Synthesizer V cover】",
-      "title_short": "カワユイ星",
+      "title_short": "【音街ウナ＆重音テト】カワユイ星【Synthesizer V cover】",
       "title_alt": [],
       "description_raw": "原曲：\nナユタン星からの物体V （https://youtu.be/10HehkR09fk?si=sZEu8RY5hEiy5uVK）\nVocaloid：初音未来(Miku Hatsune)\n作曲&作词：ナユタン星人(NayutalieN)\n\nvocal：音街ウナ、重音テト、PASTEL\n翻调＆PV：苯人（曲绘描改自ナユタン星人）\n",
       "type": "RT",
@@ -2219,7 +2198,7 @@
     {
       "id": "work-2026-vol1-bv12gqabxeks",
       "title": "【深蓝动漫节】神的随波逐流｜深蓝动漫社",
-      "title_short": "神のまにまに",
+      "title_short": "【深蓝动漫节】神的随波逐流｜深蓝动漫社",
       "title_alt": [],
       "description_raw": "演出乐队：Unknown Light\n\n维月丘 vol.\n渊渊 vol.\n切洛尔 gui.\n失真 gui.\n碘化铅 key.\n红烧肥肥 drum.\n",
       "type": "VC",
@@ -2362,7 +2341,7 @@
     {
       "id": "work-2026-vol1-bv1z8ctbme6a",
       "title": "【澪幻空间】宅歌配音部合唱第一期《勾指起誓》",
-      "title_short": "勾指起誓",
+      "title_short": "【澪幻空间】宅歌配音部合唱第一期《勾指起誓》",
       "title_alt": [],
       "description_raw": "歌曲音频：@是维祎呀 \n视频制作：@hidden心情好点了吗 \n演唱：维祎，陌璃，立風，糖糖，伯约，海德薇，hidden\n",
       "type": "VC",
@@ -2507,7 +2486,7 @@
     {
       "id": "work-2026-vol1-bv1wmzaboebm",
       "title": "我们二次元有自己的难忘今宵",
-      "title_short": "神のまにまに（群唱）",
+      "title_short": "我们二次元有自己的难忘今宵",
       "title_alt": [],
       "description_raw": "唱见：\n银精灵，\n宋西：@松西雪  \n月希歌：@月希歌  \nCyber：@Cyberです  \nQQQ：@全球驰名商标QQQ  \n掉脑人：@掉脑人  \n朽木：@朽木不可白哉_Official  \n金眠：@眠2333  \n祝玥：@もっとキス  \nEnki：@enki---  \n深海鱼：@薄荷脆皮深海鱼  \n节能：@我嘞个节能啊  \n\n策划，器乐：夜迷乐队，（主唱：银精灵，宋西）\n架子鼓：砂糖橘@_TangERin_  \n键盘：阿川@川畜  \n吉他：唯默@唯默YuiMo  \n贝斯：利玛窦@利玛窦玛利  \n吉他2：@哈哈哈哈哈哈哈基文  \n\n混音：@__ID___ \n修音：@绵绵狼cottensheep\n",
       "type": "VC",
@@ -2711,7 +2690,7 @@
     {
       "id": "work-2026-vol1-bv1akzbbje36",
       "title": "⌈Sech0乐队⌋少女レイ（少女Rei）——⛓️‍💥永远破碎的同款钥匙圈🚋",
-      "title_short": "少女レイ",
+      "title_short": "⌈Sech0乐队⌋少女レイ（少女Rei）——⛓️‍💥永远破碎的同款钥匙圈🚋",
       "title_alt": [],
       "description_raw": "乐队：Sech0乐队",
       "type": "VC",
@@ -2819,7 +2798,7 @@
     {
       "id": "work-2026-vol1-bv1bsipbwesw",
       "title": "【西农YUI动漫社】勾指起誓-术群群友",
-      "title_short": "勾指起誓",
+      "title_short": "【西农YUI动漫社】勾指起誓-术群群友",
       "title_alt": [],
       "description_raw": "演唱：术群群友\n@OIFE  等人\n混音：鲤@要乐鲤  \n摄影：HB-@祈星の愚者\n",
       "type": "VC",
@@ -2955,7 +2934,7 @@
     {
       "id": "work-2026-vol1-bv1c5rfbgeu3",
       "title": "⌈Sech0乐队⌋弱虫モンブラン（胆小鬼蒙布朗）乐队cover——沉溺甜味的胆小鬼之歌",
-      "title_short": "弱虫モンブラン",
+      "title_short": "⌈Sech0乐队⌋弱虫モンブラン（胆小鬼蒙布朗）乐队cover——沉溺甜味的胆小鬼之歌",
       "title_alt": [],
       "description_raw": "乐队：Sech0乐队",
       "type": "VC",
@@ -3062,7 +3041,7 @@
     {
       "id": "work-2026-vol1-bv1mnzibze9z",
       "title": "【2026YUI动漫社新春拜年祭单品】Blessing各唱各挑战",
-      "title_short": "Blessing",
+      "title_short": "【2026YUI动漫社新春拜年祭单品】Blessing各唱各挑战",
       "title_alt": [],
       "description_raw": "演唱：敵金是个假的stacker，PSYchedelic-_-，希洛洛咯，屙一口烂粥，夜暗幽魂，伊布叮叮，凌夜鸩，Coco",
       "type": "VC",
@@ -3186,7 +3165,7 @@
     {
       "id": "work-2026-vol1-bv1prIzbteje",
       "title": "【Sonny Youth乐队】相互取笑后说再见吧---シャルル (cover）",
-      "title_short": "シャルル",
+      "title_short": "【Sonny Youth乐队】相互取笑后说再见吧---シャルル (cover）",
       "title_alt": [],
       "description_raw": "Sonny Youth乐队\n主唱：节能\n吉他：章鱼\n吉他：子悠\n贝斯：Ikua\n鼓：小黑\n键盘：醒",
       "type": "VC",
@@ -3335,7 +3314,7 @@
     {
       "id": "work-2026-vol1-bv1r7b4bgeuo",
       "title": "⌈Sech0乐队⌋夜明けと蛍——苍蓝之色 黎明与萤光",
-      "title_short": "夜明けと蛍",
+      "title_short": "⌈Sech0乐队⌋夜明けと蛍——苍蓝之色 黎明与萤光",
       "title_alt": [],
       "description_raw": "乐队：Sech0乐队",
       "type": "VC",
@@ -3442,7 +3421,7 @@
     {
       "id": "work-2026-vol1-bv1wjitbjex9",
       "title": "⌈Sech0乐队⌋抜錨（起航）——总有一天 将那红线斩断➿",
-      "title_short": "抜錨",
+      "title_short": "⌈Sech0乐队⌋抜錨（起航）——总有一天 将那红线斩断➿",
       "title_alt": [],
       "description_raw": "乐队：Sech0乐队",
       "type": "VC",
@@ -3549,7 +3528,7 @@
     {
       "id": "work-2026-vol1-bv1s5fgbfezy",
       "title": "2026年了，还有人愿意听这样的民国风原创歌曲吗？【洛天依、乐正绫】乡·水·忆｜“乡水一如初见”【南北组】【“梦光之约”新春歌会单品】",
-      "title_short": "乡·水·忆",
+      "title_short": "2026年了，还有人愿意听这样的民国风原创歌曲吗？【洛天依、乐正绫】乡·水·忆｜“乡水一如初见”【南北组】【“梦光之约”新春歌会单品】",
       "title_alt": [],
       "description_raw": "作曲/编曲：@溯星P  \n作词@三叁九玖awa  \n调教@鬼面P  \n混音@linkfqy  \n曲绘@陌玖XG  \n视频制作@穗月黎花  \n演唱@洛天依  @乐正绫  \n策划/监制@洛天依P  @中术大学  \n题字/工程灌词@洛天依P",
       "type": "OC",
@@ -3759,6 +3738,4567 @@
         "source_url": "https://www.bilibili.com/video/BV1S5fgBfEZY",
         "retrieved_at": "2026-09-28"
       }
+    },
+    {
+      "id": "work-2026-vol1-bv1dfnvzhet8",
+      "title": "【武大漫协迎新晚会】弱虫モンブラン （Reloaded）",
+      "title_short": "【武大漫协迎新晚会】弱虫モンブラン （Reloaded）",
+      "title_alt": [],
+      "description_raw": "あたしはまだ弱虫モンブランだったみたいだ",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-10-08T20:00:00.000+08:00",
+      "published_at_raw": "2025-10-08 20:00:00",
+      "school_ids": [
+        "school-csv-118"
+      ],
+      "club_ids": [
+        "club-csv-118"
+      ],
+      "club_names_raw": [
+        "武汉大学动漫协会"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "あたしはまだ弱虫モンブランだったみたいだ",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1DfnvzHET8",
+          "url": "https://www.bilibili.com/video/BV1DfnvzHET8"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1DfnvzHET8",
+        "url": "https://www.bilibili.com/video/BV1DfnvzHET8",
+        "uploader": "武汉大学动漫协会",
+        "uid": "20942465",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW1",
+        "number": 1,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1DfnvzHET8",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1DfnvzHET8",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1n6xkzjemb",
+      "title": "【浮泽漫协｜2025夏日纪】深海少女【咸猫】",
+      "title_short": "【浮泽漫协｜2025夏日纪】深海少女【咸猫】",
+      "title_alt": [],
+      "description_raw": "汗流浃背了，6月的表演，当时还演了两（三！）个，居然现在才剪出来一个投稿（坏猫！）\n在学校漫展上跳了深海少女！\n\n创作类型：翻跳\nBGM：ゆうゆ,初音ミク - 深海少女 -deep sea girl- (feat. 初音ミク)\n原振付：聖寿莉-sm44736377\n感谢摄影：@不写日记的狂人    \ncos角色：初音未来-深海少女\n舞见＆后期：咸猫\n\n保留了一部分原声（因为感觉画外音努力对焦的讨论很有趣！hhhhh）\n柔韧性不好，加上个人审美之类的改了一些动作和方向和编排顺序，致歉先（\n最后的彩带！！！啊啊啊啊啊虽然去表演前又烫了一遍但是仍然打结了！不过问题不大hhhh除了十分手忙脚乱地试图解开（现在看来之前跳的好多舞都是一坨，但能意识到是好事！\n致我结束的本科生活\\(` `)/\n最近心情好差好差，没有动力做事情，今天打开手机发现又刷到了这个振付本家于是一鼓作气坐了起来，一顿操作调色对音轨把录像剪了出来，虽然跳的这遍动作和力度的瑕疵什么的太多了但还是鼓起勇气发出来了w（不能让稿子永远埋在素材库里！）\n希望我和大家以后也能好好地爱自己，勇敢地生活下去 \n二编：参加了学园争霸的投稿活动，发现还要打学校标签于是加上了，请大家多多支持上海交通大学动漫协会蟹蟹喵~",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-10-09T17:30:00.000+08:00",
+      "published_at_raw": "2025-10-09 17:30:00",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "汗流浃背了，6月的表演，当时还演了两（三！）个，居然现在才剪出来一个投稿（坏猫！）\n在学校漫展上跳了深海少女！\n\n创作类型：翻跳\nBGM：ゆうゆ,初音ミク - 深海少女 -deep sea girl- (feat. 初音ミク)\n原振付：聖寿莉-sm44736377\n感谢摄影：@不写日记的狂人    \ncos角色：初音未来-深海少女\n舞见＆后期：咸猫\n\n保留了一部分原声（因为感觉画外音努力对焦的讨论很有趣！hhhhh）\n柔韧性不好，加上个人审美之类的改了一些动作和方向和编排顺序，致歉先（\n最后的彩带！！！啊啊啊啊啊虽然去表演前又烫了一遍但是仍然打结了！不过问题不大hhhh除了十分手忙脚乱地试图解开（现在看来之前跳的好多舞都是一坨，但能意识到是好事！\n致我结束的本科生活\\(` `)/\n最近心情好差好差，没有动力做事情，今天打开手机发现又刷到了这个振付本家于是一鼓作气坐了起来，一顿操作调色对音轨把录像剪了出来，虽然跳的这遍动作和力度的瑕疵什么的太多了但还是鼓起勇气发出来了w（不能让稿子永远埋在素材库里！）\n希望我和大家以后也能好好地爱自己，勇敢地生活下去 \n二编：参加了学园争霸的投稿活动，发现还要打学校标签于是加上了，请大家多多支持上海交通大学动漫协会蟹蟹喵~",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1N6xkzjEmb",
+          "url": "https://www.bilibili.com/video/BV1N6xkzjEmb"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1N6xkzjEmb",
+        "url": "https://www.bilibili.com/video/BV1N6xkzjEmb",
+        "uploader": "咸猫爱吃鱼",
+        "uid": "34753408",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW2",
+        "number": 2,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1N6xkzjEmb",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1N6xkzjEmb",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1wbwjzbehy",
+      "title": "【幻醒旅团】デイバイデイズ(day by days)[2023ChinaJoy舞艺超群 全国舞团盛典 全国总决赛]【银殇×苜蓿】<视频补档>",
+      "title_short": "【幻醒旅团】デイバイデイズ(day by days)[2023ChinaJoy舞艺超群 全国舞团盛典 全国总决赛]【银殇×苜蓿】<视频补档>",
+      "title_alt": [],
+      "description_raw": "【幻醒旅团】デイバイデイズ(day by days)[2023ChinaJoy舞艺超群 全国舞团盛典 东北赛区晋级赛]<视频补档>\n\n蹦迪人员：银殇 苜蓿\n\n原创振幅：BV1Nd4y1o7c6",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-10-18T12:00:00.000+08:00",
+      "published_at_raw": "2025-10-18 12:00:00",
+      "school_ids": [
+        "school-csv-319"
+      ],
+      "club_ids": [
+        "club-csv-319"
+      ],
+      "club_names_raw": [
+        "幻醒旅团"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "【幻醒旅团】デイバイデイズ(day by days)[2023ChinaJoy舞艺超群 全国舞团盛典 东北赛区晋级赛]<视频补档>\n\n蹦迪人员：银殇 苜蓿\n\n原创振幅：BV1Nd4y1o7c6",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1wbWJzBEHy",
+          "url": "https://www.bilibili.com/video/BV1wbWJzBEHy"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1wbWJzBEHy",
+        "url": "https://www.bilibili.com/video/BV1wbWJzBEHy",
+        "uploader": "幻醒旅团",
+        "uid": "435257846",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW3",
+        "number": 3,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1wbWJzBEHy",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1wbWJzBEHy",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1iastzhefz",
+      "title": "百团也要MORE！JUMP！MORE！",
+      "title_short": "百团也要MORE！JUMP！MORE！",
+      "title_alt": [],
+      "description_raw": "给社团一点二次元震撼，天冷了也要一起more jump more！\n\n参演：九蔻@九蔻_curl9  泽诺@泽诺睡不醒_  瑶瑶山药@垚垚垚垚垚山鹞  椿岄熠熠@椿岄熠熠  靈@靈添加_  \n录制&后期：Choco﻿@chocolate875",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-10-22T18:00:00.000+08:00",
+      "published_at_raw": "2025-10-22 18:00:00",
+      "school_ids": [
+        "school-bjtu"
+      ],
+      "club_ids": [
+        "club-bjtu-zuoyou"
+      ],
+      "club_names_raw": [
+        "佐佑动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "给社团一点二次元震撼，天冷了也要一起more jump more！\n\n参演：九蔻@九蔻_curl9  泽诺@泽诺睡不醒_  瑶瑶山药@垚垚垚垚垚山鹞  椿岄熠熠@椿岄熠熠  靈@靈添加_  \n录制&后期：Choco﻿@chocolate875",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1iAstzHEfz",
+          "url": "https://www.bilibili.com/video/BV1iAstzHEfz"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1iAstzHEfz",
+        "url": "https://www.bilibili.com/video/BV1iAstzHEfz",
+        "uploader": "佐佑动漫社",
+        "uid": "10778739",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW4",
+        "number": 4,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1iAstzHEfz",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1iAstzHEfz",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1ajshzmenc",
+      "title": "【西农YUI动漫社】混沌布吉-星子",
+      "title_short": "【西农YUI动漫社】混沌布吉-星子",
+      "title_alt": [],
+      "description_raw": "第三届星空音乐会\n\n舞蹈：啵啡-星子@星子やばい  \n\n摄影：HB﻿@祈星の愚者",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-10-23T10:30:00.000+08:00",
+      "published_at_raw": "2025-10-23 10:30:00",
+      "school_ids": [
+        "school-nwafu"
+      ],
+      "club_ids": [
+        "club-nwafu-yui"
+      ],
+      "club_names_raw": [
+        "西农YUI动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "第三届星空音乐会\n\n舞蹈：啵啡-星子@星子やばい  \n\n摄影：HB﻿@祈星の愚者",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1AJshzMENc",
+          "url": "https://www.bilibili.com/video/BV1AJshzMENc"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1AJshzMENc",
+        "url": "https://www.bilibili.com/video/BV1AJshzMENc",
+        "uploader": "西农YUI动漫社",
+        "uid": "20413390",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW5",
+        "number": 5,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1AJshzMENc",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1AJshzMENc",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1knshziex1",
+      "title": "【西农YUI动漫社】微笑调查队-狸子 HTT 槿栀 泠霖 空城",
+      "title_short": "【西农YUI动漫社】微笑调查队-狸子 HTT 槿栀 泠霖 空城",
+      "title_alt": [],
+      "description_raw": "第三届星空音乐会\n\n舞蹈：凤笑梦-狸子@liziwantstayhome   \n           天马司-HTT@田井中律的律  \n           草薙宁宁-槿栀@Kurilili  \n           神代类-泠霖@摸鱼的泠霖  \n           猫葱-空城@虚室有余  \n\n摄影：HB﻿@祈星の愚者",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-10-23T10:30:00.000+08:00",
+      "published_at_raw": "2025-10-23 10:30:00",
+      "school_ids": [
+        "school-nwafu"
+      ],
+      "club_ids": [
+        "club-nwafu-yui"
+      ],
+      "club_names_raw": [
+        "西农YUI动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "第三届星空音乐会\n\n舞蹈：凤笑梦-狸子@liziwantstayhome   \n           天马司-HTT@田井中律的律  \n           草薙宁宁-槿栀@Kurilili  \n           神代类-泠霖@摸鱼的泠霖  \n           猫葱-空城@虚室有余  \n\n摄影：HB﻿@祈星の愚者",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1knshziEx1",
+          "url": "https://www.bilibili.com/video/BV1knshziEx1"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1knshziEx1",
+        "url": "https://www.bilibili.com/video/BV1knshziEx1",
+        "uploader": "西农YUI动漫社",
+        "uid": "20413390",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW6",
+        "number": 6,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1knshziEx1",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1knshziEx1",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1vbsbz5enr",
+      "title": "要相信樱云流火的话",
+      "title_short": "要相信樱云流火的话",
+      "title_alt": [],
+      "description_raw": "喜报喜报📢📢！！樱云流火动漫社招新宣传视频今日上线‼️——看板娘樱云、流火带着《要相信樱云流火的话》来了！！\n不管你是喜欢cosplay、自制道具✨，还是喜欢宅舞💃💃wota艺⚡️⚡️，又或是配音、表演。还有单纯想找同好唠唠游戏、追追新番、打打桌游的小伙伴🎬，樱云流火动漫社都很适合你。本周末，湖师樱花大道一起解锁更多社团趣事。下一个在舞台闪耀的人，或许就是你呀！！！🌟",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-10-23T17:45:00.000+08:00",
+      "published_at_raw": "2025-10-23 17:45:00",
+      "school_ids": [
+        "school-csv-262"
+      ],
+      "club_ids": [
+        "club-csv-262"
+      ],
+      "club_names_raw": [
+        "樱云流火动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "喜报喜报📢📢！！樱云流火动漫社招新宣传视频今日上线‼️——看板娘樱云、流火带着《要相信樱云流火的话》来了！！\n不管你是喜欢cosplay、自制道具✨，还是喜欢宅舞💃💃wota艺⚡️⚡️，又或是配音、表演。还有单纯想找同好唠唠游戏、追追新番、打打桌游的小伙伴🎬，樱云流火动漫社都很适合你。本周末，湖师樱花大道一起解锁更多社团趣事。下一个在舞台闪耀的人，或许就是你呀！！！🌟",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1vbsBz5EnR",
+          "url": "https://www.bilibili.com/video/BV1vbsBz5EnR"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1vbsBz5EnR",
+        "url": "https://www.bilibili.com/video/BV1vbsBz5EnR",
+        "uploader": "樱云流火动漫社",
+        "uid": "335244755",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW7",
+        "number": 7,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1vbsBz5EnR",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1vbsBz5EnR",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1dtsszce5q",
+      "title": "起猛了在人大看到c社六子了？文艺复兴的❀⊹千本樱⊹❀【临界2025迎新】",
+      "title_short": "起猛了在人大看到c社六子了？文艺复兴的❀⊹千本樱⊹❀【临界2025迎新】",
+      "title_alt": [],
+      "description_raw": "终于圆梦千本樱！非常感谢各位老师TT以后还要一起跳舞呀❤️\nmiku：西苔潘@西苔潘  \nrin：悠影@悠影大帝  \nlen：流萤@流萤梦雪  \nluka：考拉@我是一只考拉喵喵喵  \nmeiko：若樱@梦月若樱  \nkaito：潇潇@潇潇魔爪超越  \n\n录像感谢：@幻了个城fly",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-10-28T18:10:00.000+08:00",
+      "published_at_raw": "2025-10-28 18:10:00",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "终于圆梦千本樱！非常感谢各位老师TT以后还要一起跳舞呀❤️\nmiku：西苔潘@西苔潘  \nrin：悠影@悠影大帝  \nlen：流萤@流萤梦雪  \nluka：考拉@我是一只考拉喵喵喵  \nmeiko：若樱@梦月若樱  \nkaito：潇潇@潇潇魔爪超越  \n\n录像感谢：@幻了个城fly",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1dtsSzCE5Q",
+          "url": "https://www.bilibili.com/video/BV1dtsSzCE5Q"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1dtsSzCE5Q",
+        "url": "https://www.bilibili.com/video/BV1dtsSzCE5Q",
+        "uploader": "西苔潘",
+        "uid": "14970064",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW8",
+        "number": 8,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1dtsSzCE5Q",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1dtsSzCE5Q",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1ss1tbeesg",
+      "title": "【PJSK/プロセカ】价值十个大音符的🎃万圣企划🎃🦈ラブカ？/皱鳃鲨？🦈来袭！【cos向翻跳万圣作】",
+      "title_short": "【PJSK/プロセカ】价值十个大音符的🎃万圣企划🎃🦈ラブカ？/皱鳃鲨？🦈来袭！【cos向翻跳万圣作】",
+      "title_alt": [],
+      "description_raw": "万圣节Wonderlands × Showtime & Meiko也要为观众献上最精彩的演出！让所有人绽放笑容！米娜万圣节快乐！！！\n\n👑Wonderlands × Showtime👑\n天马司-南常@幽澜丷墨汐  我的天哪！！！终于组了想组的团跳了想跳的舞，搞瓦斯真的太爽了！我永远喜欢WonderShow！真的感谢老师们参与企划完成我每一个想法，我喜欢你们！！！（另：第一次当策划拉企划，学到了特别多的东西！虽然没找到后期遂两天极限学剪辑努力成为一体机，剪的不好的地方求轻喷（滑跪）但剪的我好爽啊，我要搞一辈子瓦斯！）\n凤笑梦-落浅@X-Yours  ：虽然冷冷的但是出片！大人们请用\n草薙宁宁-苏林@苏林aaa_  ：终于跳了想跳很久的舞！下次一定会看镜头的！！！\n神代类-琼川@王京_川   增高鞋驯服大成功！^ 以后还要和大家一起建设ws！！！\nMeiko-flona@flona今天跳舞了吗  ：真是失策呢...明明准备了万圣节扮鬼的道具，结果先被自己的礼服和鞋子联手捉弄了哦~🎃💫\n\n音源：BV1mG4y1t7EV\n振付参考：BV1Ru411E7kE\n\n摄影：逸散@龙门普通市民  \n后勤感谢：焦糖@橙汁汁汁汁_  、Nyx@Nyxさん  、亚可@四脚蛇的春天  \n剪辑：南常\n封面：南常",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-10-31T21:09:45.000+08:00",
+      "published_at_raw": "2025-10-31 21:09:45",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "万圣节Wonderlands × Showtime & Meiko也要为观众献上最精彩的演出！让所有人绽放笑容！米娜万圣节快乐！！！\n\n👑Wonderlands × Showtime👑\n天马司-南常@幽澜丷墨汐  我的天哪！！！终于组了想组的团跳了想跳的舞，搞瓦斯真的太爽了！我永远喜欢WonderShow！真的感谢老师们参与企划完成我每一个想法，我喜欢你们！！！（另：第一次当策划拉企划，学到了特别多的东西！虽然没找到后期遂两天极限学剪辑努力成为一体机，剪的不好的地方求轻喷（滑跪）但剪的我好爽啊，我要搞一辈子瓦斯！）\n凤笑梦-落浅@X-Yours  ：虽然冷冷的但是出片！大人们请用\n草薙宁宁-苏林@苏林aaa_  ：终于跳了想跳很久的舞！下次一定会看镜头的！！！\n神代类-琼川@王京_川   增高鞋驯服大成功！^ 以后还要和大家一起建设ws！！！\nMeiko-flona@flona今天跳舞了吗  ：真是失策呢...明明准备了万圣节扮鬼的道具，结果先被自己的礼服和鞋子联手捉弄了哦~🎃💫\n\n音源：BV1mG4y1t7EV\n振付参考：BV1Ru411E7kE\n\n摄影：逸散@龙门普通市民  \n后勤感谢：焦糖@橙汁汁汁汁_  、Nyx@Nyxさん  、亚可@四脚蛇的春天  \n剪辑：南常\n封面：南常",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1Ss1TBEESG",
+          "url": "https://www.bilibili.com/video/BV1Ss1TBEESG"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1Ss1TBEESG",
+        "url": "https://www.bilibili.com/video/BV1Ss1TBEESG",
+        "uploader": "幽澜丷墨汐",
+        "uid": "354764077",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW9",
+        "number": 9,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1Ss1TBEESG",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1Ss1TBEESG",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv13ryebbe4t",
+      "title": "【咴&樱】那个夏日已然饱和【人大临界2025迎新】",
+      "title_short": "【咴&樱】那个夏日已然饱和【人大临界2025迎新】",
+      "title_alt": [],
+      "description_raw": "振付出处：kakumi&jio BV1XGqrYiESv\n背投&音源：BV1v84y1o7Cp\n\n在夏日的末尾留下的舞台。\n\n咴咴（女位）：想闭气演尸体的，但这舞好累啊我躺地上疯狂大喘气，朋友说在台下看着还以为我在挣扎=_=\n\n若樱（男位）：6分钟呢能不累吗(´ｰ∀ｰ`)但这歌真好啊，6分钟一晃眼就过去了，唯独扒舞的时候能感觉到“怎么还有这么多东西没扒”。情绪太投入了以至于身体控制跟史一样（跪）",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-11-01T12:00:00.000+08:00",
+      "published_at_raw": "2025-11-01 12:00:00",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "振付出处：kakumi&jio BV1XGqrYiESv\n背投&音源：BV1v84y1o7Cp\n\n在夏日的末尾留下的舞台。\n\n咴咴（女位）：想闭气演尸体的，但这舞好累啊我躺地上疯狂大喘气，朋友说在台下看着还以为我在挣扎=_=\n\n若樱（男位）：6分钟呢能不累吗(´ｰ∀ｰ`)但这歌真好啊，6分钟一晃眼就过去了，唯独扒舞的时候能感觉到“怎么还有这么多东西没扒”。情绪太投入了以至于身体控制跟史一样（跪）",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV13ryeBbE4t",
+          "url": "https://www.bilibili.com/video/BV13ryeBbE4t"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV13ryeBbE4t",
+        "url": "https://www.bilibili.com/video/BV13ryeBbE4t",
+        "uploader": "梦月若樱",
+        "uid": "8828341",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW10",
+        "number": 10,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV13ryeBbE4t",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV13ryeBbE4t",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1nq2cb8eqa",
+      "title": "“想要回应你的期待，心却渐渐枯萎”｜《虚无さん》",
+      "title_short": "“想要回应你的期待，心却渐渐枯萎”｜《虚无さん》",
+      "title_alt": [],
+      "description_raw": "和亲友们在学校大活跳的舞，大家都特别好啊而且认识了技术力超高的摄影老师，特别愉快的一次录舞",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-11-07T16:25:08.000+08:00",
+      "published_at_raw": "2025-11-07 16:25:08",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "和亲友们在学校大活跳的舞，大家都特别好啊而且认识了技术力超高的摄影老师，特别愉快的一次录舞",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1NQ2cB8EQA",
+          "url": "https://www.bilibili.com/video/BV1NQ2cB8EQA"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1NQ2cB8EQA",
+        "url": "https://www.bilibili.com/video/BV1NQ2cB8EQA",
+        "uploader": "所谓锶",
+        "uid": "1951559686",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW11",
+        "number": 11,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1NQ2cB8EQA",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1NQ2cB8EQA",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv11c11bsear",
+      "title": "【プロセカ/pjsk】シャンティ （SHANTI）",
+      "title_short": "【プロセカ/pjsk】シャンティ （SHANTI）",
+      "title_alt": [],
+      "description_raw": "我们shanti正片终于生出来啦！——请大家多多支持我们狂热动漫社！\n\n\n振幅：BV14T4m1S7St\n\n舞见：\n小豆：肆染﻿@肆肆肆染呐  \n杏：桃子﻿@木兆Moo  \nmiku：尤尤﻿@阿youuuuuuuu  \n冬弥：Cc﻿@Cc23-_-  \n彰人：骨炭﻿@咕咕骨炭  \n\n\n摄影：﻿@花签先生  \n后期：肆染、Cc 辛苦你们啦(˶> ᎑ <˶)",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-11-07T22:25:35.000+08:00",
+      "published_at_raw": "2025-11-07 22:25:35",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "我们shanti正片终于生出来啦！——请大家多多支持我们狂热动漫社！\n\n\n振幅：BV14T4m1S7St\n\n舞见：\n小豆：肆染﻿@肆肆肆染呐  \n杏：桃子﻿@木兆Moo  \nmiku：尤尤﻿@阿youuuuuuuu  \n冬弥：Cc﻿@Cc23-_-  \n彰人：骨炭﻿@咕咕骨炭  \n\n\n摄影：﻿@花签先生  \n后期：肆染、Cc 辛苦你们啦(˶> ᎑ <˶)",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV11C11BSEaR",
+          "url": "https://www.bilibili.com/video/BV11C11BSEaR"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV11C11BSEaR",
+        "url": "https://www.bilibili.com/video/BV11C11BSEaR",
+        "uploader": "木兆Moo",
+        "uid": "407402797",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW12",
+        "number": 12,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV11C11BSEaR",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV11C11BSEaR",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1n917bgetq",
+      "title": "【PJSK】✨⛱️在学校的遮阳伞汽水！来看灯光堪比演唱会的舞台🥤✨",
+      "title_short": "【PJSK】✨⛱️在学校的遮阳伞汽水！来看灯光堪比演唱会的舞台🥤✨",
+      "title_alt": [],
+      "description_raw": "5月份画的饼🫓半年后也是在秋天跳上了🥤⛱️✨\n\nmnr：优兔：四周年这套太可爱了，穿上心情都变好了！第二次站在学校大舞台好开心( ̀⌄ ́)每次和你们跳舞最开心了！这次跳到后面太累了感觉没发挥好！有几个走位走太猛了😭错了😭我永远爱mmj！下次跳motto好不好\n\nszk：小江@江江江酱emo  ：第一次跳mmj就是遮阳伞！(˃ ⌑ ˂ഃ )这次真的好累好累！后面都失去表情管理了…但是和大家跳舞真的好开心，以后也要moremorejump！\n\nhrk：一碗然@一碗然然然  ：大学毕业前的最后一次爬台呜呜(՞⸝⸝o̴̶̷̥᷅ ̫ o̴̶̷᷄⸝⸝՞)认识了这么多人特别好的学妹好开心，以后还要继续一起跳舞好嘛\n\nluka：熊饼@奥利奥是必不可少的  ：这首好累啊嗯呵呵跳的时候一直祈祷假发不要掉，第一次爬台好开心下次继续呦(*^ω^*)\n\nairi：立夏@夏夏夏你一下  ：时隔一年又组上了mmj一起爬台，好幸福T^T和好朋友们一起跳舞好开心！！下次还想要摩多摩多的舞台(≧∇≦)\n\n以上！是来自广南一人一动漫社的翻跳小队！还有很多不足希望大家多多包涵呀",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-11-08T10:00:00.000+08:00",
+      "published_at_raw": "2025-11-08 10:00:00",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "5月份画的饼🫓半年后也是在秋天跳上了🥤⛱️✨\n\nmnr：优兔：四周年这套太可爱了，穿上心情都变好了！第二次站在学校大舞台好开心( ̀⌄ ́)每次和你们跳舞最开心了！这次跳到后面太累了感觉没发挥好！有几个走位走太猛了😭错了😭我永远爱mmj！下次跳motto好不好\n\nszk：小江@江江江酱emo  ：第一次跳mmj就是遮阳伞！(˃ ⌑ ˂ഃ )这次真的好累好累！后面都失去表情管理了…但是和大家跳舞真的好开心，以后也要moremorejump！\n\nhrk：一碗然@一碗然然然  ：大学毕业前的最后一次爬台呜呜(՞⸝⸝o̴̶̷̥᷅ ̫ o̴̶̷᷄⸝⸝՞)认识了这么多人特别好的学妹好开心，以后还要继续一起跳舞好嘛\n\nluka：熊饼@奥利奥是必不可少的  ：这首好累啊嗯呵呵跳的时候一直祈祷假发不要掉，第一次爬台好开心下次继续呦(*^ω^*)\n\nairi：立夏@夏夏夏你一下  ：时隔一年又组上了mmj一起爬台，好幸福T^T和好朋友们一起跳舞好开心！！下次还想要摩多摩多的舞台(≧∇≦)\n\n以上！是来自广南一人一动漫社的翻跳小队！还有很多不足希望大家多多包涵呀",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1N917BgEtq",
+          "url": "https://www.bilibili.com/video/BV1N917BgEtq"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1N917BgEtq",
+        "url": "https://www.bilibili.com/video/BV1N917BgEtq",
+        "uploader": "优兔_risari",
+        "uid": "179055534",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW13",
+        "number": 13,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1N917BgEtq",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1N917BgEtq",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv16ucqbxerc",
+      "title": "more jump more",
+      "title_short": "more jump more",
+      "title_alt": [],
+      "description_raw": "-",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-11-16T13:14:15.000+08:00",
+      "published_at_raw": "2025-11-16 13:14:15",
+      "school_ids": [
+        "school-csv-279"
+      ],
+      "club_ids": [
+        "club-csv-279"
+      ],
+      "club_names_raw": [
+        "青鸟动漫社-三年Z班"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "-",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV16UCQBXErc",
+          "url": "https://www.bilibili.com/video/BV16UCQBXErc"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV16UCQBXErc",
+        "url": "https://www.bilibili.com/video/BV16UCQBXErc",
+        "uploader": "青鸟动漫社-三年Z班",
+        "uid": "372355493",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW14",
+        "number": 14,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV16UCQBXErc",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV16UCQBXErc",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1juy5buewy",
+      "title": "【星空音乐会】视奸-南木",
+      "title_short": "【星空音乐会】视奸-南木",
+      "title_alt": [],
+      "description_raw": "第三届星空音乐会\n\n舞者：南木-@南呆若木姬  \n\n摄影：HB-@祈星の愚者",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-11-19T10:30:00.000+08:00",
+      "published_at_raw": "2025-11-19 10:30:00",
+      "school_ids": [
+        "school-nwafu"
+      ],
+      "club_ids": [
+        "club-nwafu-yui"
+      ],
+      "club_names_raw": [
+        "西农YUI动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "第三届星空音乐会\n\n舞者：南木-@南呆若木姬  \n\n摄影：HB-@祈星の愚者",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1Juy5BUEWY",
+          "url": "https://www.bilibili.com/video/BV1Juy5BUEWY"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1Juy5BUEWY",
+        "url": "https://www.bilibili.com/video/BV1Juy5BUEWY",
+        "uploader": "西农YUI动漫社",
+        "uid": "20413390",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW15",
+        "number": 15,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1Juy5BUEWY",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1Juy5BUEWY",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1dwsybye4i",
+      "title": "【PJSK】混沌ブギ /混沌布吉“纯情？什么东西  爱情？什么玩意 那好吃吗？我说  那些好吃吗？ 问你呢 ”",
+      "title_short": "【PJSK】混沌ブギ /混沌布吉“纯情？什么东西  爱情？什么玩意 那好吃吗？我说  那些好吃吗？ 问你呢 ”",
+      "title_alt": [],
+      "description_raw": "純情？なにそれ 愛情？なにそれ  美味しいの？ねぇ 美味しいのって なあ\n乱暴ダメダメ 感情捨て去り  いっせーので ぶっ飛ぶだけ\n混沌ブギウギ ハッピー特盛  ドンビーシャイだ ドンビーシャイだもう\n段々堕ちてく IQクソワロ  いっせーので 死ぬまで踊れ ヾ(◍°∇°◍)ﾉﾞ\n\n封面从左到右分别为：\n司位：@水落断念喵  \n宁位：@MiHotel  \nkaito位：@小柊sama  \n姆位：@水滴滴滴滴滴滴滴滴  \n类位：@末源ty  \n\n摄影：@探云端  \n视频剪辑：@狂徒STK  \n动作参考：BV1iT6EYpEdp",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-01T16:37:30.000+08:00",
+      "published_at_raw": "2025-12-01 16:37:30",
+      "school_ids": [
+        "school-csv-302"
+      ],
+      "club_ids": [
+        "club-csv-302"
+      ],
+      "club_names_raw": [
+        "福州大学团子动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "純情？なにそれ 愛情？なにそれ  美味しいの？ねぇ 美味しいのって なあ\n乱暴ダメダメ 感情捨て去り  いっせーので ぶっ飛ぶだけ\n混沌ブギウギ ハッピー特盛  ドンビーシャイだ ドンビーシャイだもう\n段々堕ちてく IQクソワロ  いっせーので 死ぬまで踊れ ヾ(◍°∇°◍)ﾉﾞ\n\n封面从左到右分别为：\n司位：@水落断念喵  \n宁位：@MiHotel  \nkaito位：@小柊sama  \n姆位：@水滴滴滴滴滴滴滴滴  \n类位：@末源ty  \n\n摄影：@探云端  \n视频剪辑：@狂徒STK  \n动作参考：BV1iT6EYpEdp",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1DwSyBYE4i",
+          "url": "https://www.bilibili.com/video/BV1DwSyBYE4i"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1DwSyBYE4i",
+        "url": "https://www.bilibili.com/video/BV1DwSyBYE4i",
+        "uploader": "FZU团子动漫社",
+        "uid": "393205107",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW16",
+        "number": 16,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1DwSyBYE4i",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1DwSyBYE4i",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1vl2lbneqf",
+      "title": "【July小队☆WS】🎡一个学校竟然凑出了ws本人的程度？！🎠｜☆不可思议的wonders",
+      "title_short": "【July小队☆WS】🎡一个学校竟然凑出了ws本人的程度？！🎠｜☆不可思议的wonders",
+      "title_alt": [],
+      "description_raw": "本来只是说参加学校自己的社团活动 没想到顺便去比了个赛还拿了亚军\\(^o^)/⭐️🎈🤖🍬🍊\n\n天马司：﻿@奥利奥是必不可少的  \n凤笑梦：﻿@夏夏夏你一下  \n神代类：优兔\n草薙宁宁：郑沧恒\nws铃：﻿@简川再也不咕了  ﻿ \n感谢大佬摄影@挽_之 \n感谢开头自我介绍的素材提供的up主！\n\n近期其他翻跳：遮阳伞汽水：BV1N917BgEtq",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-05T17:28:16.000+08:00",
+      "published_at_raw": "2025-12-05 17:28:16",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "本来只是说参加学校自己的社团活动 没想到顺便去比了个赛还拿了亚军\\(^o^)/⭐️🎈🤖🍬🍊\n\n天马司：﻿@奥利奥是必不可少的  \n凤笑梦：﻿@夏夏夏你一下  \n神代类：优兔\n草薙宁宁：郑沧恒\nws铃：﻿@简川再也不咕了  ﻿ \n感谢大佬摄影@挽_之 \n感谢开头自我介绍的素材提供的up主！\n\n近期其他翻跳：遮阳伞汽水：BV1N917BgEtq",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1vL2LBnEQF",
+          "url": "https://www.bilibili.com/video/BV1vL2LBnEQF"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1vL2LBnEQF",
+        "url": "https://www.bilibili.com/video/BV1vL2LBnEQF",
+        "uploader": "优兔_risari",
+        "uid": "179055534",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW17",
+        "number": 17,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1vL2LBnEQF",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1vL2LBnEQF",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1fy2tbtejn",
+      "title": "【2025校内漫展】庐州太太|25时、四名忧郁女孩和一位东京雨姐情热中",
+      "title_short": "【2025校内漫展】庐州太太|25时、四名忧郁女孩和一位东京雨姐情热中",
+      "title_alt": [],
+      "description_raw": "knd:@桃北Momoka \nmfy:@歌川离雨Riu \nmzk:@南瓜不止能做派 \nkaito:@江祁今天噶了没zZ \nena:原po\n感谢:@TNT动漫社 \n情热重置kaito音源来自：BV1Bm421J78H\n我即是雨背屏来着:@当歌歌不是当哥哥 （看了这么多次当歌和cfml的线下 终于让我用上了当歌老师做的背屏（哼哼）",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-06T12:00:00.000+08:00",
+      "published_at_raw": "2025-12-06 12:00:00",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "knd:@桃北Momoka \nmfy:@歌川离雨Riu \nmzk:@南瓜不止能做派 \nkaito:@江祁今天噶了没zZ \nena:原po\n感谢:@TNT动漫社 \n情热重置kaito音源来自：BV1Bm421J78H\n我即是雨背屏来着:@当歌歌不是当哥哥 （看了这么多次当歌和cfml的线下 终于让我用上了当歌老师做的背屏（哼哼）",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1FY2tBtEjN",
+          "url": "https://www.bilibili.com/video/BV1FY2tBtEjN"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1FY2tBtEjN",
+        "url": "https://www.bilibili.com/video/BV1FY2tBtEjN",
+        "uploader": "Haruuuou",
+        "uid": "650380656",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW18",
+        "number": 18,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1FY2tBtEjN",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1FY2tBtEjN",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1bqmwbqejc",
+      "title": "【2025浩天动漫盛典/宅舞】苦巧克力装饰+虚无小姐",
+      "title_short": "【2025浩天动漫盛典/宅舞】苦巧克力装饰+虚无小姐",
+      "title_alt": [],
+      "description_raw": "苦涩的黑色巧克力大家会喜欢吗？\n天天还是更喜欢甜甜的牛奶巧克力呢≡ω≡",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-07T19:40:00.000+08:00",
+      "published_at_raw": "2025-12-07 19:40:00",
+      "school_ids": [
+        "school-csv-140"
+      ],
+      "club_ids": [
+        "club-csv-402"
+      ],
+      "club_names_raw": [
+        "浩天漫研社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "苦涩的黑色巧克力大家会喜欢吗？\n天天还是更喜欢甜甜的牛奶巧克力呢≡ω≡",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1BqmwBQEjc",
+          "url": "https://www.bilibili.com/video/BV1BqmwBQEjc"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1BqmwBQEjc",
+        "url": "https://www.bilibili.com/video/BV1BqmwBQEjc",
+        "uploader": "浩天漫研社",
+        "uid": "3546655141923186",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW19",
+        "number": 19,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1BqmwBQEjc",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1BqmwBQEjc",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1tz2rbmecw",
+      "title": "【安大红月动漫社】月安纪单品——赛博朋克死亡男孩",
+      "title_short": "【安大红月动漫社】月安纪单品——赛博朋克死亡男孩",
+      "title_alt": [],
+      "description_raw": "安大红月动漫社月安纪单品——赛博朋克死亡男孩",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-08T11:57:33.000+08:00",
+      "published_at_raw": "2025-12-08 11:57:33",
+      "school_ids": [
+        "school-csv-102"
+      ],
+      "club_ids": [
+        "club-csv-102"
+      ],
+      "club_names_raw": [
+        "红月动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "安大红月动漫社月安纪单品——赛博朋克死亡男孩",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1TZ2rBmECW",
+          "url": "https://www.bilibili.com/video/BV1TZ2rBmECW"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1TZ2rBmECW",
+        "url": "https://www.bilibili.com/video/BV1TZ2rBmECW",
+        "uploader": "红月动漫社",
+        "uid": "20885941",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW20",
+        "number": 20,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1TZ2rBmECW",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1TZ2rBmECW",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1me2rblecx",
+      "title": "【安大红月动漫社】月安纪单品——狼狈不堪地夺回本属于我们的全部荣耀",
+      "title_short": "【安大红月动漫社】月安纪单品——狼狈不堪地夺回本属于我们的全部荣耀",
+      "title_alt": [],
+      "description_raw": "安大红月动漫社月安纪单品——狼狈不堪地夺回本属于我们的全部荣耀",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-08T12:19:31.000+08:00",
+      "published_at_raw": "2025-12-08 12:19:31",
+      "school_ids": [
+        "school-csv-102"
+      ],
+      "club_ids": [
+        "club-csv-102"
+      ],
+      "club_names_raw": [
+        "红月动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "安大红月动漫社月安纪单品——狼狈不堪地夺回本属于我们的全部荣耀",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1ME2rBLEcX",
+          "url": "https://www.bilibili.com/video/BV1ME2rBLEcX"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1ME2rBLEcX",
+        "url": "https://www.bilibili.com/video/BV1ME2rBLEcX",
+        "uploader": "红月动漫社",
+        "uid": "20885941",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW21",
+        "number": 21,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1ME2rBLEcX",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1ME2rBLEcX",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1co2kbmene",
+      "title": "百变39...",
+      "title_short": "百变39...",
+      "title_alt": [],
+      "description_raw": "来自神秘投稿...",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-08T16:54:19.000+08:00",
+      "published_at_raw": "2025-12-08 16:54:19",
+      "school_ids": [
+        "school-chd"
+      ],
+      "club_ids": [
+        "club-chd-xinkong"
+      ],
+      "club_names_raw": [
+        "新空动漫社"
+      ],
+      "uploader_id": "uploader-xinkong",
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "来自神秘投稿...",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1co2kBMEne",
+          "url": "https://www.bilibili.com/video/BV1co2kBMEne"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1co2kBMEne",
+        "url": "https://www.bilibili.com/video/BV1co2kBMEne",
+        "uploader": "新空动漫社空空娘",
+        "uid": "292192389",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW22",
+        "number": 22,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1co2kBMEne",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1co2kBMEne",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1jdm9bheak",
+      "title": "【混沌布吉十不可思议的wonderg二游】全网最尊重玛得玛得玛得的瓦斯40号（给大学迎新晚会一点瓦斯震撼）",
+      "title_short": "【混沌布吉十不可思议的wonderg二游】全网最尊重玛得玛得玛得的瓦斯40号（给大学迎新晚会一点瓦斯震撼）",
+      "title_alt": [],
+      "description_raw": "-",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-13T15:51:50.000+08:00",
+      "published_at_raw": "2025-12-13 15:51:50",
+      "school_ids": [
+        "school-csv-160"
+      ],
+      "club_ids": [
+        "club-csv-160"
+      ],
+      "club_names_raw": [
+        "杭职Phoenix动漫协会"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "-",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1jdm9BhEAK",
+          "url": "https://www.bilibili.com/video/BV1jdm9BhEAK"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1jdm9BhEAK",
+        "url": "https://www.bilibili.com/video/BV1jdm9BhEAK",
+        "uploader": "杭职Phoenix动漫协会",
+        "uid": "40221994",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW23",
+        "number": 23,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1jdm9BhEAK",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1jdm9BhEAK",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1wymqbbex2",
+      "title": "【WOTA艺】九九八十一 在北京大学社团风向标上爬台",
+      "title_short": "【WOTA艺】九九八十一 在北京大学社团风向标上爬台",
+      "title_alt": [],
+      "description_raw": "恭喜北京大学学生元火动漫社获得2024-2025年度北京大学品牌社团！！！\n\n作为最终评选的一环，每个社团要出一个节目进行风采展示\n很荣幸能被邀请，带领水月界隈以及清华水木界隈的同学爬台打了《九九八十一》\n在此感谢元火动漫社的肯定以及友校水木界隈的支援\n\n祝愿元火动漫社能够越办越好",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-13T18:00:00.000+08:00",
+      "published_at_raw": "2025-12-13 18:00:00",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "恭喜北京大学学生元火动漫社获得2024-2025年度北京大学品牌社团！！！\n\n作为最终评选的一环，每个社团要出一个节目进行风采展示\n很荣幸能被邀请，带领水月界隈以及清华水木界隈的同学爬台打了《九九八十一》\n在此感谢元火动漫社的肯定以及友校水木界隈的支援\n\n祝愿元火动漫社能够越办越好",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1WYmQBBEx2",
+          "url": "https://www.bilibili.com/video/BV1WYmQBBEx2"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1WYmQBBEx2",
+        "url": "https://www.bilibili.com/video/BV1WYmQBBEx2",
+        "uploader": "水月Mizuki公式",
+        "uid": "270785847",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW24",
+        "number": 24,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1WYmQBBEx2",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1WYmQBBEx2",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1bvmzb1ese",
+      "title": "2025神寂宅舞小分队——《猛毒》",
+      "title_short": "2025神寂宅舞小分队——《猛毒》",
+      "title_alt": [],
+      "description_raw": "感谢萌舞部的米娜桑！！",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-13T23:24:15.000+08:00",
+      "published_at_raw": "2025-12-13 23:24:15",
+      "school_ids": [
+        "school-csv-384"
+      ],
+      "club_ids": [
+        "club-csv-384"
+      ],
+      "club_names_raw": [
+        "极地娘的回忆录"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "感谢萌舞部的米娜桑！！",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1BVmZB1ESE",
+          "url": "https://www.bilibili.com/video/BV1BVmZB1ESE"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1BVmZB1ESE",
+        "url": "https://www.bilibili.com/video/BV1BVmZB1ESE",
+        "uploader": "极地娘的回忆录",
+        "uid": "2123887037",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW25",
+        "number": 25,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1BVmZB1ESE",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1BVmZB1ESE",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1bvmzb1euz",
+      "title": "2025神寂宅舞小分队——《Mr.showtime》",
+      "title_short": "2025神寂宅舞小分队——《Mr.showtime》",
+      "title_alt": [],
+      "description_raw": "感谢萌舞部的米娜桑！！！",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-13T23:24:43.000+08:00",
+      "published_at_raw": "2025-12-13 23:24:43",
+      "school_ids": [
+        "school-csv-384"
+      ],
+      "club_ids": [
+        "club-csv-384"
+      ],
+      "club_names_raw": [
+        "极地娘的回忆录"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "感谢萌舞部的米娜桑！！！",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1BVmZB1EUZ",
+          "url": "https://www.bilibili.com/video/BV1BVmZB1EUZ"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1BVmZB1EUZ",
+        "url": "https://www.bilibili.com/video/BV1BVmZB1EUZ",
+        "uploader": "极地娘的回忆录",
+        "uid": "2123887037",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW26",
+        "number": 26,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1BVmZB1EUZ",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1BVmZB1EUZ",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1dnm2b3exs",
+      "title": "【礼帽×鱼安】小小的我|身高差最还原的一集~",
+      "title_short": "【礼帽×鱼安】小小的我|身高差最还原的一集~",
+      "title_alt": [],
+      "description_raw": "原创振付：【【weni】小小的我 | ちっちゃな私【原创编舞】】 https://www.bilibili.com/video/BV1pbVgznEw7/?share_source=copy_web&vd_source=fdcca361eb0ca047251cfb9a3c6921ba\n大我：螈@某科学的Xty和鱼安  \n摄影：@文明不精神_  \n内耗也好不安也好，都请抱抱超级棒的自己吧！\n希望看了这个视频的你能够开心一点!\n感谢@枫辰於理 施工的字幕！",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-14T11:00:00.000+08:00",
+      "published_at_raw": "2025-12-14 11:00:00",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "原创振付：【【weni】小小的我 | ちっちゃな私【原创编舞】】 https://www.bilibili.com/video/BV1pbVgznEw7/?share_source=copy_web&vd_source=fdcca361eb0ca047251cfb9a3c6921ba\n大我：螈@某科学的Xty和鱼安  \n摄影：@文明不精神_  \n内耗也好不安也好，都请抱抱超级棒的自己吧！\n希望看了这个视频的你能够开心一点!\n感谢@枫辰於理 施工的字幕！",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1dnm2B3EXs",
+          "url": "https://www.bilibili.com/video/BV1dnm2B3EXs"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1dnm2B3EXs",
+        "url": "https://www.bilibili.com/video/BV1dnm2B3EXs",
+        "uploader": "礼帽礼帽礼帽",
+        "uid": "109351882",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW27",
+        "number": 27,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1dnm2B3EXs",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1dnm2B3EXs",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1seqvbmed2",
+      "title": "双倍元气暴击！遮阳伞汽水+more jump more二连跳！【元火动漫社27周年社庆单品】",
+      "title_short": "双倍元气暴击！遮阳伞汽水+more jump more二连跳！【元火动漫社27周年社庆单品】",
+      "title_alt": [],
+      "description_raw": "舞蹈参考：BV17GNaeXEMo  BV1hA411Z7d6\n桃井爱莉：殷殷樱樱\n花里实乃理：雪球\n桐谷遥：拓扑\n日野森雫：千雪\n初音未来：meno",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-17T17:00:00.000+08:00",
+      "published_at_raw": "2025-12-17 17:00:00",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "舞蹈参考：BV17GNaeXEMo  BV1hA411Z7d6\n桃井爱莉：殷殷樱樱\n花里实乃理：雪球\n桐谷遥：拓扑\n日野森雫：千雪\n初音未来：meno",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1sEqVBMEd2",
+          "url": "https://www.bilibili.com/video/BV1sEqVBMEd2"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1sEqVBMEd2",
+        "url": "https://www.bilibili.com/video/BV1sEqVBMEd2",
+        "uploader": "-拓扑流形-",
+        "uid": "362893370",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW28",
+        "number": 28,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1sEqVBMEd2",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1sEqVBMEd2",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1rdqdbqejf",
+      "title": "【元火动漫社】2025秋季晚会ED合集",
+      "title_short": "【元火动漫社】2025秋季晚会ED合集",
+      "title_alt": [],
+      "description_raw": "谢谢大家。我们春天再见！\n\n\n\n\n使用的火车站和花园素材获取于 sketchfab，分别由 Igor Tretyakov 和 libblekibble 在 CC-BY 4.0 协议下授权。",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-18T23:50:49.000+08:00",
+      "published_at_raw": "2025-12-18 23:50:49",
+      "school_ids": [
+        "school-pku"
+      ],
+      "club_ids": [
+        "club-pku-yuanhuo"
+      ],
+      "club_names_raw": [
+        "元火originalfire"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "谢谢大家。我们春天再见！\n\n\n\n\n使用的火车站和花园素材获取于 sketchfab，分别由 Igor Tretyakov 和 libblekibble 在 CC-BY 4.0 协议下授权。",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1rdqDBqEjF",
+          "url": "https://www.bilibili.com/video/BV1rdqDBqEjF"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1rdqDBqEjF",
+        "url": "https://www.bilibili.com/video/BV1rdqDBqEjF",
+        "uploader": "元火OriginalFire",
+        "uid": "347720468",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW29",
+        "number": 29,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1rdqDBqEjF",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1rdqDBqEjF",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1tub7b9eee",
+      "title": "【PJSK圣诞作/プロセカ】✨在四位数一小时的剧院录ws是一种什么样的体验？！点击即看灯光超还原的🎄🔔灯丝狂热 / Filament Fever🎭🎶",
+      "title_short": "【PJSK圣诞作/プロセカ】✨在四位数一小时的剧院录ws是一种什么样的体验？！点击即看灯光超还原的🎄🔔灯丝狂热 / Filament Fever🎭🎶",
+      "title_alt": [],
+      "description_raw": "圣诞钟声即将敲响——\nWonderlands × Showtime & Meiko再次登上舞台，在被灯丝点亮的剧院中，献上只属于这个圣夜的狂热演出！\n愿这份炽热的光，照亮大家的冬夜，让所有人都能绽放笑容！！！\n🎄✨米娜——Merry Christmas！！！✨🔔\n\n👑Wonderlands × Showtime👑\n天马司-南常@幽澜丷墨汐   从录舞到成品出来整个过程都像梦一样……真的很喜欢灯丝这首歌也很喜欢这个编舞，特别特别特别开心！！我要搞一辈子瓦斯！\n凤笑梦-落浅@X-Yours  ：第一次在这么贵的场地录舞 但是真好看！请欣赏👋\n草薙宁宁-苏林@苏林aaa_  ：圆梦作！终于把ws搬进剧院了！🥰\n神代类-琼川@王京_川  ：🎄麦哩可丽斯马斯🎄——米娜桑^\nMeiko-flona@flona今天跳舞了吗  ：这就是我们的羁绊！只录了三遍全曲🥰\n\n摄影：逸散@龙门普通市民  \n剪辑：法伊@ohi法伊  \n后勤感谢：焦糖@橙汁汁汁汁_  、Nyx@Nyxさん  、亚可@四脚蛇的春天  \n封面：南常\n\n振付参考：BV1BG411D7dM\n音源：『フィラメントフィーバー』\nワンダーランズ×ショウタイム × MEIKO\n作詞：栗山夕璃\n作曲：栗山夕璃",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-24T19:03:50.000+08:00",
+      "published_at_raw": "2025-12-24 19:03:50",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "圣诞钟声即将敲响——\nWonderlands × Showtime & Meiko再次登上舞台，在被灯丝点亮的剧院中，献上只属于这个圣夜的狂热演出！\n愿这份炽热的光，照亮大家的冬夜，让所有人都能绽放笑容！！！\n🎄✨米娜——Merry Christmas！！！✨🔔\n\n👑Wonderlands × Showtime👑\n天马司-南常@幽澜丷墨汐   从录舞到成品出来整个过程都像梦一样……真的很喜欢灯丝这首歌也很喜欢这个编舞，特别特别特别开心！！我要搞一辈子瓦斯！\n凤笑梦-落浅@X-Yours  ：第一次在这么贵的场地录舞 但是真好看！请欣赏👋\n草薙宁宁-苏林@苏林aaa_  ：圆梦作！终于把ws搬进剧院了！🥰\n神代类-琼川@王京_川  ：🎄麦哩可丽斯马斯🎄——米娜桑^\nMeiko-flona@flona今天跳舞了吗  ：这就是我们的羁绊！只录了三遍全曲🥰\n\n摄影：逸散@龙门普通市民  \n剪辑：法伊@ohi法伊  \n后勤感谢：焦糖@橙汁汁汁汁_  、Nyx@Nyxさん  、亚可@四脚蛇的春天  \n封面：南常\n\n振付参考：BV1BG411D7dM\n音源：『フィラメントフィーバー』\nワンダーランズ×ショウタイム × MEIKO\n作詞：栗山夕璃\n作曲：栗山夕璃",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1tuB7B9EeE",
+          "url": "https://www.bilibili.com/video/BV1tuB7B9EeE"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1tuB7B9EeE",
+        "url": "https://www.bilibili.com/video/BV1tuB7B9EeE",
+        "uploader": "幽澜丷墨汐",
+        "uid": "354764077",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW30",
+        "number": 30,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1tuB7B9EeE",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1tuB7B9EeE",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1g7bubsexv",
+      "title": "【积木之森】南大dm晚会上的Mr.showtime",
+      "title_short": "【积木之森】南大dm晚会上的Mr.showtime",
+      "title_alt": [],
+      "description_raw": "非常感谢@南京大学CAC动漫社  的邀请现场氛围超级好！！\n振付：BV1mKD6YZEjT\n音频：BV1Uk4y1F745（白玲版中文填词）\n背屏：BV1x85RzHECY（感谢@慕梓sasasa  老师的视频！）\n\n总之以下是五个当时上场前饥肠辘辘的人\nY字バランスのせいな/司位：酒柠鸭@酒柠鸭  \nすぅねこ/姆位：令狐轩@令狐龙吟 \n水無月リカ/类位：茶咲@水上書 \nわに/宁位：忆柠@_Aurelia \nかずは/luka位：鹿宁@鹿宁Luni",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-25T18:00:00.000+08:00",
+      "published_at_raw": "2025-12-25 18:00:00",
+      "school_ids": [
+        "school-njit"
+      ],
+      "club_ids": [
+        "club-njit-jimuzhisen"
+      ],
+      "club_names_raw": [
+        "积木之森动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "非常感谢@南京大学CAC动漫社  的邀请现场氛围超级好！！\n振付：BV1mKD6YZEjT\n音频：BV1Uk4y1F745（白玲版中文填词）\n背屏：BV1x85RzHECY（感谢@慕梓sasasa  老师的视频！）\n\n总之以下是五个当时上场前饥肠辘辘的人\nY字バランスのせいな/司位：酒柠鸭@酒柠鸭  \nすぅねこ/姆位：令狐轩@令狐龙吟 \n水無月リカ/类位：茶咲@水上書 \nわに/宁位：忆柠@_Aurelia \nかずは/luka位：鹿宁@鹿宁Luni",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1g7BUBSExv",
+          "url": "https://www.bilibili.com/video/BV1g7BUBSExv"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1g7BUBSExv",
+        "url": "https://www.bilibili.com/video/BV1g7BUBSExv",
+        "uploader": "积木之森动漫社",
+        "uid": "6932519",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW31",
+        "number": 31,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1g7BUBSExv",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1g7BUBSExv",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv14qb6bwey5",
+      "title": "【PJSK】Mr.Showtime 向着那宛如抓不住，触不及的祈愿星✨，架起一副梯子，是时候攀登了，梦想家们！",
+      "title_short": "【PJSK】Mr.Showtime 向着那宛如抓不住，触不及的祈愿星✨，架起一副梯子，是时候攀登了，梦想家们！",
+      "title_alt": [],
+      "description_raw": "なら ひとりぼっちじゃ つまらないでしょう\nカオスなメンバー集めて\nあの星を目指せ⭐\n\n封面从左到右依次为：\n类位：@小柊sama  \n姆位：@末源ty  \n司位：@水落断念喵  \nluka位：@水滴滴滴滴滴滴滴滴  \n宁位：@MiHotel  \n\n摄影：@香坂桥  \n导演：水滴\n后期：香坂桥﻿、小柊、水滴\n\n参考振付：BV1mKD6YZEjT",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-27T12:28:40.000+08:00",
+      "published_at_raw": "2025-12-27 12:28:40",
+      "school_ids": [
+        "school-csv-302"
+      ],
+      "club_ids": [
+        "club-csv-302"
+      ],
+      "club_names_raw": [
+        "福州大学团子动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "なら ひとりぼっちじゃ つまらないでしょう\nカオスなメンバー集めて\nあの星を目指せ⭐\n\n封面从左到右依次为：\n类位：@小柊sama  \n姆位：@末源ty  \n司位：@水落断念喵  \nluka位：@水滴滴滴滴滴滴滴滴  \n宁位：@MiHotel  \n\n摄影：@香坂桥  \n导演：水滴\n后期：香坂桥﻿、小柊、水滴\n\n参考振付：BV1mKD6YZEjT",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV14QB6BWEY5",
+          "url": "https://www.bilibili.com/video/BV14QB6BWEY5"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV14QB6BWEY5",
+        "url": "https://www.bilibili.com/video/BV14QB6BWEY5",
+        "uploader": "FZU团子动漫社",
+        "uid": "393205107",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW32",
+        "number": 32,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV14QB6BWEY5",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV14QB6BWEY5",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv15dv8bce8f",
+      "title": "【WOTA艺】君の神様になりたい。【2025深蓝动漫节爬台】",
+      "title_short": "【WOTA艺】君の神様になりたい。【2025深蓝动漫节爬台】",
+      "title_alt": [],
+      "description_raw": "你是谁?请支持黑柿子！\n\n——————分割线——————\nDark Blue Project深蓝界隈参上！\n（从左到右）\n一番：（主歌）仙人球 卡魄卡 羽虫 星月 王羡\n   （副歌）陌然 Letter 羽虫 不想当学渣 幻想\n二番：（solo十拳剑·鲜血）Z先生\n（主歌）Z先生 鸢\n   （副歌）王羡 仙人球 幻想 萧子墨 凪辰\n三番：（千手）无桐 Z先生 鸢 猫猫 百合\n   （副歌）鸢 猫猫 羽虫 百合 凪辰\n（solo月魂刀）Z先生\n（雷蛇、天照改）全体\n（solo mega)羽虫\n\n——————分割线——————\n以下是爬台成员们的留言（持续上传ing）\n群苦工：workwork\n凪辰:/企鹅挥手\n幻想の魔术：本人从未在互联网上诋毁过ygfn女士\n无桐：光棒（已深度思考1分40秒）：飞了\n不可名状的Z先生：爬台爽爽爬台台爽爬爬爽台\n鸢：这里没有wotagay\n去年被高数抽今年被线代抽，其实我是老抽：明年也要一起打光棒好吗好的\n羡王羡王羡:嘿嘿，有点死了。嘻嘻，怎么活着。哈哈，棒子飞了\n仙人球：左右不分，能开就是好太极\nLetter：很荣幸有这次爬台的机会，下次还来\n不想当学渣：我永远喜欢能天使😊\n卡魄卡：saki酱●▛▙saki酱●▛▙saki酱●▛▙saki酱●▛▙saki酱●▛▙saki酱●▛▙\n星月：STARDUST \n百合爱喵：想和深蓝的每一位结婚……\n想舔牢茜",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-30T15:15:02.000+08:00",
+      "published_at_raw": "2025-12-30 15:15:02",
+      "school_ids": [
+        "school-dlmu"
+      ],
+      "club_ids": [
+        "club-dlmu-darkblue"
+      ],
+      "club_names_raw": [
+        "DarkBlue深蓝动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "你是谁?请支持黑柿子！\n\n——————分割线——————\nDark Blue Project深蓝界隈参上！\n（从左到右）\n一番：（主歌）仙人球 卡魄卡 羽虫 星月 王羡\n   （副歌）陌然 Letter 羽虫 不想当学渣 幻想\n二番：（solo十拳剑·鲜血）Z先生\n（主歌）Z先生 鸢\n   （副歌）王羡 仙人球 幻想 萧子墨 凪辰\n三番：（千手）无桐 Z先生 鸢 猫猫 百合\n   （副歌）鸢 猫猫 羽虫 百合 凪辰\n（solo月魂刀）Z先生\n（雷蛇、天照改）全体\n（solo mega)羽虫\n\n——————分割线——————\n以下是爬台成员们的留言（持续上传ing）\n群苦工：workwork\n凪辰:/企鹅挥手\n幻想の魔术：本人从未在互联网上诋毁过ygfn女士\n无桐：光棒（已深度思考1分40秒）：飞了\n不可名状的Z先生：爬台爽爽爬台台爽爬爬爽台\n鸢：这里没有wotagay\n去年被高数抽今年被线代抽，其实我是老抽：明年也要一起打光棒好吗好的\n羡王羡王羡:嘿嘿，有点死了。嘻嘻，怎么活着。哈哈，棒子飞了\n仙人球：左右不分，能开就是好太极\nLetter：很荣幸有这次爬台的机会，下次还来\n不想当学渣：我永远喜欢能天使😊\n卡魄卡：saki酱●▛▙saki酱●▛▙saki酱●▛▙saki酱●▛▙saki酱●▛▙saki酱●▛▙\n星月：STARDUST \n百合爱喵：想和深蓝的每一位结婚……\n想舔牢茜",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV15dv8BcE8F",
+          "url": "https://www.bilibili.com/video/BV15dv8BcE8F"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV15dv8BcE8F",
+        "url": "https://www.bilibili.com/video/BV15dv8BcE8F",
+        "uploader": "DarkBlue深蓝动漫社",
+        "uid": "442778569",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW33",
+        "number": 33,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV15dv8BcE8F",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV15dv8BcE8F",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1fvimbge4s",
+      "title": "【wota艺】猛独が襲う 东西应援团 2025年末企划",
+      "title_short": "【wota艺】猛独が襲う 东西应援团 2025年末企划",
+      "title_alt": [],
+      "description_raw": "虽然是“猛独侵袭”，但是这一年来，应援团却是在不断摆脱“孤独”的。\n去年还在感叹沉寂了三年多的企划终于再次启动，24届的小朋友为应援团带来了元气与活力。但是一个寒假过去，浩浩荡荡的小朋友们却只剩下一两个，我们多多少少再次尝到了“猛独侵袭”的滋味。\n“恍惚间，身边被“独”围绕。”\n但我们没有就此放弃。\n和24届的小孩再一次踏上专场的舞台，奔向凝聚所有人所思所愿的[DAYS OF DASH]；\n将白日梦也化为真实，以一首[Daydream Warrior]第一次踏上学校之外的舞台。\n“我可能永远都不会忘掉上台之前双手从胳膊到指尖都如通电般发麻的感觉”\n我们始终保持自己的步调，直到又一个10月到来。\n令人惊喜的是，虽然25届的小朋友相比24届更少，但每个人的热情都更甚于以往，甚至除了初心者之外，还有在高中时期就开始接触wota艺的实际上的“前辈”加入。\n回望这一年，如果说之前的应援团经历了低谷的话，我想我们现在可以说我们不仅走出来了，而且还能向更高、更远的地方迈进。\n现在，我们可以去实现我们的[Daydream]了。\n\n感谢依旧在东西应援团发光发热，指引教学大家的老前辈@可调戏の伊卡  @卡比兽的天毛  \n\n以及所有参与企划录制的大小朋友@Tranceformerr   @白井黑子的风纪袖章_  @某仁です   @鼓手虹夏酱   @烟兮-微波   @佐佐木翔音official   @彻底",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2025,
+      "published_at": "2025-12-31T20:00:00.000+08:00",
+      "published_at_raw": "2025-12-31 20:00:00",
+      "school_ids": [
+        "school-znufe"
+      ],
+      "club_ids": [
+        "club-znufe-dongxi"
+      ],
+      "club_names_raw": [
+        "中南大东西动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "虽然是“猛独侵袭”，但是这一年来，应援团却是在不断摆脱“孤独”的。\n去年还在感叹沉寂了三年多的企划终于再次启动，24届的小朋友为应援团带来了元气与活力。但是一个寒假过去，浩浩荡荡的小朋友们却只剩下一两个，我们多多少少再次尝到了“猛独侵袭”的滋味。\n“恍惚间，身边被“独”围绕。”\n但我们没有就此放弃。\n和24届的小孩再一次踏上专场的舞台，奔向凝聚所有人所思所愿的[DAYS OF DASH]；\n将白日梦也化为真实，以一首[Daydream Warrior]第一次踏上学校之外的舞台。\n“我可能永远都不会忘掉上台之前双手从胳膊到指尖都如通电般发麻的感觉”\n我们始终保持自己的步调，直到又一个10月到来。\n令人惊喜的是，虽然25届的小朋友相比24届更少，但每个人的热情都更甚于以往，甚至除了初心者之外，还有在高中时期就开始接触wota艺的实际上的“前辈”加入。\n回望这一年，如果说之前的应援团经历了低谷的话，我想我们现在可以说我们不仅走出来了，而且还能向更高、更远的地方迈进。\n现在，我们可以去实现我们的[Daydream]了。\n\n感谢依旧在东西应援团发光发热，指引教学大家的老前辈@可调戏の伊卡  @卡比兽的天毛  \n\n以及所有参与企划录制的大小朋友@Tranceformerr   @白井黑子的风纪袖章_  @某仁です   @鼓手虹夏酱   @烟兮-微波   @佐佐木翔音official   @彻底",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1fViMBGE4s",
+          "url": "https://www.bilibili.com/video/BV1fViMBGE4s"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1fViMBGE4s",
+        "url": "https://www.bilibili.com/video/BV1fViMBGE4s",
+        "uploader": "中南大东西动漫社",
+        "uid": "10284760",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW34",
+        "number": 34,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1fViMBGE4s",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1fViMBGE4s",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1rsimbmexw",
+      "title": "【PJSK元旦作/プロセカ】🎆✨新年也要Wonderhoi！🥳瓦斯来给大家拜年啦！🧧いーあるふぁんくらぶ（1 2 FanClub ）🎇✨",
+      "title_short": "【PJSK元旦作/プロセカ】🎆✨新年也要Wonderhoi！🥳瓦斯来给大家拜年啦！🧧いーあるふぁんくらぶ（1 2 FanClub ）🎇✨",
+      "title_alt": [],
+      "description_raw": "好好大家～ご机嫌いかが～？\nWonderlands × Showtime & RIN来给大家拜年啦！！新的一年也要为大家带来笑容！！！\n米娜桑！我爱你们！！！新年快乐wonderhoi！！！\n\n👑Wonderlands × Showtime👑\n天马司-南常@幽澜丷墨汐  ：新年嚎！！！祝大家都顺顺利利天天开心！\n凤笑梦-秋裤@秋裤_眠   ：泥嚎！蟹蟹！窝爱泥！\n草薙宁宁-苏林@苏林aaa_  ：新年快乐！祝大家新年好运连连！感觉自己终于有了点捏味！\n神代类-琼川@王京_川  ：新年快乐！！！米娜桑^\nRin-flona@flona今天跳舞了吗  ：新年快乐！\n\n摄影：逸散@龙门普通市民  \n后勤感谢：亚可@四脚蛇的春天  \n剪辑：南常: 再也不背光录舞了（抹泪）\n封面：南常\n\n振付参考：BV15m5jzxEqJ\n音源：BV1gL4y1M7ig\n『いーあるふぁんくらぶ』\nワンダーランズ×ショウタイム × RIN\n作詞：みきとP\n作曲：みきとP",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-01T12:00:00.000+08:00",
+      "published_at_raw": "2026-01-01 12:00:00",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "好好大家～ご机嫌いかが～？\nWonderlands × Showtime & RIN来给大家拜年啦！！新的一年也要为大家带来笑容！！！\n米娜桑！我爱你们！！！新年快乐wonderhoi！！！\n\n👑Wonderlands × Showtime👑\n天马司-南常@幽澜丷墨汐  ：新年嚎！！！祝大家都顺顺利利天天开心！\n凤笑梦-秋裤@秋裤_眠   ：泥嚎！蟹蟹！窝爱泥！\n草薙宁宁-苏林@苏林aaa_  ：新年快乐！祝大家新年好运连连！感觉自己终于有了点捏味！\n神代类-琼川@王京_川  ：新年快乐！！！米娜桑^\nRin-flona@flona今天跳舞了吗  ：新年快乐！\n\n摄影：逸散@龙门普通市民  \n后勤感谢：亚可@四脚蛇的春天  \n剪辑：南常: 再也不背光录舞了（抹泪）\n封面：南常\n\n振付参考：BV15m5jzxEqJ\n音源：BV1gL4y1M7ig\n『いーあるふぁんくらぶ』\nワンダーランズ×ショウタイム × RIN\n作詞：みきとP\n作曲：みきとP",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1rSiMBmEXW",
+          "url": "https://www.bilibili.com/video/BV1rSiMBmEXW"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1rSiMBmEXW",
+        "url": "https://www.bilibili.com/video/BV1rSiMBmEXW",
+        "uploader": "幽澜丷墨汐",
+        "uid": "354764077",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW35",
+        "number": 35,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1rSiMBmEXW",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1rSiMBmEXW",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1okvubde6v",
+      "title": "【西农yui动漫社】꙳.🧨扬旗鸣鼓🧨꙳. |金鼓鸣响点燃全场",
+      "title_short": "【西农yui动漫社】꙳.🧨扬旗鸣鼓🧨꙳. |金鼓鸣响点燃全场",
+      "title_alt": [],
+      "description_raw": "本家PV：扬旗鸣鼓 BV1mb4y1E7RF @丨闹闹丶丨  \n本家振付：BV1uF4m1g7H9 @紅葉葉也是蠢蠢w  \n\n摄影：HB@祈星の愚者  \n后期：瓜咩@瓜咩那塞w  \n舞者：玝苓（黑红lo裙）@v我玝苓  ：新年快乐，vivo50！\n           狸子（红色腿套）@liziwantstayhome  ：2026新年快乐！！！新的一年六六大顺！！！\n           乌江鱼（深棕罗马卷发）@圥忈-乌江鱼  ：又是没放炮的一次元旦晚会，喜\n           星子（纯白发包）@星子やばい  ：和大家一起的最后一次元旦晚会，依旧很快乐！\n           泠霖（唯一男）@摸鱼的泠霖  ：希望大家的烦恼都在新的一年如扬旗飘走随鼓声消散！\n           非鱼欣（金色腰带）@變成土豆泥  ：祝大家新年快乐！今年更更更更更更更更好\n           瓜咩（蓝色下裙）@瓜咩那塞w  ：瓜瓜祝大家新的一年顶呱呱~\n           鱼宝（双丸子头）：祝大家马上成功～\n           贝贝（白红lo）\n           \n\n祝大家元旦快乐！恭喜发财！万事顺意！\n\n1p是剪辑过的版本，新手剪辑多多包涵口牙><；2p是原原的片，包涵成员的新年祝福的intro（以及被弄错音频的百米冲刺）还有片尾的祝福，说的是“元旦快乐，马年大吉”，是我们诚挚的祝福哦",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-01T16:43:41.000+08:00",
+      "published_at_raw": "2026-01-01 16:43:41",
+      "school_ids": [
+        "school-nwafu"
+      ],
+      "club_ids": [
+        "club-nwafu-yui"
+      ],
+      "club_names_raw": [
+        "西农YUI动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "本家PV：扬旗鸣鼓 BV1mb4y1E7RF @丨闹闹丶丨  \n本家振付：BV1uF4m1g7H9 @紅葉葉也是蠢蠢w  \n\n摄影：HB@祈星の愚者  \n后期：瓜咩@瓜咩那塞w  \n舞者：玝苓（黑红lo裙）@v我玝苓  ：新年快乐，vivo50！\n           狸子（红色腿套）@liziwantstayhome  ：2026新年快乐！！！新的一年六六大顺！！！\n           乌江鱼（深棕罗马卷发）@圥忈-乌江鱼  ：又是没放炮的一次元旦晚会，喜\n           星子（纯白发包）@星子やばい  ：和大家一起的最后一次元旦晚会，依旧很快乐！\n           泠霖（唯一男）@摸鱼的泠霖  ：希望大家的烦恼都在新的一年如扬旗飘走随鼓声消散！\n           非鱼欣（金色腰带）@變成土豆泥  ：祝大家新年快乐！今年更更更更更更更更好\n           瓜咩（蓝色下裙）@瓜咩那塞w  ：瓜瓜祝大家新的一年顶呱呱~\n           鱼宝（双丸子头）：祝大家马上成功～\n           贝贝（白红lo）\n           \n\n祝大家元旦快乐！恭喜发财！万事顺意！\n\n1p是剪辑过的版本，新手剪辑多多包涵口牙><；2p是原原的片，包涵成员的新年祝福的intro（以及被弄错音频的百米冲刺）还有片尾的祝福，说的是“元旦快乐，马年大吉”，是我们诚挚的祝福哦",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1okvUBDE6v",
+          "url": "https://www.bilibili.com/video/BV1okvUBDE6v"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1okvUBDE6v",
+        "url": "https://www.bilibili.com/video/BV1okvUBDE6v",
+        "uploader": "西农YUI动漫社",
+        "uid": "20413390",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW36",
+        "number": 36,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1okvUBDE6v",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1okvUBDE6v",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1drvubke2g",
+      "title": "【彩翼动漫协会】★2026元旦快闪★ Chocolate Box\\可以收到你的巧克力吗",
+      "title_short": "【彩翼动漫协会】★2026元旦快闪★ Chocolate Box\\可以收到你的巧克力吗",
+      "title_alt": [],
+      "description_raw": "歌曲：Clocolate Box\\可以收到你的巧克力吗\n编舞：melochin\n出演舞者：却真 芋头 我好饿 寻音 茶白 三夕 幽绮 千珂 沈沄荟 免纸 大头 酒心霉 悦悦\n\n后勤\n懒惰阿宅 阿克 墨染 笙歌 yze JUKKC\n\n摄影后期\n茶壶 羽月影 shiyu84\n\n出品\n广科彩翼动漫协会",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-01T17:18:53.000+08:00",
+      "published_at_raw": "2026-01-01 17:18:53",
+      "school_ids": [
+        "school-csv-116"
+      ],
+      "club_ids": [
+        "club-csv-116"
+      ],
+      "club_names_raw": [
+        "广科彩翼动漫协会"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "歌曲：Clocolate Box\\可以收到你的巧克力吗\n编舞：melochin\n出演舞者：却真 芋头 我好饿 寻音 茶白 三夕 幽绮 千珂 沈沄荟 免纸 大头 酒心霉 悦悦\n\n后勤\n懒惰阿宅 阿克 墨染 笙歌 yze JUKKC\n\n摄影后期\n茶壶 羽月影 shiyu84\n\n出品\n广科彩翼动漫协会",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1DRvUBkE2g",
+          "url": "https://www.bilibili.com/video/BV1DRvUBkE2g"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1DRvUBkE2g",
+        "url": "https://www.bilibili.com/video/BV1DRvUBkE2g",
+        "uploader": "广科彩翼动漫协会",
+        "uid": "20938998",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW37",
+        "number": 37,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1DRvUBkE2g",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1DRvUBkE2g",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1hrvsbaeug",
+      "title": "【Lollitop宅舞团】🍧遮阳伞汽水+MORE! JUMP! MORE!⭐二连跳 | Dance Master舞台实录",
+      "title_short": "【Lollitop宅舞团】🍧遮阳伞汽水+MORE! JUMP! MORE!⭐二连跳 | Dance Master舞台实录",
+      "title_alt": [],
+      "description_raw": "初音未来：猫猫鱼\n花里实乃里：阿槿\n桐谷遥：星际小猫\n桃井爱莉：杂食妙啊\n日野森雫：头孢菌素\n摄影：星夜\n\n猫猫鱼：非常幸福的舞台！明年继续more more jump！\n阿槿：冬天也可以跳遮阳伞汽水！（什）非常好晚会非常好爬台感谢大家所有人🥰\n杂食妙啊：一开始对于爬台很惶恐来着，但在队友们的陪伴支持和观众的超大应援声中迷失自我，现已戒断反应（喂）要一直元气地more more jump哇！\n星际小猫：在大家的call声中迷失自我.jpg之后会继续kirakira的！\n头孢菌素：特别特别感动的经历🥰能站上舞台真是太好了！（放炮致歉",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-02T12:00:00.000+08:00",
+      "published_at_raw": "2026-01-02 12:00:00",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "初音未来：猫猫鱼\n花里实乃里：阿槿\n桐谷遥：星际小猫\n桃井爱莉：杂食妙啊\n日野森雫：头孢菌素\n摄影：星夜\n\n猫猫鱼：非常幸福的舞台！明年继续more more jump！\n阿槿：冬天也可以跳遮阳伞汽水！（什）非常好晚会非常好爬台感谢大家所有人🥰\n杂食妙啊：一开始对于爬台很惶恐来着，但在队友们的陪伴支持和观众的超大应援声中迷失自我，现已戒断反应（喂）要一直元气地more more jump哇！\n星际小猫：在大家的call声中迷失自我.jpg之后会继续kirakira的！\n头孢菌素：特别特别感动的经历🥰能站上舞台真是太好了！（放炮致歉",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1HRvSBaEUG",
+          "url": "https://www.bilibili.com/video/BV1HRvSBaEUG"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1HRvSBaEUG",
+        "url": "https://www.bilibili.com/video/BV1HRvSBaEUG",
+        "uploader": "Lollitop宅舞团",
+        "uid": "453687570",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW38",
+        "number": 38,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1HRvSBaEUG",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1HRvSBaEUG",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1kbvzbhe49",
+      "title": "【WOTA艺/七草界隈】雪がとける前に【2025七草冬日祭单品】",
+      "title_short": "【WOTA艺/七草界隈】雪がとける前に【2025七草冬日祭单品】",
+      "title_alt": [],
+      "description_raw": "“纯白如雪的舞台上，想将这份心意传递给你。”当熟悉的歌声响起，这份雪前的悸动化作浪漫的光影！重获新生的七草界隈卷土重来，诉说一场雪色里未完结的约定——\n\n编排：dp 浪辞\n前奏：团长 雪羽\n一番主歌：墨羽 梦幻 dp 升天 Pigeon\n一番副歌：譚担麵 miss 浪辞 HAc 13ポピパ\n间奏：胧月白雪 汉弗莱\n编排部分：团长 Nighthall dp 凤 雪羽\n大副歌1：团长 譚担麵 浪辞 13ポピパ 雪羽\n大副歌2：Nighthall 譚担麵 miss 浪辞 HAc 13ポピパ 凤\n大副歌3：升天 Nighthall 墨羽 浪辞 梦幻 凤 Pigeon\n尾奏：全员\n后期：浪辞  封面：Nighthall",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-02T18:00:00.000+08:00",
+      "published_at_raw": "2026-01-02 18:00:00",
+      "school_ids": [
+        "school-csv-015"
+      ],
+      "club_ids": [
+        "club-csv-339"
+      ],
+      "club_names_raw": [
+        "华东师大七草动漫协会"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "“纯白如雪的舞台上，想将这份心意传递给你。”当熟悉的歌声响起，这份雪前的悸动化作浪漫的光影！重获新生的七草界隈卷土重来，诉说一场雪色里未完结的约定——\n\n编排：dp 浪辞\n前奏：团长 雪羽\n一番主歌：墨羽 梦幻 dp 升天 Pigeon\n一番副歌：譚担麵 miss 浪辞 HAc 13ポピパ\n间奏：胧月白雪 汉弗莱\n编排部分：团长 Nighthall dp 凤 雪羽\n大副歌1：团长 譚担麵 浪辞 13ポピパ 雪羽\n大副歌2：Nighthall 譚担麵 miss 浪辞 HAc 13ポピパ 凤\n大副歌3：升天 Nighthall 墨羽 浪辞 梦幻 凤 Pigeon\n尾奏：全员\n后期：浪辞  封面：Nighthall",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1kbvZBHE49",
+          "url": "https://www.bilibili.com/video/BV1kbvZBHE49"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1kbvZBHE49",
+        "url": "https://www.bilibili.com/video/BV1kbvZBHE49",
+        "uploader": "华东师大七草动漫协会",
+        "uid": "596049583",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW39",
+        "number": 39,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1kbvZBHE49",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1kbvZBHE49",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1gqivbrezz",
+      "title": "【首师大春日诸白】第26届IJOY×CGF北京国际动漫游戏狂欢节2025年度冠军总决赛 原创填词翻唱 请不要让我的恋情变为悲剧的朱丽叶",
+      "title_short": "【首师大春日诸白】第26届IJOY×CGF北京国际动漫游戏狂欢节2025年度冠军总决赛 原创填词翻唱 请不要让我的恋情变为悲剧的朱丽叶",
+      "title_alt": [],
+      "description_raw": "填词：HoSHIMI\n舞见（封面左到右）：HoSHIMI 萧桑\n摄影：@Sepulveda",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-03T17:11:29.000+08:00",
+      "published_at_raw": "2026-01-03 17:11:29",
+      "school_ids": [
+        "school-cnu"
+      ],
+      "club_ids": [
+        "club-cnu-chunri"
+      ],
+      "club_names_raw": [
+        "春日诸白动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "填词：HoSHIMI\n舞见（封面左到右）：HoSHIMI 萧桑\n摄影：@Sepulveda",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1gqivBrEzZ",
+          "url": "https://www.bilibili.com/video/BV1gqivBrEzZ"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1gqivBrEzZ",
+        "url": "https://www.bilibili.com/video/BV1gqivBrEzZ",
+        "uploader": "春日诸白动漫社",
+        "uid": "49965619",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW40",
+        "number": 40,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1gqivBrEzZ",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1gqivBrEzZ",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1y9iqbbeqj",
+      "title": "【山师集英/冬宅企划】Hand in hand---❄牵起彼此的手❄",
+      "title_short": "【山师集英/冬宅企划】Hand in hand---❄牵起彼此的手❄",
+      "title_alt": [],
+      "description_raw": "一支舞蹈温暖冬季，牵起你我的手，走向更美好的未来！\n山师集英动漫社感谢每一位参与的友友的努力，感谢舞见们努力，感谢摄影后勤老师们付出！\n山师集英冬季宅舞企划 \n类型：翻跳 歌曲出处：BV1XE411s7uG 编舞出处：BV19s411R7t5 \n出镜舞见：绫梦 温筠 筛筛 二十 小咒 于窕 挽欣 新月 鱼鱼  松夏鸢 十字祷   北大路咲  宋柯  Zmxy\n后勤：冲冲 小E 半山   尘妄 胜利羊 芥末烧酒  快斗 宁宁 霍比特花花\n摄影：鸽子\n脚本：绫梦\n后期：半山 \n以上排名顺序不分先后 本次企划活动严格遵守学校规定进行",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-04T12:00:00.000+08:00",
+      "published_at_raw": "2026-01-04 12:00:00",
+      "school_ids": [
+        "school-csv-210"
+      ],
+      "club_ids": [
+        "club-csv-210"
+      ],
+      "club_names_raw": [
+        "山师集英动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "一支舞蹈温暖冬季，牵起你我的手，走向更美好的未来！\n山师集英动漫社感谢每一位参与的友友的努力，感谢舞见们努力，感谢摄影后勤老师们付出！\n山师集英冬季宅舞企划 \n类型：翻跳 歌曲出处：BV1XE411s7uG 编舞出处：BV19s411R7t5 \n出镜舞见：绫梦 温筠 筛筛 二十 小咒 于窕 挽欣 新月 鱼鱼  松夏鸢 十字祷   北大路咲  宋柯  Zmxy\n后勤：冲冲 小E 半山   尘妄 胜利羊 芥末烧酒  快斗 宁宁 霍比特花花\n摄影：鸽子\n脚本：绫梦\n后期：半山 \n以上排名顺序不分先后 本次企划活动严格遵守学校规定进行",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1y9iqBBEQJ",
+          "url": "https://www.bilibili.com/video/BV1y9iqBBEQJ"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1y9iqBBEQJ",
+        "url": "https://www.bilibili.com/video/BV1y9iqBBEQJ",
+        "uploader": "山师集英动漫社",
+        "uid": "155992909",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW41",
+        "number": 41,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1y9iqBBEQJ",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1y9iqBBEQJ",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv11lizbgehv",
+      "title": "【宅舞＋舞狮!?】东大跨晚超燃年味舞台《扬旗鸣鼓》！",
+      "title_short": "【宅舞＋舞狮!?】东大跨晚超燃年味舞台《扬旗鸣鼓》！",
+      "title_alt": [],
+      "description_raw": "歌曲：扬旗鸣鼓 BV1mb4y1E7RF\n原创编舞：@紅葉葉也是蠢蠢w  BV1uF4m1g7H9\n出品：东南大学异度沸腾动漫社×东南大学龙狮协会\n参演：\n@玄米吃不饱  @十六夜晴子Official  @QWQUQUQ  @郑依涵i  @叉叉叉着叉  @雪野夏碎  @星羅seira  @旺仔谁喝了我的旺仔  @一咔梨  \n摄影：@感觉橘猫一般都很肥",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-04T18:00:00.000+08:00",
+      "published_at_raw": "2026-01-04 18:00:00",
+      "school_ids": [
+        "school-csv-226"
+      ],
+      "club_ids": [
+        "club-csv-226"
+      ],
+      "club_names_raw": [
+        "异度沸腾动漫俱乐部"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "歌曲：扬旗鸣鼓 BV1mb4y1E7RF\n原创编舞：@紅葉葉也是蠢蠢w  BV1uF4m1g7H9\n出品：东南大学异度沸腾动漫社×东南大学龙狮协会\n参演：\n@玄米吃不饱  @十六夜晴子Official  @QWQUQUQ  @郑依涵i  @叉叉叉着叉  @雪野夏碎  @星羅seira  @旺仔谁喝了我的旺仔  @一咔梨  \n摄影：@感觉橘猫一般都很肥",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV11LizBGEHv",
+          "url": "https://www.bilibili.com/video/BV11LizBGEHv"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV11LizBGEHv",
+        "url": "https://www.bilibili.com/video/BV11LizBGEHv",
+        "uploader": "异度沸腾动漫俱乐部",
+        "uid": "216152431",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW42",
+        "number": 42,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV11LizBGEHv",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV11LizBGEHv",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1suvsbieuk",
+      "title": "【Lollitop宅舞团】🩸v我25时 | ❣ envybaby+shadowshadow ❣ 二连跳 | Dance Master舞台实录",
+      "title_short": "【Lollitop宅舞团】🩸v我25时 | ❣ envybaby+shadowshadow ❣ 二连跳 | Dance Master舞台实录",
+      "title_alt": [],
+      "description_raw": "舞见：青湬 猫猫鱼 车山 七良 陌芊\n摄影：星夜\n背景视频：@当歌歌不是当哥哥  \n\n陌芊：终于跳上了25时！\n车山：不知道说点什么总之就是非常开心！૧(●´৺`●)૭\n猫猫鱼：紧张又开心的爬台初体验！",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-05T12:00:00.000+08:00",
+      "published_at_raw": "2026-01-05 12:00:00",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "舞见：青湬 猫猫鱼 车山 七良 陌芊\n摄影：星夜\n背景视频：@当歌歌不是当哥哥  \n\n陌芊：终于跳上了25时！\n车山：不知道说点什么总之就是非常开心！૧(●´৺`●)૭\n猫猫鱼：紧张又开心的爬台初体验！",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1sUvSBiEUk",
+          "url": "https://www.bilibili.com/video/BV1sUvSBiEUk"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1sUvSBiEUk",
+        "url": "https://www.bilibili.com/video/BV1sUvSBiEUk",
+        "uploader": "Lollitop宅舞团",
+        "uid": "453687570",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW43",
+        "number": 43,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1sUvSBiEUk",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1sUvSBiEUk",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1kmvqbkezu",
+      "title": "【Lollitop宅舞团】★VOCALOID竞技场★ | Dance Master舞台实录",
+      "title_short": "【Lollitop宅舞团】★VOCALOID竞技场★ | Dance Master舞台实录",
+      "title_alt": [],
+      "description_raw": "振付：BV1ne411p78T\n音源：BV1eW41197mF\n舞见：青湬 鸠 楠夕 iyo 猫猫鱼 樊篱\n摄影：星夜",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-11T12:00:00.000+08:00",
+      "published_at_raw": "2026-01-11 12:00:00",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "振付：BV1ne411p78T\n音源：BV1eW41197mF\n舞见：青湬 鸠 楠夕 iyo 猫猫鱼 樊篱\n摄影：星夜",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1KMvQBkEZu",
+          "url": "https://www.bilibili.com/video/BV1KMvQBkEZu"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1KMvQBkEZu",
+        "url": "https://www.bilibili.com/video/BV1KMvQBkEZu",
+        "uploader": "Lollitop宅舞团",
+        "uid": "453687570",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW44",
+        "number": 44,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1KMvQBkEZu",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1KMvQBkEZu",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1udrkbgepl",
+      "title": "「ロストワンの号哭.mp4」万事屋版",
+      "title_short": "「ロストワンの号哭.mp4」万事屋版",
+      "title_alt": [],
+      "description_raw": "* 一阵劲爆的电吉他 *🎸\n⚡️会读黑板上的这个汉字吗⚡️\n⚡️能解读那个孩子心情吗⚡️\n⚡️将那颗心染黑的⚡️🖤\n😭到底是谁啊 到底是谁啊👊\n⚡️能够用算盘解开这个式子吗⚡️\n⚡️能解开那个孩子颈上的项圈吗⚡️\n⚡️我们就维持原状可以吗⚡️\n⚡️该怎么办才好呀⚡️\n⚡️已经怎么样都无所谓啊⚡️\n合宿拍了点低脂小视频～\n出镜：银时--咲雀 神乐--娜可颜汐  新八--kiroki",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-17T00:30:50.000+08:00",
+      "published_at_raw": "2026-01-17 00:30:50",
+      "school_ids": [
+        "school-csv-127"
+      ],
+      "club_ids": [
+        "club-csv-127"
+      ],
+      "club_names_raw": [
+        "贝壳动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "* 一阵劲爆的电吉他 *🎸\n⚡️会读黑板上的这个汉字吗⚡️\n⚡️能解读那个孩子心情吗⚡️\n⚡️将那颗心染黑的⚡️🖤\n😭到底是谁啊 到底是谁啊👊\n⚡️能够用算盘解开这个式子吗⚡️\n⚡️能解开那个孩子颈上的项圈吗⚡️\n⚡️我们就维持原状可以吗⚡️\n⚡️该怎么办才好呀⚡️\n⚡️已经怎么样都无所谓啊⚡️\n合宿拍了点低脂小视频～\n出镜：银时--咲雀 神乐--娜可颜汐  新八--kiroki",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1udrkBgEPL",
+          "url": "https://www.bilibili.com/video/BV1udrkBgEPL"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1udrkBgEPL",
+        "url": "https://www.bilibili.com/video/BV1udrkBgEPL",
+        "uploader": "贝壳动漫社",
+        "uid": "20983525",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW45",
+        "number": 45,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1udrkBgEPL",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1udrkBgEPL",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv17wzebgecb",
+      "title": "【直播回放】MORE JUMP MORE!【CG动漫协会暮岁纪】",
+      "title_short": "【直播回放】MORE JUMP MORE!【CG动漫协会暮岁纪】",
+      "title_alt": [],
+      "description_raw": "CG动漫协会暮岁纪晚会回放 感谢各位老师的参与！\n\n舞者：诉狸 南枝 猫冰 阿尘 汤圆\n\n----\n\n回放投稿也是拖到了2026，在此谢罪啦",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-21T20:19:16.000+08:00",
+      "published_at_raw": "2026-01-21 20:19:16",
+      "school_ids": [
+        "school-csv-125"
+      ],
+      "club_ids": [
+        "club-csv-125"
+      ],
+      "club_names_raw": [
+        "CG动漫协会"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "CG动漫协会暮岁纪晚会回放 感谢各位老师的参与！\n\n舞者：诉狸 南枝 猫冰 阿尘 汤圆\n\n----\n\n回放投稿也是拖到了2026，在此谢罪啦",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV17wzEBGEcb",
+          "url": "https://www.bilibili.com/video/BV17wzEBGEcb"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV17wzEBGEcb",
+        "url": "https://www.bilibili.com/video/BV17wzEBGEcb",
+        "uploader": "CG动漫协会",
+        "uid": "20966774",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW46",
+        "number": 46,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV17wzEBGEcb",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV17wzEBGEcb",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1u7zebce8l",
+      "title": "【直播回放】勾指起誓【CG动漫协会暮岁纪】",
+      "title_short": "【直播回放】勾指起誓【CG动漫协会暮岁纪】",
+      "title_alt": [],
+      "description_raw": "表演：莲莲\n\n\nCG动漫协会暮岁纪晚会回放 感谢各位老师的参与！",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-22T17:30:00.000+08:00",
+      "published_at_raw": "2026-01-22 17:30:00",
+      "school_ids": [
+        "school-csv-125"
+      ],
+      "club_ids": [
+        "club-csv-125"
+      ],
+      "club_names_raw": [
+        "CG动漫协会"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "表演：莲莲\n\n\nCG动漫协会暮岁纪晚会回放 感谢各位老师的参与！",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1U7zEBcE8L",
+          "url": "https://www.bilibili.com/video/BV1U7zEBcE8L"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1U7zEBcE8L",
+        "url": "https://www.bilibili.com/video/BV1U7zEBcE8L",
+        "uploader": "CG动漫协会",
+        "uid": "20966774",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW47",
+        "number": 47,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1U7zEBcE8L",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1U7zEBcE8L",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1zf6bbmer7",
+      "title": "【香菜哒咩】☆向未来伸出手吧☆リアライズ(Realize)",
+      "title_short": "【香菜哒咩】☆向未来伸出手吧☆リアライズ(Realize)",
+      "title_alt": [],
+      "description_raw": "振幅：BV1EG411Z7oM\n出镜：青柳冬弥@某夏哈哈哈哈  白石杏@伞骨不打伞  小豆泽心羽@万事屋阿纯    miku@唐果star     东云彰人@2333佐龙    \n摄影/后期：@黑皮摄影师    \n\n啤酒烧烤小分队第一跳！今年也要继续！\n感谢不冷的十一月底\n\n伞骨：耶，( •̀ ω •́ )y\n纯子: 哟，૮₍˶•ᴗ•˶₎ა\n蓂：嗨，(◕ˇ∀ˇ◕)\n佐龙：虽然不知道是什么情况但是保持队形(๑•̌.•̑๑)ˀ̣ˀ̣\n某夏:  那我将使用我推颜文字(｡ì _ í.｡)",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-01-30T18:03:02.000+08:00",
+      "published_at_raw": "2026-01-30 18:03:02",
+      "school_ids": [
+        "school-csv-337"
+      ],
+      "club_ids": [
+        "club-csv-337"
+      ],
+      "club_names_raw": [
+        "星骑动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "振幅：BV1EG411Z7oM\n出镜：青柳冬弥@某夏哈哈哈哈  白石杏@伞骨不打伞  小豆泽心羽@万事屋阿纯    miku@唐果star     东云彰人@2333佐龙    \n摄影/后期：@黑皮摄影师    \n\n啤酒烧烤小分队第一跳！今年也要继续！\n感谢不冷的十一月底\n\n伞骨：耶，( •̀ ω •́ )y\n纯子: 哟，૮₍˶•ᴗ•˶₎ა\n蓂：嗨，(◕ˇ∀ˇ◕)\n佐龙：虽然不知道是什么情况但是保持队形(๑•̌.•̑๑)ˀ̣ˀ̣\n某夏:  那我将使用我推颜文字(｡ì _ í.｡)",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1zF6BBMEr7",
+          "url": "https://www.bilibili.com/video/BV1zF6BBMEr7"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1zF6BBMEr7",
+        "url": "https://www.bilibili.com/video/BV1zF6BBMEr7",
+        "uploader": "星骑动漫社",
+        "uid": "527141952",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW48",
+        "number": 48,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1zF6BBMEr7",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1zF6BBMEr7",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1q9zmbhe2x",
+      "title": "【FLY动漫社】神のまにまに跨年接力",
+      "title_short": "【FLY动漫社】神のまにまに跨年接力",
+      "title_alt": [],
+      "description_raw": "感谢各位老师的参与，祝大家新年快乐\n\n编辑/垢主：Abing\n\n参与\nAbing@Abing328  \n扁鱼@扁口内的鱼  \n道格@SteuartDouglas  \n菌菌@朝菌吃药不喝粥  \n里脊\n星湖@星湖之影  \n99@Kyudayo  \n下下上@bili_23698404127  \n纸纸@纸纸枳  \n钢花\nyuki@樱井由纪Yuki  \nHT@HTISHED  \n暮子@溜溜球----  \n危楚",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-02-16T21:56:43.000+08:00",
+      "published_at_raw": "2026-02-16 21:56:43",
+      "school_ids": [
+        "school-zzu"
+      ],
+      "club_ids": [
+        "club-zzu-fly"
+      ],
+      "club_names_raw": [
+        "FLY动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "感谢各位老师的参与，祝大家新年快乐\n\n编辑/垢主：Abing\n\n参与\nAbing@Abing328  \n扁鱼@扁口内的鱼  \n道格@SteuartDouglas  \n菌菌@朝菌吃药不喝粥  \n里脊\n星湖@星湖之影  \n99@Kyudayo  \n下下上@bili_23698404127  \n纸纸@纸纸枳  \n钢花\nyuki@樱井由纪Yuki  \nHT@HTISHED  \n暮子@溜溜球----  \n危楚",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1q9ZMBhE2x",
+          "url": "https://www.bilibili.com/video/BV1q9ZMBhE2x"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1q9ZMBhE2x",
+        "url": "https://www.bilibili.com/video/BV1q9ZMBhE2x",
+        "uploader": "FLY动漫社-",
+        "uid": "9500353",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW49",
+        "number": 49,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1q9ZMBhE2x",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1q9ZMBhE2x",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1aozkbdev8",
+      "title": "【DK动漫社】《快乐合成器》新春线上接力！！祝大家新年快乐呀！",
+      "title_short": "【DK动漫社】《快乐合成器》新春线上接力！！祝大家新年快乐呀！",
+      "title_alt": [],
+      "description_raw": "祝大家2026年新年快乐呀！！！\n今年萌舞部的大家一起参与制作了DK动漫社新春宅舞接力！\n大家都很积极配合！！若有跳的不好还请见谅！走过路过的可以给个一键三连吗？！\n在2026年也要继续和大家一起快快乐乐的条宅舞捏！\n\n\n原创振幅:BV18x411p7i7\n剪辑：莫斯（辛苦惹）\n出境（不分前后）：杨小怂 莫斯 岑汐 千玖 祤霖 野生雏菊 黎初 山枝 猫老大 墨 小鸡毛  灰羽  鱼七七 赫尔特 洛笙 江尘 林酱 枫柳泊  \n策划：莫斯",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-02-17T00:00:00.000+08:00",
+      "published_at_raw": "2026-02-17 00:00:00",
+      "school_ids": [
+        "school-csv-286"
+      ],
+      "club_ids": [
+        "club-csv-286"
+      ],
+      "club_names_raw": [
+        "Dk动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "祝大家2026年新年快乐呀！！！\n今年萌舞部的大家一起参与制作了DK动漫社新春宅舞接力！\n大家都很积极配合！！若有跳的不好还请见谅！走过路过的可以给个一键三连吗？！\n在2026年也要继续和大家一起快快乐乐的条宅舞捏！\n\n\n原创振幅:BV18x411p7i7\n剪辑：莫斯（辛苦惹）\n出境（不分前后）：杨小怂 莫斯 岑汐 千玖 祤霖 野生雏菊 黎初 山枝 猫老大 墨 小鸡毛  灰羽  鱼七七 赫尔特 洛笙 江尘 林酱 枫柳泊  \n策划：莫斯",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1aoZKBDEV8",
+          "url": "https://www.bilibili.com/video/BV1aoZKBDEV8"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1aoZKBDEV8",
+        "url": "https://www.bilibili.com/video/BV1aoZKBDEV8",
+        "uploader": "Dk动漫社",
+        "uid": "382576022",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW50",
+        "number": 50,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1aoZKBDEV8",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1aoZKBDEV8",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1qnzsbleij",
+      "title": "【蔻饼靈】Empurple☔️雪白世界的我们染上紫色【佐佑2026拜年纪单品】",
+      "title_short": "【蔻饼靈】Empurple☔️雪白世界的我们染上紫色【佐佑2026拜年纪单品】",
+      "title_alt": [],
+      "description_raw": "「 摇摆不定的我染上紫色 」\n\n· 舞者：\n娃位（浅紫）：月饼饼@炸毛の月饼饼_  \n梅位（深紫）：九蔻@九蔻_curl9  \n泠位（中紫）：靈@靈添加_  \n· 摄影：Choco@chocolate875  \n· 后期：靈\n\n· 音乐本家： BV1vy411z7yg @春卷饭harumakigohan  \n· 舞蹈本家：BV1mKdNYzEX5 @爱娃利亚一动不动   @黑糖梅   @泠泠泠泠泠",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": "PJSK",
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-02-19T18:00:00.000+08:00",
+      "published_at_raw": "2026-02-19 18:00:00",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "「 摇摆不定的我染上紫色 」\n\n· 舞者：\n娃位（浅紫）：月饼饼@炸毛の月饼饼_  \n梅位（深紫）：九蔻@九蔻_curl9  \n泠位（中紫）：靈@靈添加_  \n· 摄影：Choco@chocolate875  \n· 后期：靈\n\n· 音乐本家： BV1vy411z7yg @春卷饭harumakigohan  \n· 舞蹈本家：BV1mKdNYzEX5 @爱娃利亚一动不动   @黑糖梅   @泠泠泠泠泠",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1qNZSBLEiJ",
+          "url": "https://www.bilibili.com/video/BV1qNZSBLEiJ"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1qNZSBLEiJ",
+        "url": "https://www.bilibili.com/video/BV1qNZSBLEiJ",
+        "uploader": "炸毛の月饼饼_",
+        "uid": "71242938",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW51",
+        "number": 51,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1qNZSBLEiJ",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1qNZSBLEiJ",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1tozebsecj",
+      "title": "午时华岁~2026三校联合拜年祭PV（南风x沸点xD-Touch）",
+      "title_short": "午时华岁~2026三校联合拜年祭PV（南风x沸点xD-Touch）",
+      "title_alt": [],
+      "description_raw": "祝大家2026新年快乐！正片马上到来！",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-02-19T20:00:00.000+08:00",
+      "published_at_raw": "2026-02-19 20:00:00",
+      "school_ids": [
+        "school-fudan"
+      ],
+      "club_ids": [
+        "club-fudan-feidian"
+      ],
+      "club_names_raw": [
+        "复旦沸点漫画社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "祝大家2026新年快乐！正片马上到来！",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1toZeBsECJ",
+          "url": "https://www.bilibili.com/video/BV1toZeBsECJ"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1toZeBsECJ",
+        "url": "https://www.bilibili.com/video/BV1toZeBsECJ",
+        "uploader": "复旦沸点漫画社",
+        "uid": "386399015",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW52",
+        "number": 52,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1toZeBsECJ",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1toZeBsECJ",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1vxz6bhezk",
+      "title": "【山师集英】下等马—恭贺新春",
+      "title_short": "【山师集英】下等马—恭贺新春",
+      "title_alt": [],
+      "description_raw": "一支舞蹈恭贺新春，愿你马到成功！ 山师集英动漫社感谢每一位参与的友友的努力，感谢舞见们努力，感谢摄影后勤老师们付出！ 山师集英下等马企划  出镜舞见：绫梦  挽欣 新月 鱼鱼 松夏鸢 宋柯 Zmxy 安夏 半山 尘妄 后勤：神奈 胜利羊 黄瓜 无机物  洛野 霍比特花花 摄影：七鸟八鸽 脚本：绫梦 后期：半山 以上排名顺序不分先后 本次企划活动严格遵守学校规定进行",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-02-20T12:46:50.000+08:00",
+      "published_at_raw": "2026-02-20 12:46:50",
+      "school_ids": [
+        "school-csv-210"
+      ],
+      "club_ids": [
+        "club-csv-210"
+      ],
+      "club_names_raw": [
+        "山师集英动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "一支舞蹈恭贺新春，愿你马到成功！ 山师集英动漫社感谢每一位参与的友友的努力，感谢舞见们努力，感谢摄影后勤老师们付出！ 山师集英下等马企划  出镜舞见：绫梦  挽欣 新月 鱼鱼 松夏鸢 宋柯 Zmxy 安夏 半山 尘妄 后勤：神奈 胜利羊 黄瓜 无机物  洛野 霍比特花花 摄影：七鸟八鸽 脚本：绫梦 后期：半山 以上排名顺序不分先后 本次企划活动严格遵守学校规定进行",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1vXZ6BHEZK",
+          "url": "https://www.bilibili.com/video/BV1vXZ6BHEZK"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1vXZ6BHEZK",
+        "url": "https://www.bilibili.com/video/BV1vXZ6BHEZK",
+        "uploader": "山师集英动漫社",
+        "uid": "155992909",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW53",
+        "number": 53,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1vXZ6BHEZK",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1vXZ6BHEZK",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv13pfpbvebm",
+      "title": "【南风宅舞团】宅舞接力-*ੈ神的随波逐流.₊⊹【午时华岁~2026三校联合拜年祭单品】",
+      "title_short": "【南风宅舞团】宅舞接力-*ੈ神的随波逐流.₊⊹【午时华岁~2026三校联合拜年祭单品】",
+      "title_alt": [],
+      "description_raw": "无论南北和左右，大家都能走出云雾、一起欢笑——地球就是这样转动起来，迎接一个又一个新年的！\n\n使用音源：sm22831329\n振付本家：sm23638553\n策划：束亦安\n\n❀南风宅舞团",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-02-22T21:20:57.000+08:00",
+      "published_at_raw": "2026-02-22 21:20:57",
+      "school_ids": [],
+      "club_ids": [],
+      "club_names_raw": [],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "无论南北和左右，大家都能走出云雾、一起欢笑——地球就是这样转动起来，迎接一个又一个新年的！\n\n使用音源：sm22831329\n振付本家：sm23638553\n策划：束亦安\n\n❀南风宅舞团",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV13PfPBVEBM",
+          "url": "https://www.bilibili.com/video/BV13PfPBVEBM"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV13PfPBVEBM",
+        "url": "https://www.bilibili.com/video/BV13PfPBVEBM",
+        "uploader": "412将将",
+        "uid": "52417186",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW54",
+        "number": 54,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "absent",
+        "club_id": "unresolved",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV13PfPBVEBM",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV13PfPBVEBM",
+        "retrieved_at": "2026-11-26"
+      }
+    },
+    {
+      "id": "work-2026-vol1-bv1xla6zleiv",
+      "title": "北师 大合成 器",
+      "title_short": "北师 大合成 器",
+      "title_alt": [],
+      "description_raw": "快乐合成器 但是北师大版\n策划：蒹葭@蒹葭草堂  \n舞者：南辻、木弋、天天、二饼、Mythia、雪雪",
+      "type": "DW",
+      "type_raw": "衍生创作",
+      "type_secondary": [],
+      "type_source": "bilibili_api",
+      "project": null,
+      "tags": [],
+      "tier": "flash",
+      "is_sp": false,
+      "sp_note": null,
+      "edition_id": "2026-vol1",
+      "year": 2026,
+      "published_at": "2026-02-26T20:15:25.000+08:00",
+      "published_at_raw": "2026-02-26 20:15:25",
+      "school_ids": [
+        "school-csv-257"
+      ],
+      "club_ids": [
+        "club-csv-257"
+      ],
+      "club_names_raw": [
+        "北京师范大学漫有引力动漫社"
+      ],
+      "uploader_id": null,
+      "collaboration_id": null,
+      "vocal_ids": [],
+      "vocal_names_raw": [],
+      "engine_ids": [],
+      "engine_names_raw": [],
+      "staff_raw": "快乐合成器 但是北师大版\n策划：蒹葭@蒹葭草堂  \n舞者：南辻、木弋、天天、二饼、Mythia、雪雪",
+      "staff": [],
+      "people_ids": [],
+      "chart_peak": null,
+      "chart_peak_raw": null,
+      "chart_grade": null,
+      "links": [
+        {
+          "kind": "bilibili",
+          "id": "BV1xLA6zLEiV",
+          "url": "https://www.bilibili.com/video/BV1xLA6zLEiV"
+        }
+      ],
+      "bilibili": {
+        "bvid": "BV1xLA6zLEiV",
+        "url": "https://www.bilibili.com/video/BV1xLA6zLEiV",
+        "uploader": "北京师范大学漫有引力动漫社",
+        "uid": "321663391",
+        "page": null
+      },
+      "media": {
+        "cover": null,
+        "audio": null,
+        "cover_legacy": null
+      },
+      "seq": {
+        "label": "DW55",
+        "number": 55,
+        "family": "DW",
+        "visible": false
+      },
+      "status": {
+        "type": "ok",
+        "school_id": "ok",
+        "club_id": "ok",
+        "vocal_ids": "not_applicable",
+        "engine_ids": "not_applicable",
+        "staff": "raw_only"
+      },
+      "_src": {
+        "file": "bilibili_api",
+        "bvid": "BV1xLA6zLEiV",
+        "confidence": 1
+      },
+      "ext": {},
+      "source": {
+        "source": "Bilibili",
+        "source_url": "https://www.bilibili.com/video/BV1xLA6zLEiV",
+        "retrieved_at": "2026-11-26"
+      }
     }
   ],
   "collaborations": [
@@ -3865,12 +8405,13 @@
     }
   ],
   "flash_candidates": {
-    "note": "cover_2026-1_type3 与 cover_2026-1_type3_pjsk 目录中的封面，页面上无对应条目（快闪展示段）。",
+    "note": "已按封面目录（type3 / type3_pjsk）建 DW 条目，共 55 条。元数据来源 Bilibili 公开接口。",
     "cover_dirs": [
       "cover_2026-1_type3",
       "cover_2026-1_type3_pjsk"
     ],
-    "status": "pending_user"
+    "status": "collected",
+    "collected": 55
   },
   "moved_out": [
     {

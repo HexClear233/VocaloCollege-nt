@@ -65,9 +65,12 @@ const NAV = (depth, current) => {
   const r = depth === 0 ? '' : '../';
   const mark = (k) => k === current ? ' aria-current="page"' : '';
   return `  <div class="wrap site-header__inner">
-    <a class="brand" href="${r}index.html">
-      <span class="brand__mark" aria-hidden="true">VC</span>
-      <span class="brand__text">高校术力口之声 <span>/ VocaloCollege</span></span>
+    <a class="brand brand--logo" href="${r}index.html">
+      <span class="brand__logo" aria-hidden="true">
+        <img src="${r}assets/images/logo-horizontal-light.png" alt="" width="4431" height="925">
+        <img src="${r}assets/images/logo-horizontal-dark.png" alt="" width="4431" height="925">
+      </span>
+      <span class="brand__sr">高校术力口之声 VocaloCollege</span>
     </a>
     <nav class="site-nav" aria-label="主导航">
       <a href="${r}index.html"${mark('home')}>首页</a>

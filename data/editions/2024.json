@@ -44,38 +44,7 @@
         "work_count": 10
       }
     ],
-    "notes": [
-      {
-        "id": "note-2024-01",
-        "kind": "page_note",
-        "title": null,
-        "text": "2024 期无 [OC]/[RT]/[VC]/[IC]/[DW] 分段，全部条目集中在单一表格内。分类信息仅存在于 img[title] 的『属性：』行。",
-        "decided_by": "encoder",
-        "_src": {
-          "file": "2024/index.html"
-        }
-      },
-      {
-        "id": "note-2024-02",
-        "kind": "page_note",
-        "title": null,
-        "text": "本页第 5 条《Betelgeuse》的封面文件名为『屏幕截图 2024-05-25 151357.png』，与作品名不一致。",
-        "decided_by": "encoder",
-        "_src": {
-          "file": "2024/index.html"
-        }
-      },
-      {
-        "id": "note-2024-03",
-        "kind": "asset_note",
-        "title": null,
-        "text": "2024/音视频/ 中存在 2 个无对应条目的文件：BV13t411B74V 家国道.mp3、BV1RY411t7nw 反正你们就是喜欢这种干员对吧.mp3",
-        "decided_by": "encoder",
-        "_src": {
-          "file": "2024/index.html"
-        }
-      }
-    ],
+    "notes": [],
     "stats": {
       "works": 10,
       "typed": 10,
@@ -107,7 +76,7 @@
     {
       "id": "work-2024-bv1cs411u7hf",
       "title": "【鏡音リン】孟姜女【VOCALOID原创曲】",
-      "title_short": "孟姜女",
+      "title_short": "【鏡音リン】孟姜女【VOCALOID原创曲】",
       "title_alt": [],
       "description_raw": "属性：原创曲\n\n作词：小卷\n作曲/编曲：Kyan!\n混音：科林\n调声：Selio\n绘/PV：fade\n母带制作：灼伤P\n                        ",
       "type": "OC",
@@ -287,7 +256,7 @@
     {
       "id": "work-2024-bv19s41197hz",
       "title": "【洛天依&乐正绫】走天涯【来着草原的广场舞】",
-      "title_short": "走天涯",
+      "title_short": "【洛天依&乐正绫】走天涯【来着草原的广场舞】",
       "title_alt": [],
       "description_raw": "\n                        属性：翻唱曲\n原唱：降央卓玛\n\n调教/PV：曼珠沙华p\n曲绘：Nazca/nl\n                        ",
       "type": "RT",
@@ -431,7 +400,7 @@
     {
       "id": "work-2024-bv1zf4y1b7rv",
       "title": "【佐佑动漫社】puzzle_girl [佐佑动漫社22周年庆单品]",
-      "title_short": "puzzle_girl",
+      "title_short": "【佐佑动漫社】puzzle_girl [佐佑动漫社22周年庆单品]",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲\n\n词曲编混调绘视：Azuliah\n                        ",
       "type": "OC",
@@ -903,7 +872,7 @@
     {
       "id": "work-2024-bv1uy4y1b7dc",
       "title": "【2022逅夜祭单品】ココロ~Masaki remix~feat.星尘Infinity",
-      "title_short": "ココロ",
+      "title_short": "【2022逅夜祭单品】ココロ~Masaki remix~feat.星尘Infinity",
       "title_alt": [],
       "description_raw": "\n                        属性：翻唱曲\n原唱：鏡音リン，トラボルタP（Instrument by Masaki1989）\n\n策划/调教/混音：kyuu菌\n曲绘：Bwaity\nPV：隔壁晓冥\n                        ",
       "type": "RT",
@@ -1065,7 +1034,7 @@
     {
       "id": "work-2024-bv1vx4y1r7yy",
       "title": "【星尘Infinity原创】客星【2024南风动漫社拜年纪单品】",
-      "title_short": "客星",
+      "title_short": "【星尘Infinity原创】客星【2024南风动漫社拜年纪单品】",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲\n\n作词：子虚\n作曲/编曲/混音：IronQ\n调校：雾里omichle\n曲绘：绿绿\nPV：ネジ巻き夕雁\n策划：呵呵呵ppqq\n主策划：玖二\n出品：南风动漫社\n                        ",
       "type": "OC",
@@ -1258,7 +1227,7 @@
     {
       "id": "work-2024-bv1s5411p7ms",
       "title": "【乐正绫原创】夜、繁星与风（PV重置版）【减P】",
-      "title_short": "夜、繁星与风",
+      "title_short": "【乐正绫原创】夜、繁星与风（PV重置版）【减P】",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲（原创曲重制）\n\n词曲编混：减P-P\n调教：凱攀俊凱\n曲绘：森弥生 mokii菌\nPV：暗离折光\n                        ",
       "type": "OC",
@@ -1574,7 +1543,7 @@
     {
       "id": "work-2024-bv1hw411f7fg",
       "title": "【初音未来原创】Only For You【初音未来11周年诞生祭】",
-      "title_short": "Only For You",
+      "title_short": "【初音未来原创】Only For You【初音未来11周年诞生祭】",
       "title_alt": [],
       "description_raw": "\n                        属性：原创曲\n\n策划：大冷、他城\n作词：绝非言\n作曲/编曲/混音：凌和\n调教：大冷\n曲绘：雪童子，阿也，椰十四\nPV：卷毛兔，Colanns\n                        ",
       "type": "OC",

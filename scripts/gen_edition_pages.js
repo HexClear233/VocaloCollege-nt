@@ -42,9 +42,12 @@ const tpl = (id, label) => `<!DOCTYPE html>
 
 <header class="site-header">
   <div class="wrap site-header__inner">
-    <a class="brand" href="../index.html">
-      <span class="brand__mark" aria-hidden="true">VC</span>
-      <span class="brand__text">高校术力口之声 <span>/ VocaloCollege</span></span>
+    <a class="brand brand--logo" href="../index.html">
+      <span class="brand__logo" aria-hidden="true">
+        <img src="../assets/images/logo-horizontal-light.png" alt="" width="4431" height="925">
+        <img src="../assets/images/logo-horizontal-dark.png" alt="" width="4431" height="925">
+      </span>
+      <span class="brand__sr">高校术力口之声 VocaloCollege</span>
     </a>
     <nav class="site-nav" aria-label="主导航">
       <a href="../index.html">首页</a>

@@ -1,7 +1,7 @@
 {
   "schema": "vocalocollege/annual-report/1.0",
   "year": 2025,
-  "generated_at": "2026-10-02T02:32:16.581Z",
+  "generated_at": "2026-11-26T13:02:01.141Z",
   "title": "VocaloCollege 2025 Annual Report",
   "subtitle": "高校术力口之声 2025 年度记录",
   "statement": [
@@ -10,47 +10,53 @@
     "数字描述的是 VocaloCollege 的**收录情况**，不代表社团真实产出总量，也不构成质量评价。"
   ],
   "summary": {
-    "works": 37,
+    "works": 125,
     "editions": 3,
-    "schools": 20,
-    "clubs": 22,
+    "schools": 43,
+    "clubs": 47,
     "vocals": 14,
     "OC": 15,
     "RT": 9,
     "VC": 11,
     "IC": 2,
-    "DW": 0,
+    "DW": 88,
     "typeUnknown": 0,
     "sp": 1,
     "collaborations": 2,
     "crossSchool": 1,
     "onAir": 21,
-    "listedOnly": 16
+    "listedOnly": 104
   },
   "typeBreakdown": [
     {
       "type": "OC",
       "label": "原创",
       "count": 15,
-      "pct": 40.5
+      "pct": 12
     },
     {
       "type": "RT",
       "label": "翻调",
       "count": 9,
-      "pct": 24.3
+      "pct": 7.2
     },
     {
       "type": "VC",
       "label": "人声翻唱",
       "count": 11,
-      "pct": 29.7
+      "pct": 8.8
     },
     {
       "type": "IC",
       "label": "乐器翻奏",
       "count": 2,
-      "pct": 5.4
+      "pct": 1.6
+    },
+    {
+      "type": "DW",
+      "label": "衍生创作",
+      "count": 88,
+      "pct": 70.4
     }
   ],
   "newEntities": {
@@ -104,12 +110,96 @@
         "name": "中国科学技术大学"
       },
       {
+        "id": "school-csv-196",
+        "name": "西北工业大学"
+      },
+      {
+        "id": "school-csv-319",
+        "name": "吉林动画学院"
+      },
+      {
+        "id": "school-csv-343",
+        "name": "电子科技大学"
+      },
+      {
+        "id": "school-cup-bj",
+        "name": "中国石油大学（北京）"
+      },
+      {
+        "id": "school-csv-263",
+        "name": "北京体育大学"
+      },
+      {
+        "id": "school-csv-137",
+        "name": "湖南大学"
+      },
+      {
+        "id": "school-csv-273",
+        "name": "河海大学"
+      },
+      {
+        "id": "school-csv-341",
+        "name": "安徽农业大学"
+      },
+      {
+        "id": "school-csv-198",
+        "name": "桂林旅游学院"
+      },
+      {
+        "id": "school-csv-127",
+        "name": "北京科技大学"
+      },
+      {
+        "id": "school-csv-207",
+        "name": "河源职业技术学院"
+      },
+      {
+        "id": "school-csv-302",
+        "name": "福州大学"
+      },
+      {
         "id": "school-dlmu",
         "name": "大连海事大学"
       },
       {
+        "id": "school-csv-262",
+        "name": "湖北师范大学"
+      },
+      {
+        "id": "school-ruc",
+        "name": "中国人民大学"
+      },
+      {
         "id": "school-ldu",
         "name": "鲁东大学"
+      },
+      {
+        "id": "school-csv-118",
+        "name": "武汉大学"
+      },
+      {
+        "id": "school-csv-279",
+        "name": "山东第一医科大学"
+      },
+      {
+        "id": "school-csv-140",
+        "name": "宁波大学"
+      },
+      {
+        "id": "school-csv-102",
+        "name": "安徽大学"
+      },
+      {
+        "id": "school-csv-160",
+        "name": "杭州职业技术学院"
+      },
+      {
+        "id": "school-csv-384",
+        "name": "南京师范大学"
+      },
+      {
+        "id": "school-njit",
+        "name": "南京工程学院"
       }
     ],
     "clubs": [
@@ -174,16 +264,104 @@
         "name": "USTC歌声合成技术协会"
       },
       {
-        "id": "club-buaa-xingyun",
-        "name": "星韵社"
+        "id": "club-csv-196",
+        "name": "荆棘鸟_Official"
+      },
+      {
+        "id": "club-csv-319",
+        "name": "幻醒旅团"
+      },
+      {
+        "id": "club-csv-343",
+        "name": "电子科技大学动漫社"
+      },
+      {
+        "id": "club-cup-bj-suki",
+        "name": "中石大SUKI动漫社"
+      },
+      {
+        "id": "club-csv-263",
+        "name": "本我动漫社"
+      },
+      {
+        "id": "club-csv-137",
+        "name": "动漫能源社"
+      },
+      {
+        "id": "club-csv-273",
+        "name": "天央动漫社"
+      },
+      {
+        "id": "club-csv-341",
+        "name": "TNT动漫社"
+      },
+      {
+        "id": "club-sdu-shiyi",
+        "name": "世伊漫协"
+      },
+      {
+        "id": "club-csv-198",
+        "name": "狂热动漫社"
+      },
+      {
+        "id": "club-csv-127",
+        "name": "贝壳动漫社"
+      },
+      {
+        "id": "club-csv-207",
+        "name": "朝之雾动漫社"
+      },
+      {
+        "id": "club-csv-302",
+        "name": "福州大学团子动漫社"
       },
       {
         "id": "club-dlmu-darkblue",
         "name": "DarkBlue深蓝动漫社"
       },
       {
+        "id": "club-csv-262",
+        "name": "樱云流火动漫社"
+      },
+      {
+        "id": "club-ruc-jiejie",
+        "name": "界娘love临界动漫协会"
+      },
+      {
+        "id": "club-buaa-xingyun",
+        "name": "星韵社"
+      },
+      {
         "id": "club-ldu-linghuan",
         "name": "鲁东澪幻空间动漫社"
+      },
+      {
+        "id": "club-csv-118",
+        "name": "武汉大学动漫协会"
+      },
+      {
+        "id": "club-csv-279",
+        "name": "青鸟动漫社-三年Z班"
+      },
+      {
+        "id": "club-csv-402",
+        "name": "浩天漫研社"
+      },
+      {
+        "id": "club-csv-102",
+        "name": "红月动漫社"
+      },
+      {
+        "id": "club-csv-160",
+        "name": "杭职Phoenix动漫协会"
+      },
+      {
+        "id": "club-csv-384",
+        "name": "极地娘的回忆录"
+      },
+      {
+        "id": "club-njit-jimuzhisen",
+        "name": "积木之森动漫社"
       }
     ],
     "vocals": [
@@ -222,12 +400,12 @@
     {
       "id": "2025-vol2",
       "label": "2025 高校术力口之声 Vol.2",
-      "works": 20
+      "works": 74
     },
     {
       "id": "2026-vol1",
       "label": "2026 高校术力口之声 Vol.1",
-      "works": 8
+      "works": 42
     }
   ],
   "collaborations": [
@@ -343,9 +521,26 @@
   ],
   "works": [
     {
+      "id": "work-2026-vol1-bv1fvimbge4s",
+      "title": "【wota艺】猛独が襲う 东西应援团 2025年末企划",
+      "title_short": "【wota艺】猛独が襲う 东西应援团 2025年末企划",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-31T20:00:00.000+08:00",
+      "bvid": "BV1fViMBGE4s",
+      "url": "https://www.bilibili.com/video/BV1fViMBGE4s",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "中南大东西动漫社"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2026-vol1-bv1bsipbwesw",
       "title": "【西农YUI动漫社】勾指起誓-术群群友",
-      "title_short": "勾指起誓",
+      "title_short": "【西农YUI动漫社】勾指起誓-术群群友",
       "type": "VC",
       "is_sp": false,
       "year": 2025,
@@ -360,9 +555,75 @@
       "onAir": false
     },
     {
+      "id": "work-2026-vol1-bv15dv8bce8f",
+      "title": "【WOTA艺】君の神様になりたい。【2025深蓝动漫节爬台】",
+      "title_short": "【WOTA艺】君の神様になりたい。【2025深蓝动漫节爬台】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-30T15:15:02.000+08:00",
+      "bvid": "BV15dv8BcE8F",
+      "url": "https://www.bilibili.com/video/BV15dv8BcE8F",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "DarkBlue深蓝动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv14qb6bwey5",
+      "title": "【PJSK】Mr.Showtime 向着那宛如抓不住，触不及的祈愿星✨，架起一副梯子，是时候攀登了，梦想家们！",
+      "title_short": "【PJSK】Mr.Showtime 向着那宛如抓不住，触不及的祈愿星✨，架起一副梯子，是时候攀登了，梦想家们！",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-27T12:28:40.000+08:00",
+      "bvid": "BV14QB6BWEY5",
+      "url": "https://www.bilibili.com/video/BV14QB6BWEY5",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "福州大学团子动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1g7bubsexv",
+      "title": "【积木之森】南大dm晚会上的Mr.showtime",
+      "title_short": "【积木之森】南大dm晚会上的Mr.showtime",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-25T18:00:00.000+08:00",
+      "bvid": "BV1g7BUBSExv",
+      "url": "https://www.bilibili.com/video/BV1g7BUBSExv",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "积木之森动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1tub7b9eee",
+      "title": "【PJSK圣诞作/プロセカ】✨在四位数一小时的剧院录ws是一种什么样的体验？！点击即看灯光超还原的🎄🔔灯丝狂热 / Filament Fever🎭🎶",
+      "title_short": "【PJSK圣诞作/プロセカ】✨在四位数一小时的剧院录ws是一种什么样的体验？！点击即看灯光超还原的🎄🔔灯丝狂热 / Filament Fever🎭🎶",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-24T19:03:50.000+08:00",
+      "bvid": "BV1tuB7B9EeE",
+      "url": "https://www.bilibili.com/video/BV1tuB7B9EeE",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
       "id": "work-2026-vol1-bv1r7b4bgeuo",
       "title": "⌈Sech0乐队⌋夜明けと蛍——苍蓝之色 黎明与萤光",
-      "title_short": "夜明けと蛍",
+      "title_short": "⌈Sech0乐队⌋夜明けと蛍——苍蓝之色 黎明与萤光",
       "type": "VC",
       "is_sp": false,
       "year": 2025,
@@ -377,9 +638,41 @@
       "onAir": false
     },
     {
+      "id": "work-2026-vol1-bv1rdqdbqejf",
+      "title": "【元火动漫社】2025秋季晚会ED合集",
+      "title_short": "【元火动漫社】2025秋季晚会ED合集",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-18T23:50:49.000+08:00",
+      "bvid": "BV1rdqDBqEjF",
+      "url": "https://www.bilibili.com/video/BV1rdqDBqEjF",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "元火originalfire"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1seqvbmed2",
+      "title": "双倍元气暴击！遮阳伞汽水+more jump more二连跳！【元火动漫社27周年社庆单品】",
+      "title_short": "双倍元气暴击！遮阳伞汽水+more jump more二连跳！【元火动漫社27周年社庆单品】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-17T17:00:00.000+08:00",
+      "bvid": "BV1sEqVBMEd2",
+      "url": "https://www.bilibili.com/video/BV1sEqVBMEd2",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
       "id": "work-2026-vol1-bv12gqabxeks",
       "title": "【深蓝动漫节】神的随波逐流｜深蓝动漫社",
-      "title_short": "神のまにまに",
+      "title_short": "【深蓝动漫节】神的随波逐流｜深蓝动漫社",
       "type": "VC",
       "is_sp": false,
       "year": 2025,
@@ -394,9 +687,90 @@
       "onAir": true
     },
     {
+      "id": "work-2026-vol1-bv1dnm2b3exs",
+      "title": "【礼帽×鱼安】小小的我|身高差最还原的一集~",
+      "title_short": "【礼帽×鱼安】小小的我|身高差最还原的一集~",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-14T11:00:00.000+08:00",
+      "bvid": "BV1dnm2B3EXs",
+      "url": "https://www.bilibili.com/video/BV1dnm2B3EXs",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1bvmzb1euz",
+      "title": "2025神寂宅舞小分队——《Mr.showtime》",
+      "title_short": "2025神寂宅舞小分队——《Mr.showtime》",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-13T23:24:43.000+08:00",
+      "bvid": "BV1BVmZB1EUZ",
+      "url": "https://www.bilibili.com/video/BV1BVmZB1EUZ",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "极地娘的回忆录"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1bvmzb1ese",
+      "title": "2025神寂宅舞小分队——《猛毒》",
+      "title_short": "2025神寂宅舞小分队——《猛毒》",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-13T23:24:15.000+08:00",
+      "bvid": "BV1BVmZB1ESE",
+      "url": "https://www.bilibili.com/video/BV1BVmZB1ESE",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "极地娘的回忆录"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1wymqbbex2",
+      "title": "【WOTA艺】九九八十一 在北京大学社团风向标上爬台",
+      "title_short": "【WOTA艺】九九八十一 在北京大学社团风向标上爬台",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-13T18:00:00.000+08:00",
+      "bvid": "BV1WYmQBBEx2",
+      "url": "https://www.bilibili.com/video/BV1WYmQBBEx2",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1jdm9bheak",
+      "title": "【混沌布吉十不可思议的wonderg二游】全网最尊重玛得玛得玛得的瓦斯40号（给大学迎新晚会一点瓦斯震撼）",
+      "title_short": "【混沌布吉十不可思议的wonderg二游】全网最尊重玛得玛得玛得的瓦斯40号（给大学迎新晚会一点瓦斯震撼）",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-13T15:51:50.000+08:00",
+      "bvid": "BV1jdm9BhEAK",
+      "url": "https://www.bilibili.com/video/BV1jdm9BhEAK",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "杭职Phoenix动漫协会"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2026-vol1-bv1mtmjbqe7x",
       "title": "【徵羽摩柯七周年】请为我画一只绵羊【LV7：循风轻旅】",
-      "title_short": "请为我画一只绵羊",
+      "title_short": "【徵羽摩柯七周年】请为我画一只绵羊【LV7：循风轻旅】",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -415,7 +789,7 @@
     {
       "id": "work-2026-vol1-bv14n2xbkem7",
       "title": "【徵羽摩柯七周年】柯目七：唠唠柯【LV7：循风轻旅】",
-      "title_short": "柯目七：唠唠柯",
+      "title_short": "【徵羽摩柯七周年】柯目七：唠唠柯【LV7：循风轻旅】",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -432,9 +806,158 @@
       "onAir": false
     },
     {
+      "id": "work-2026-vol1-bv1co2kbmene",
+      "title": "百变39...",
+      "title_short": "百变39...",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-08T16:54:19.000+08:00",
+      "bvid": "BV1co2kBMEne",
+      "url": "https://www.bilibili.com/video/BV1co2kBMEne",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "新空动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1me2rblecx",
+      "title": "【安大红月动漫社】月安纪单品——狼狈不堪地夺回本属于我们的全部荣耀",
+      "title_short": "【安大红月动漫社】月安纪单品——狼狈不堪地夺回本属于我们的全部荣耀",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-08T12:19:31.000+08:00",
+      "bvid": "BV1ME2rBLEcX",
+      "url": "https://www.bilibili.com/video/BV1ME2rBLEcX",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "红月动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1tz2rbmecw",
+      "title": "【安大红月动漫社】月安纪单品——赛博朋克死亡男孩",
+      "title_short": "【安大红月动漫社】月安纪单品——赛博朋克死亡男孩",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-08T11:57:33.000+08:00",
+      "bvid": "BV1TZ2rBmECW",
+      "url": "https://www.bilibili.com/video/BV1TZ2rBmECW",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "红月动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1bqmwbqejc",
+      "title": "【2025浩天动漫盛典/宅舞】苦巧克力装饰+虚无小姐",
+      "title_short": "【2025浩天动漫盛典/宅舞】苦巧克力装饰+虚无小姐",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-07T19:40:00.000+08:00",
+      "bvid": "BV1BqmwBQEjc",
+      "url": "https://www.bilibili.com/video/BV1BqmwBQEjc",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "浩天漫研社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1fy2tbtejn",
+      "title": "【2025校内漫展】庐州太太|25时、四名忧郁女孩和一位东京雨姐情热中",
+      "title_short": "【2025校内漫展】庐州太太|25时、四名忧郁女孩和一位东京雨姐情热中",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-06T12:00:00.000+08:00",
+      "bvid": "BV1FY2tBtEjN",
+      "url": "https://www.bilibili.com/video/BV1FY2tBtEjN",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1vl2lbneqf",
+      "title": "【July小队☆WS】🎡一个学校竟然凑出了ws本人的程度？！🎠｜☆不可思议的wonders",
+      "title_short": "【July小队☆WS】🎡一个学校竟然凑出了ws本人的程度？！🎠｜☆不可思议的wonders",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-05T17:28:16.000+08:00",
+      "bvid": "BV1vL2LBnEQF",
+      "url": "https://www.bilibili.com/video/BV1vL2LBnEQF",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1dwsybye4i",
+      "title": "【PJSK】混沌ブギ /混沌布吉“纯情？什么东西  爱情？什么玩意 那好吃吗？我说  那些好吃吗？ 问你呢 ”",
+      "title_short": "【PJSK】混沌ブギ /混沌布吉“纯情？什么东西  爱情？什么玩意 那好吃吗？我说  那些好吃吗？ 问你呢 ”",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-12-01T16:37:30.000+08:00",
+      "bvid": "BV1DwSyBYE4i",
+      "url": "https://www.bilibili.com/video/BV1DwSyBYE4i",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "福州大学团子动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1juy5buewy",
+      "title": "【星空音乐会】视奸-南木",
+      "title_short": "【星空音乐会】视奸-南木",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-11-19T10:30:00.000+08:00",
+      "bvid": "BV1Juy5BUEWY",
+      "url": "https://www.bilibili.com/video/BV1Juy5BUEWY",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "西农YUI动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv16ucqbxerc",
+      "title": "more jump more",
+      "title_short": "more jump more",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-11-16T13:14:15.000+08:00",
+      "bvid": "BV16UCQBXErc",
+      "url": "https://www.bilibili.com/video/BV16UCQBXErc",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "青鸟动漫社-三年Z班"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2026-vol1-bv1z8ctbme6a",
       "title": "【澪幻空间】宅歌配音部合唱第一期《勾指起誓》",
-      "title_short": "勾指起誓",
+      "title_short": "【澪幻空间】宅歌配音部合唱第一期《勾指起誓》",
       "type": "VC",
       "is_sp": false,
       "year": 2025,
@@ -449,9 +972,184 @@
       "onAir": true
     },
     {
+      "id": "work-2026-vol1-bv1n917bgetq",
+      "title": "【PJSK】✨⛱️在学校的遮阳伞汽水！来看灯光堪比演唱会的舞台🥤✨",
+      "title_short": "【PJSK】✨⛱️在学校的遮阳伞汽水！来看灯光堪比演唱会的舞台🥤✨",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-11-08T10:00:00.000+08:00",
+      "bvid": "BV1N917BgEtq",
+      "url": "https://www.bilibili.com/video/BV1N917BgEtq",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv11c11bsear",
+      "title": "【プロセカ/pjsk】シャンティ （SHANTI）",
+      "title_short": "【プロセカ/pjsk】シャンティ （SHANTI）",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-11-07T22:25:35.000+08:00",
+      "bvid": "BV11C11BSEaR",
+      "url": "https://www.bilibili.com/video/BV11C11BSEaR",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1nq2cb8eqa",
+      "title": "“想要回应你的期待，心却渐渐枯萎”｜《虚无さん》",
+      "title_short": "“想要回应你的期待，心却渐渐枯萎”｜《虚无さん》",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-11-07T16:25:08.000+08:00",
+      "bvid": "BV1NQ2cB8EQA",
+      "url": "https://www.bilibili.com/video/BV1NQ2cB8EQA",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv13ryebbe4t",
+      "title": "【咴&樱】那个夏日已然饱和【人大临界2025迎新】",
+      "title_short": "【咴&樱】那个夏日已然饱和【人大临界2025迎新】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-11-01T12:00:00.000+08:00",
+      "bvid": "BV13ryeBbE4t",
+      "url": "https://www.bilibili.com/video/BV13ryeBbE4t",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1ss1tbeesg",
+      "title": "【PJSK/プロセカ】价值十个大音符的🎃万圣企划🎃🦈ラブカ？/皱鳃鲨？🦈来袭！【cos向翻跳万圣作】",
+      "title_short": "【PJSK/プロセカ】价值十个大音符的🎃万圣企划🎃🦈ラブカ？/皱鳃鲨？🦈来袭！【cos向翻跳万圣作】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-10-31T21:09:45.000+08:00",
+      "bvid": "BV1Ss1TBEESG",
+      "url": "https://www.bilibili.com/video/BV1Ss1TBEESG",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1dtsszce5q",
+      "title": "起猛了在人大看到c社六子了？文艺复兴的❀⊹千本樱⊹❀【临界2025迎新】",
+      "title_short": "起猛了在人大看到c社六子了？文艺复兴的❀⊹千本樱⊹❀【临界2025迎新】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-10-28T18:10:00.000+08:00",
+      "bvid": "BV1dtsSzCE5Q",
+      "url": "https://www.bilibili.com/video/BV1dtsSzCE5Q",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1vbsbz5enr",
+      "title": "要相信樱云流火的话",
+      "title_short": "要相信樱云流火的话",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-10-23T17:45:00.000+08:00",
+      "bvid": "BV1vbsBz5EnR",
+      "url": "https://www.bilibili.com/video/BV1vbsBz5EnR",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "樱云流火动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1ajshzmenc",
+      "title": "【西农YUI动漫社】混沌布吉-星子",
+      "title_short": "【西农YUI动漫社】混沌布吉-星子",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-10-23T10:30:00.000+08:00",
+      "bvid": "BV1AJshzMENc",
+      "url": "https://www.bilibili.com/video/BV1AJshzMENc",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "西农YUI动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1knshziex1",
+      "title": "【西农YUI动漫社】微笑调查队-狸子 HTT 槿栀 泠霖 空城",
+      "title_short": "【西农YUI动漫社】微笑调查队-狸子 HTT 槿栀 泠霖 空城",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-10-23T10:30:00.000+08:00",
+      "bvid": "BV1knshziEx1",
+      "url": "https://www.bilibili.com/video/BV1knshziEx1",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "西农YUI动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1iastzhefz",
+      "title": "百团也要MORE！JUMP！MORE！",
+      "title_short": "百团也要MORE！JUMP！MORE！",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-10-22T18:00:00.000+08:00",
+      "bvid": "BV1iAstzHEfz",
+      "url": "https://www.bilibili.com/video/BV1iAstzHEfz",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "佐佑动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1wbwjzbehy",
+      "title": "【幻醒旅团】デイバイデイズ(day by days)[2023ChinaJoy舞艺超群 全国舞团盛典 全国总决赛]【银殇×苜蓿】<视频补档>",
+      "title_short": "【幻醒旅团】デイバイデイズ(day by days)[2023ChinaJoy舞艺超群 全国舞团盛典 全国总决赛]【银殇×苜蓿】<视频补档>",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-10-18T12:00:00.000+08:00",
+      "bvid": "BV1wbWJzBEHy",
+      "url": "https://www.bilibili.com/video/BV1wbWJzBEHy",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "幻醒旅团"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2026-vol1-bv1yc4azyenz",
       "title": "【飞梦ACE COVER】404 NOT FOUND【飞梦ACG联萌秋季百团应援曲】",
-      "title_short": "404 NOT FOUND",
+      "title_short": "【飞梦ACE COVER】404 NOT FOUND【飞梦ACG联萌秋季百团应援曲】",
       "type": "RT",
       "is_sp": false,
       "year": 2025,
@@ -468,9 +1166,41 @@
       "onAir": true
     },
     {
+      "id": "work-2026-vol1-bv1n6xkzjemb",
+      "title": "【浮泽漫协｜2025夏日纪】深海少女【咸猫】",
+      "title_short": "【浮泽漫协｜2025夏日纪】深海少女【咸猫】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-10-09T17:30:00.000+08:00",
+      "bvid": "BV1N6xkzjEmb",
+      "url": "https://www.bilibili.com/video/BV1N6xkzjEmb",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2026-vol1-bv1dfnvzhet8",
+      "title": "【武大漫协迎新晚会】弱虫モンブラン （Reloaded）",
+      "title_short": "【武大漫协迎新晚会】弱虫モンブラン （Reloaded）",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-10-08T20:00:00.000+08:00",
+      "bvid": "BV1DfnvzHET8",
+      "url": "https://www.bilibili.com/video/BV1DfnvzHET8",
+      "edition_id": "2026-vol1",
+      "vocal_names": [],
+      "club_names": [
+        "武汉大学动漫协会"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2026-vol1-bv1cshgz3e7c",
       "title": "【永夜原创曲】夏枯蝉雨 【现充爆炸乐队】",
-      "title_short": "夏枯蝉雨",
+      "title_short": "【永夜原创曲】夏枯蝉雨 【现充爆炸乐队】",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -489,7 +1219,7 @@
     {
       "id": "work-2025-vol2-bv1k7nsz2euv",
       "title": "【钢琴串烧】中术歌曲串烧（个人向）",
-      "title_short": "中术歌曲串烧",
+      "title_short": "【钢琴串烧】中术歌曲串烧（个人向）",
       "type": "IC",
       "is_sp": false,
       "year": 2025,
@@ -504,9 +1234,26 @@
       "onAir": false
     },
     {
+      "id": "work-2025-vol2-bv1qtj2zeekv",
+      "title": "【临界动漫协会】来跟界娘一起迎新吧~人大百团舞台记录",
+      "title_short": "【临界动漫协会】来跟界娘一起迎新吧~人大百团舞台记录",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-09-24T12:00:00.000+08:00",
+      "bvid": "BV1QtJ2zEEkV",
+      "url": "https://www.bilibili.com/video/BV1QtJ2zEEkV",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "界娘love临界动漫协会"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2025-vol2-bv1tepqzaewt",
       "title": "【星尘原创/前卫金属】Marionette 人形剧场终幕时 【现充爆炸乐队】",
-      "title_short": "Marionette 人形剧场终幕时",
+      "title_short": "【星尘原创/前卫金属】Marionette 人形剧场终幕时 【现充爆炸乐队】",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -523,9 +1270,43 @@
       "onAir": false
     },
     {
+      "id": "work-2025-vol2-bv1ghpqzzers",
+      "title": "【MMD】suki娘的フォニイ～",
+      "title_short": "【MMD】suki娘的フォニイ～",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-09-20T13:00:00.000+08:00",
+      "bvid": "BV1gHpQzzErS",
+      "url": "https://www.bilibili.com/video/BV1gHpQzzErS",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "中石大SUKI动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1cgp2zke6q",
+      "title": "新学期也要☆KiraKira☆DokiDoki☆WakuWaku☆给所有人带来笑容的【微笑调查队】|2025年西北工业大学百团开幕式",
+      "title_short": "新学期也要☆KiraKira☆DokiDoki☆WakuWaku☆给所有人带来笑容的【微笑调查队】|2025年西北工业大学百团开幕式",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-09-17T12:00:00.000+08:00",
+      "bvid": "BV1cgp2zkE6q",
+      "url": "https://www.bilibili.com/video/BV1cgp2zkE6q",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "荆棘鸟_Official"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2025-vol2-bv1topfz9eef",
       "title": "【术力口翻填PV】微水动漫社の微水娘版《人狂热症》！",
-      "title_short": "人マニア",
+      "title_short": "【术力口翻填PV】微水动漫社の微水娘版《人狂热症》！",
       "type": "RT",
       "is_sp": false,
       "year": 2025,
@@ -544,7 +1325,7 @@
     {
       "id": "work-2025-vol2-bv1yuh8z5esd",
       "title": "【HB to 鬼面P】G（：）m【夏祁铭原创】",
-      "title_short": "G（：）m",
+      "title_short": "【HB to 鬼面P】G（：）m【夏祁铭原创】",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -563,7 +1344,7 @@
     {
       "id": "work-2025-vol2-bv1uch9zueke",
       "title": "【HB to 鬼面P】【初投稿|19岁新人|原创相声|节奏相声|自卫相声|情绪相声|实验相声|前卫相声|暂告别作】",
-      "title_short": "原创相声",
+      "title_short": "【HB to 鬼面P】【初投稿|19岁新人|原创相声|节奏相声|自卫相声|情绪相声|实验相声|前卫相声|暂告别作】",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -582,9 +1363,26 @@
       "onAir": false
     },
     {
+      "id": "work-2025-vol2-bv1c4agzkeyf",
+      "title": "又一年难忘今宵，合成所有人快乐的歌【佐佑动漫社26届社庆单品】",
+      "title_short": "又一年难忘今宵，合成所有人快乐的歌【佐佑动漫社26届社庆单品】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-08-31T17:26:14.000+08:00",
+      "bvid": "BV1c4aGzKEYF",
+      "url": "https://www.bilibili.com/video/BV1c4aGzKEYF",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "佐佑动漫社"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2025-vol2-bv1sehxzzeya",
       "title": "《霜雪千年》线上合唱挑战！【FLY动漫社/live组】",
-      "title_short": "霜雪千年",
+      "title_short": "《霜雪千年》线上合唱挑战！【FLY动漫社/live组】",
       "type": "VC",
       "is_sp": false,
       "year": 2025,
@@ -599,9 +1397,41 @@
       "onAir": true
     },
     {
+      "id": "work-2025-vol2-bv1xwetzsehi",
+      "title": "［mep｜春岚］2025漫协技术部迎新合作企划",
+      "title_short": "［mep｜春岚］2025漫协技术部迎新合作企划",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-08-22T16:01:24.000+08:00",
+      "bvid": "BV1xwetzsEHi",
+      "url": "https://www.bilibili.com/video/BV1xwetzsEHi",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1mmbyzhe3b",
+      "title": "猛毒",
+      "title_short": "猛毒",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-08-18T17:00:00.000+08:00",
+      "bvid": "BV1MmbYzhE3B",
+      "url": "https://www.bilibili.com/video/BV1MmbYzhE3B",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "樱云流火动漫社"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2025-vol2-bv1a4ykz6eay",
       "title": "洛天依 原创 《行路歌》【ilem十一周年投稿庆典单品】",
-      "title_short": "行路歌",
+      "title_short": "洛天依 原创 《行路歌》【ilem十一周年投稿庆典单品】",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -618,9 +1448,43 @@
       "onAir": true
     },
     {
+      "id": "work-2025-vol2-bv1avbrzdevw",
+      "title": "【pjsk】易碎｜坏狗你崛起吧",
+      "title_short": "【pjsk】易碎｜坏狗你崛起吧",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-08-17T17:00:00.000+08:00",
+      "bvid": "BV1aVbrzdEVw",
+      "url": "https://www.bilibili.com/video/BV1aVbrzdEVw",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "樱云流火动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv121yyziecw",
+      "title": "【pjsk】神的赛博朋克微笑调查队",
+      "title_short": "【pjsk】神的赛博朋克微笑调查队",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-08-16T15:02:43.000+08:00",
+      "bvid": "BV121YYziEcw",
+      "url": "https://www.bilibili.com/video/BV121YYziEcw",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "中南大东西动漫社"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2025-vol2-bv1ksb6zgemn",
       "title": "【洛天依原创翻填】大暑歌【ilem投稿11周年】",
-      "title_short": "大暑歌",
+      "title_short": "【洛天依原创翻填】大暑歌【ilem投稿11周年】",
       "type": "RT",
       "is_sp": false,
       "year": 2025,
@@ -637,9 +1501,41 @@
       "onAir": false
     },
     {
+      "id": "work-2025-vol2-bv1gsbnzxey9",
+      "title": "【プロセカ】生活啊，计划啊，全都变身成土豆吧！【七草祭】",
+      "title_short": "【プロセカ】生活啊，计划啊，全都变身成土豆吧！【七草祭】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-08-10T22:55:22.000+08:00",
+      "bvid": "BV1gSbNzxEy9",
+      "url": "https://www.bilibili.com/video/BV1gSbNzxEy9",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1ottbzresp",
+      "title": "【WOTA艺/夏日企划】从今往后 盛夏再度",
+      "title_short": "【WOTA艺/夏日企划】从今往后 盛夏再度",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-08-07T22:17:22.000+08:00",
+      "bvid": "BV1ottBzRESp",
+      "url": "https://www.bilibili.com/video/BV1ottBzRESp",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "DarkBlue深蓝动漫社"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2025-vol2-bv11y4dzhe48",
       "title": "「Sech0乐队」命に嫌われている。-即使如此我们也会拼命活下去",
-      "title_short": "命に嫌われている。",
+      "title_short": "「Sech0乐队」命に嫌われている。-即使如此我们也会拼命活下去",
       "type": "VC",
       "is_sp": false,
       "year": 2025,
@@ -654,9 +1550,190 @@
       "onAir": false
     },
     {
+      "id": "work-2025-vol2-bv1bjhfztedc",
+      "title": "【中国科大×合工大】 宅舞快闪2024 ツギハギスタッカート",
+      "title_short": "【中国科大×合工大】 宅舞快闪2024 ツギハギスタッカート",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-07-30T11:00:00.000+08:00",
+      "bvid": "BV1BJhFztEDc",
+      "url": "https://www.bilibili.com/video/BV1BJhFztEDc",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "中科大LEO动漫协会"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1xd8fz7ebj",
+      "title": "【中国科大×合工大】 宅舞快闪2024 ハッピーシンセサイザ",
+      "title_short": "【中国科大×合工大】 宅舞快闪2024 ハッピーシンセサイザ",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-07-30T11:00:00.000+08:00",
+      "bvid": "BV1XD8fz7EBj",
+      "url": "https://www.bilibili.com/video/BV1XD8fz7EBj",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "中科大LEO动漫协会"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1vjbsz9evs",
+      "title": "在毕业晚会上跳了「街」！！- 白石杏726生日快乐！",
+      "title_short": "在毕业晚会上跳了「街」！！- 白石杏726生日快乐！",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-07-26T12:00:00.000+08:00",
+      "bvid": "BV1vJbSz9EVS",
+      "url": "https://www.bilibili.com/video/BV1vJbSz9EVS",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "福州大学团子动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1m88mzfehz",
+      "title": "【ハッピーシンセサイザ/快乐合成器】轻松惬意的夏天，用快乐合成属于我们的悸动",
+      "title_short": "【ハッピーシンセサイザ/快乐合成器】轻松惬意的夏天，用快乐合成属于我们的悸动",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-07-24T17:23:31.000+08:00",
+      "bvid": "BV1m88MzfEHZ",
+      "url": "https://www.bilibili.com/video/BV1m88MzfEHZ",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "朝之雾动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1r7gpzxeyc",
+      "title": "【风蓝二点舞次元】太陽系デスコ！宅舞接力！！文艺复兴！！！来看！！！！",
+      "title_short": "【风蓝二点舞次元】太陽系デスコ！宅舞接力！！文艺复兴！！！来看！！！！",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-07-17T21:16:43.000+08:00",
+      "bvid": "BV1r7gPzXEYc",
+      "url": "https://www.bilibili.com/video/BV1r7gPzXEYc",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "华中大风蓝动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1sgubzae9x",
+      "title": "【A-Tea丨舞见29人】Be The MUSIC!【2025春日季单品】",
+      "title_short": "【A-Tea丨舞见29人】Be The MUSIC!【2025春日季单品】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-07-17T17:00:00.000+08:00",
+      "bvid": "BV1SguBzaE9X",
+      "url": "https://www.bilibili.com/video/BV1SguBzaE9X",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1i5uxz3ezm",
+      "title": "【DoMoFamily动漫社】Calc.毕业作| 回到最初相遇的夏天吧~",
+      "title_short": "【DoMoFamily动漫社】Calc.毕业作| 回到最初相遇的夏天吧~",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-07-16T17:30:00.000+08:00",
+      "bvid": "BV1i5uxz3Ezm",
+      "url": "https://www.bilibili.com/video/BV1i5uxz3Ezm",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1uumxzieqc",
+      "title": "精神病来啦，被指到的人通通vivo50！ダーリン（亲爱的）/MARETU【Darling】|【2025春日季单品】",
+      "title_short": "精神病来啦，被指到的人通通vivo50！ダーリン（亲爱的）/MARETU【Darling】|【2025春日季单品】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-07-13T17:00:00.000+08:00",
+      "bvid": "BV1uuMXziEqC",
+      "url": "https://www.bilibili.com/video/BV1uuMXziEqC",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1m1u3z9ep2",
+      "title": "【音乐节】Beyond the way",
+      "title_short": "【音乐节】Beyond the way",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-07-12T09:30:00.000+08:00",
+      "bvid": "BV1M1u3z9EP2",
+      "url": "https://www.bilibili.com/video/BV1M1u3z9EP2",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "贝壳动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1kvg3z4exm",
+      "title": "强风大背头（手书）【佐佑动漫社26届社庆单品】",
+      "title_short": "强风大背头（手书）【佐佑动漫社26届社庆单品】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-07-10T21:16:06.000+08:00",
+      "bvid": "BV1KVG3z4EXM",
+      "url": "https://www.bilibili.com/video/BV1KVG3z4EXM",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "佐佑动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv17gghzueww",
+      "title": "【音乐节】P.H.",
+      "title_short": "【音乐节】P.H.",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-07-09T09:30:00.000+08:00",
+      "bvid": "BV17gGHzuEwW",
+      "url": "https://www.bilibili.com/video/BV17gGHzuEwW",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "贝壳动漫社"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2025-vol2-bv1ku3czxezm",
       "title": "【洛天依&乐正绫】致你【原创PV付】【南北组】【2025中国科大ACG音乐会单品】",
-      "title_short": "致你",
+      "title_short": "【洛天依&乐正绫】致你【原创PV付】【南北组】【2025中国科大ACG音乐会单品】",
       "type": "RT",
       "is_sp": true,
       "year": 2025,
@@ -677,7 +1754,7 @@
     {
       "id": "work-2025-vol2-bv1tx3wzyeih",
       "title": "【ドラマツルギー/拟剧论】乐队演奏现场版⭐——次元共振4.0",
-      "title_short": "ドラマツルギー",
+      "title_short": "【ドラマツルギー/拟剧论】乐队演奏现场版⭐——次元共振4.0",
       "type": "VC",
       "is_sp": false,
       "year": 2025,
@@ -694,7 +1771,7 @@
     {
       "id": "work-2025-vol2-bv1b8kszqeaz",
       "title": "【洛天依】你知道我要唱什么...不对怎么是摘BAD APPLE!!",
-      "title_short": "Bad Apple!!",
+      "title_short": "【洛天依】你知道我要唱什么...不对怎么是摘BAD APPLE!!",
       "type": "RT",
       "is_sp": false,
       "year": 2025,
@@ -713,7 +1790,7 @@
     {
       "id": "work-2025-vol2-bv1mek8zpek9",
       "title": "【ロキ】你有这么好的ROKI进入中ーlive现场超绝bass intro",
-      "title_short": "ロキ",
+      "title_short": "【ロキ】你有这么好的ROKI进入中ーlive现场超绝bass intro",
       "type": "VC",
       "is_sp": false,
       "year": 2025,
@@ -728,9 +1805,43 @@
       "onAir": false
     },
     {
+      "id": "work-2025-vol2-bv1rcktzeed3",
+      "title": "【2025动漫之夜】宅舞|劣等上等",
+      "title_short": "【2025动漫之夜】宅舞|劣等上等",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-23T12:28:36.000+08:00",
+      "bvid": "BV1rCKtzEEd3",
+      "url": "https://www.bilibili.com/video/BV1rCKtzEEd3",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "TNT动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1ankkzrekq",
+      "title": "【ED】无题—创作欲【佐佑动漫社26周年社庆单品】",
+      "title_short": "【ED】无题—创作欲【佐佑动漫社26周年社庆单品】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-21T12:00:00.000+08:00",
+      "bvid": "BV1AnKKzREKQ",
+      "url": "https://www.bilibili.com/video/BV1AnKKzREKQ",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "佐佑动漫社"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2025-vol2-bv1pxkmzfer1",
       "title": "【微水流年传】我们仍在唱响……（不为人知的鹅妈妈童谣&鸟之诗）",
-      "title_short": "アンノウン・マザーグース&鳥の詩",
+      "title_short": "【微水流年传】我们仍在唱响……（不为人知的鹅妈妈童谣&鸟之诗）",
       "type": "VC",
       "is_sp": false,
       "year": 2025,
@@ -747,7 +1858,7 @@
     {
       "id": "work-2025-vol2-bv1rsnvzdeiz",
       "title": "【洛天依AI】蝴蝶，但是台风【《蝴蝶》翻填】",
-      "title_short": "蝴蝶",
+      "title_short": "【洛天依AI】蝴蝶，但是台风【《蝴蝶》翻填】",
       "type": "RT",
       "is_sp": false,
       "year": 2025,
@@ -764,9 +1875,92 @@
       "onAir": false
     },
     {
+      "id": "work-2025-vol2-bv1skm8zuedm",
+      "title": "在学校的报告厅出vbs跳了shanti+cr詠zy二连？！",
+      "title_short": "在学校的报告厅出vbs跳了shanti+cr詠zy二连？！",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-15T23:23:03.000+08:00",
+      "bvid": "BV1SKM8zuEdM",
+      "url": "https://www.bilibili.com/video/BV1SKM8zuEdM",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "狂热动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1wjmzzhegd",
+      "title": "【2025夏日晚会单品 | 舞蹈】Gimme×Gimme",
+      "title_short": "【2025夏日晚会单品 | 舞蹈】Gimme×Gimme",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-13T19:34:13.000+08:00",
+      "bvid": "BV1WJMzzHEGD",
+      "url": "https://www.bilibili.com/video/BV1WJMzzHEGD",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "电子科技大学动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1sfmfzhefw",
+      "title": "【HibiKe】KING (アナタシア.ver) 大制作！超燃分镜 加冕为王",
+      "title_short": "【HibiKe】KING (アナタシア.ver) 大制作！超燃分镜 加冕为王",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-12T21:00:00.000+08:00",
+      "bvid": "BV1SfMFzHEFW",
+      "url": "https://www.bilibili.com/video/BV1SfMFzHEFW",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1vemjznewy",
+      "title": "【宅舞/翻跳】神的随波逐流",
+      "title_short": "【宅舞/翻跳】神的随波逐流",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-11T19:11:57.000+08:00",
+      "bvid": "BV1vEMJznEwy",
+      "url": "https://www.bilibili.com/video/BV1vEMJznEwy",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "世伊漫协"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1dpm3zzeqy",
+      "title": "【2025夏日晚会单品 | 歌曲】キミと✕✕✕✕したいだけ",
+      "title_short": "【2025夏日晚会单品 | 歌曲】キミと✕✕✕✕したいだけ",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-10T21:59:51.000+08:00",
+      "bvid": "BV1dPM3zZEQY",
+      "url": "https://www.bilibili.com/video/BV1dPM3zZEQY",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "电子科技大学动漫社"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2025-vol2-bv1dstezue8w",
       "title": "【中术9人翻调】唱完这首《山高水长》，我们就是校友啦",
-      "title_short": "山高水长",
+      "title_short": "【中术9人翻调】唱完这首《山高水长》，我们就是校友啦",
       "type": "RT",
       "is_sp": false,
       "year": 2025,
@@ -792,7 +1986,7 @@
     {
       "id": "work-2025-vol2-bv1zm78zgecz",
       "title": "第一视角三分钟一千米│乐正绫│名为十万厘米的无穷【体测祭】",
-      "title_short": "名为十万厘米的无穷",
+      "title_short": "第一视角三分钟一千米│乐正绫│名为十万厘米的无穷【体测祭】",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -809,9 +2003,43 @@
       "onAir": false
     },
     {
+      "id": "work-2025-vol2-bv11bt8z8eas",
+      "title": "【2025动漫之夜】V家六子Blessing｜“为美好的一切送上祝福”",
+      "title_short": "【2025动漫之夜】V家六子Blessing｜“为美好的一切送上祝福”",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-09T09:30:51.000+08:00",
+      "bvid": "BV11bT8z8EAS",
+      "url": "https://www.bilibili.com/video/BV11bT8z8EAS",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "TNT动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1hftdzhemw",
+      "title": "【2025夏日晚会单品 | 舞蹈】Zero Talking",
+      "title_short": "【2025夏日晚会单品 | 舞蹈】Zero Talking",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-08T12:29:22.000+08:00",
+      "bvid": "BV1hfTDzhEmW",
+      "url": "https://www.bilibili.com/video/BV1hfTDzhEmW",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "电子科技大学动漫社"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2025-vol2-bv1sgt2zje5q",
       "title": "疁星济2025-活动宣传PV",
-      "title_short": "疁星",
+      "title_short": "疁星济2025-活动宣传PV",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -828,9 +2056,43 @@
       "onAir": false
     },
     {
+      "id": "work-2025-vol2-bv1rvtlz5egk",
+      "title": "初音未来公嬷大战",
+      "title_short": "初音未来公嬷大战",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-07T14:53:37.000+08:00",
+      "bvid": "BV1rVTLz5EgK",
+      "url": "https://www.bilibili.com/video/BV1rVTLz5EgK",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "天央动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv18btvzxezt",
+      "title": "【2025星光晚会MMD】ビビデバ / feat.星言",
+      "title_short": "【2025星光晚会MMD】ビビデバ / feat.星言",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-07T10:36:25.000+08:00",
+      "bvid": "BV18bTVzxEzt",
+      "url": "https://www.bilibili.com/video/BV18bTVzxEzt",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "吉-ACG现视研"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2025-vol2-bv1vlt8zgexu",
       "title": "长安吟单品 权御天下",
-      "title_short": "权御天下",
+      "title_short": "长安吟单品 权御天下",
       "type": "IC",
       "is_sp": false,
       "year": 2025,
@@ -845,9 +2107,26 @@
       "onAir": true
     },
     {
+      "id": "work-2025-vol2-bv1dht8znegb",
+      "title": "长安吟单品  blessing",
+      "title_short": "长安吟单品  blessing",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-06T08:20:00.000+08:00",
+      "bvid": "BV1DHT8zNEgB",
+      "url": "https://www.bilibili.com/video/BV1DHT8zNEgB",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "新空动漫社"
+      ],
+      "onAir": false
+    },
+    {
       "id": "work-2025-vol2-bv1qbtwzfeu4",
       "title": "【墨清弦原创】三分钟后雨渐停",
-      "title_short": "三分钟后雨渐停",
+      "title_short": "【墨清弦原创】三分钟后雨渐停",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -864,9 +2143,354 @@
       "onAir": true
     },
     {
+      "id": "work-2025-vol2-bv1sx7qzse6m",
+      "title": "【vivid bad squad】Ready Steady+电影+仮死化 湖师大25年夏日晚会动漫能源社宅舞团节目",
+      "title_short": "【vivid bad squad】Ready Steady+电影+仮死化 湖师大25年夏日晚会动漫能源社宅舞团节目",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-04T17:00:00.000+08:00",
+      "bvid": "BV1sX7QzSE6m",
+      "url": "https://www.bilibili.com/video/BV1sX7QzSE6m",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "动漫能源社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1ud7yzuelo",
+      "title": "【幻醒旅团】2023吸血鬼_ヴァンパイア〈アナタシア ver.〉[2023ChinaJoy舞艺超群长春赛区]<视频补档>",
+      "title_short": "【幻醒旅团】2023吸血鬼_ヴァンパイア〈アナタシア ver.〉[2023ChinaJoy舞艺超群长春赛区]<视频补档>",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-04T00:34:17.000+08:00",
+      "bvid": "BV1uD7YzuELo",
+      "url": "https://www.bilibili.com/video/BV1uD7YzuELo",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "幻醒旅团"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1pc7ezaesv",
+      "title": "【幻醒旅团】2023孑然妒火_一个人的捉迷藏怎么玩的起来啊！[2023ChinaJoy舞艺超群 全国舞团盛典 东北赛区晋级赛]【顾锦×粉糖】<视频补档>",
+      "title_short": "【幻醒旅团】2023孑然妒火_一个人的捉迷藏怎么玩的起来啊！[2023ChinaJoy舞艺超群 全国舞团盛典 东北赛区晋级赛]【顾锦×粉糖】<视频补档>",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-04T00:31:44.000+08:00",
+      "bvid": "BV1Pc7ezaESV",
+      "url": "https://www.bilibili.com/video/BV1Pc7ezaESV",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "幻醒旅团"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1rn7ezmepx",
+      "title": "【幻醒旅团】2021 WCS 宅舞团体 《东京泰迪熊》<视频补档>",
+      "title_short": "【幻醒旅团】2021 WCS 宅舞团体 《东京泰迪熊》<视频补档>",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-03T22:41:22.000+08:00",
+      "bvid": "BV1Rn7ezmEPx",
+      "url": "https://www.bilibili.com/video/BV1Rn7ezmEPx",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "幻醒旅团"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1ql7az5em5",
+      "title": "【北京体育大学本我动漫社】第二届夏日庆典",
+      "title_short": "【北京体育大学本我动漫社】第二届夏日庆典",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-03T19:49:44.000+08:00",
+      "bvid": "BV1qL7az5Em5",
+      "url": "https://www.bilibili.com/video/BV1qL7az5Em5",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "本我动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1pr7sz6efu",
+      "title": "【25春晚单品】拟剧论-翻跳",
+      "title_short": "【25春晚单品】拟剧论-翻跳",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-02T23:40:00.000+08:00",
+      "bvid": "BV1pR7Sz6EFU",
+      "url": "https://www.bilibili.com/video/BV1pR7Sz6EFU",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1em7rzvew5",
+      "title": "【PJSK/ MMJ】More！Jump！More！活力满分翻跳！|幻境の宅舞|2025社团文化节|PJSK",
+      "title_short": "【PJSK/ MMJ】More！Jump！More！活力满分翻跳！|幻境の宅舞|2025社团文化节|PJSK",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-02T20:00:00.000+08:00",
+      "bvid": "BV1Em7rzVEw5",
+      "url": "https://www.bilibili.com/video/BV1Em7rzVEw5",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1cj7kzmejs",
+      "title": "【WOTA艺】Lost one的号哭 | 一群迷途之人的咆哮与狂舞【2025青空祭晚会单品】",
+      "title_short": "【WOTA艺】Lost one的号哭 | 一群迷途之人的咆哮与狂舞【2025青空祭晚会单品】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-02T17:30:00.000+08:00",
+      "bvid": "BV1cj7KzmEJS",
+      "url": "https://www.bilibili.com/video/BV1cj7KzmEJS",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "荆棘鸟_Official"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1v97rzuexc",
+      "title": "【彼安】奉承者/おべか【浮泽漫协 | 2025夏日纪】",
+      "title_short": "【彼安】奉承者/おべか【浮泽漫协 | 2025夏日纪】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-01T23:40:00.000+08:00",
+      "bvid": "BV1v97rzuEXc",
+      "url": "https://www.bilibili.com/video/BV1v97rzuEXc",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1xk7szkeav",
+      "title": "【西北工业大学下属马戏团🎪】超齐Mr.Showtime🥳！请不要放过这五块萌萌的小蛋糕🍰【2025青空祭晚会单品】",
+      "title_short": "【西北工业大学下属马戏团🎪】超齐Mr.Showtime🥳！请不要放过这五块萌萌的小蛋糕🍰【2025青空祭晚会单品】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-01T17:30:00.000+08:00",
+      "bvid": "BV1xk7szkEAV",
+      "url": "https://www.bilibili.com/video/BV1xk7szkEAV",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "荆棘鸟_Official"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1md7mzwevl",
+      "title": "【WOTA艺/宅舞】needLe——执光织星，笔锋破晓！【2025高考应援】",
+      "title_short": "【WOTA艺/宅舞】needLe——执光织星，笔锋破晓！【2025高考应援】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-06-01T12:00:00.000+08:00",
+      "bvid": "BV1mD7MzwEvL",
+      "url": "https://www.bilibili.com/video/BV1mD7MzwEvL",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "FLY动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1xm7xz9eye",
+      "title": "【PJSK】在西工大偶遇神秘街头组织？DAYBREAK FRONTLINE+ULTRA C——vbs超帅二连跳！一起超越地平线吧！【2025青空祭晚会单品】",
+      "title_short": "【PJSK】在西工大偶遇神秘街头组织？DAYBREAK FRONTLINE+ULTRA C——vbs超帅二连跳！一起超越地平线吧！【2025青空祭晚会单品】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-05-31T17:30:00.000+08:00",
+      "bvid": "BV1XM7xz9EYe",
+      "url": "https://www.bilibili.com/video/BV1XM7xz9EYe",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "荆棘鸟_Official"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1s57xzsepo",
+      "title": "【随心所欲mercy】985高校也有超元气少女♡♛︱5人超齐舞台【2025青空祭晚会单品】",
+      "title_short": "【随心所欲mercy】985高校也有超元气少女♡♛︱5人超齐舞台【2025青空祭晚会单品】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-05-31T12:30:00.000+08:00",
+      "bvid": "BV1S57xzSEpo",
+      "url": "https://www.bilibili.com/video/BV1S57xzSEpo",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "荆棘鸟_Official"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1ws7pzfesb",
+      "title": "【Lollitop宅舞团】是谁5202年了还在建设冰葱！坎特雷拉与辛德瑞拉二连跳！| 2025月华宴舞台实录",
+      "title_short": "【Lollitop宅舞团】是谁5202年了还在建设冰葱！坎特雷拉与辛德瑞拉二连跳！| 2025月华宴舞台实录",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-05-31T10:00:00.000+08:00",
+      "bvid": "BV1wS7pzFESB",
+      "url": "https://www.bilibili.com/video/BV1wS7pzFESB",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1hg7szeehb",
+      "title": "【Suki动漫社】劣等上等",
+      "title_short": "【Suki动漫社】劣等上等",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-05-31T08:00:00.000+08:00",
+      "bvid": "BV1Hg7szeEHB",
+      "url": "https://www.bilibili.com/video/BV1Hg7szeEHB",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "中石大SUKI动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1ku7szneqb",
+      "title": "【2025夏日晚会单品 | 舞蹈&WOTA艺】KING",
+      "title_short": "【2025夏日晚会单品 | 舞蹈&WOTA艺】KING",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-05-31T00:47:52.000+08:00",
+      "bvid": "BV1ku7szNEQb",
+      "url": "https://www.bilibili.com/video/BV1ku7szNEQb",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "电子科技大学动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1u77jzoeqm",
+      "title": "【幻醒旅团】2018 WCS 吉林赛区预赛 宅舞团体《骗子之舞》<视频补档>",
+      "title_short": "【幻醒旅团】2018 WCS 吉林赛区预赛 宅舞团体《骗子之舞》<视频补档>",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-05-30T01:09:25.000+08:00",
+      "bvid": "BV1u77jzoEqM",
+      "url": "https://www.bilibili.com/video/BV1u77jzoEqM",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "幻醒旅团"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1xbjzz9ezb",
+      "title": "【Fantasy动漫社】舞蹈-Supernova【2025“花火幻梦”幻想新年会】",
+      "title_short": "【Fantasy动漫社】舞蹈-Supernova【2025“花火幻梦”幻想新年会】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-05-28T22:31:41.000+08:00",
+      "bvid": "BV1Xbjzz9Ezb",
+      "url": "https://www.bilibili.com/video/BV1Xbjzz9Ezb",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "FANTASY动漫社"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1nnjrzledl",
+      "title": "【迷狐】ボッカデラベリタ／真理之口（ぽるし.ver）【浮泽漫协 | 2025夏日纪】",
+      "title_short": "【迷狐】ボッカデラベリタ／真理之口（ぽるし.ver）【浮泽漫协 | 2025夏日纪】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-05-27T17:30:00.000+08:00",
+      "bvid": "BV1nnjRzLEDL",
+      "url": "https://www.bilibili.com/video/BV1nnjRzLEDL",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1qmjszhexa",
+      "title": "【11人翻跳】Darling / MARETU【2025青空祭晚会单品】",
+      "title_short": "【11人翻跳】Darling / MARETU【2025青空祭晚会单品】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-05-27T05:00:00.000+08:00",
+      "bvid": "BV1QmjSzHEXA",
+      "url": "https://www.bilibili.com/video/BV1QmjSzHEXA",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [
+        "荆棘鸟_Official"
+      ],
+      "onAir": false
+    },
+    {
+      "id": "work-2025-vol2-bv1srj1zcehx",
+      "title": "【在校内漫展跳】回る空うさぎ(月兔回旋于空中)【浮泽漫协｜2025夏日纪】",
+      "title_short": "【在校内漫展跳】回る空うさぎ(月兔回旋于空中)【浮泽漫协｜2025夏日纪】",
+      "type": "DW",
+      "is_sp": false,
+      "year": 2025,
+      "published_at": "2025-05-26T17:30:00.000+08:00",
+      "bvid": "BV1sRj1zcEhX",
+      "url": "https://www.bilibili.com/video/BV1sRj1zcEhX",
+      "edition_id": "2025-vol2",
+      "vocal_names": [],
+      "club_names": [],
+      "onAir": false
+    },
+    {
       "id": "work-2025-vol1-bv1xnjuzfe3f",
       "title": "【洛天依原创】《佑托邦》feat. 初音未来“这里容得下所有踉跄”【佐佑动漫社26周年社庆单品】",
-      "title_short": "佑托邦",
+      "title_short": "【洛天依原创】《佑托邦》feat. 初音未来“这里容得下所有踉跄”【佐佑动漫社26周年社庆单品】",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -886,7 +2510,7 @@
     {
       "id": "work-2025-vol1-bv11hgezjevh",
       "title": "29.翻唱-blessing【财复同萌2025单品】",
-      "title_short": "Blessing",
+      "title_short": "29.翻唱-blessing【财复同萌2025单品】",
       "type": "VC",
       "is_sp": false,
       "year": 2025,
@@ -903,7 +2527,7 @@
     {
       "id": "work-2025-vol1-bv1vhl2zkes1",
       "title": "【Fantasy动漫社】调校-我多想说再见啊【2025“花火幻梦”幻想新年会】",
-      "title_short": "我多想说再见啊",
+      "title_short": "【Fantasy动漫社】调校-我多想说再见啊【2025“花火幻梦”幻想新年会】",
       "type": "RT",
       "is_sp": false,
       "year": 2025,
@@ -940,7 +2564,7 @@
     {
       "id": "work-2025-vol1-bv1dzr9y7evk",
       "title": "【原创术曲/重音テト】内卷审判！【青柠现视研 2025 春日晚会】",
-      "title_short": "内卷审判",
+      "title_short": "【原创术曲/重音テト】内卷审判！【青柠现视研 2025 春日晚会】",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -959,7 +2583,7 @@
     {
       "id": "work-2025-vol1-bv1k2xayxedi",
       "title": "【洛天依·言和原创曲】流星与雏菊——约定在净土之上【原创PV付】",
-      "title_short": "流星与雏菊——约定在净土之上",
+      "title_short": "【洛天依·言和原创曲】流星与雏菊——约定在净土之上【原创PV付】",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -979,7 +2603,7 @@
     {
       "id": "work-2025-vol1-bv1llqsyqeyy",
       "title": "【洛天依原创feat.乐正绫、言和】丹心落【中术大学一周年庆单品】|“丹心焚作北辰星，烽火千古铭”",
-      "title_short": "丹心落",
+      "title_short": "【洛天依原创feat.乐正绫、言和】丹心落【中术大学一周年庆单品】|“丹心焚作北辰星，烽火千古铭”",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -1000,7 +2624,7 @@
     {
       "id": "work-2025-vol1-bv1dofyekexw",
       "title": "【言和原创】玉京北斗【PV付】【2025联合拜年祭单品】",
-      "title_short": "玉京北斗",
+      "title_short": "【言和原创】玉京北斗【PV付】【2025联合拜年祭单品】",
       "type": "OC",
       "is_sp": false,
       "year": 2025,
@@ -1021,7 +2645,7 @@
     {
       "id": "work-2025-vol1-bv1zjfneqevb",
       "title": "⟪恭喜发财⟫ [洛天依] ”礼多人不怪“ [2025九重天动漫社演出部拜年祭单品]",
-      "title_short": "恭喜发财",
+      "title_short": "⟪恭喜发财⟫ [洛天依] ”礼多人不怪“ [2025九重天动漫社演出部拜年祭单品]",
       "type": "RT",
       "is_sp": false,
       "year": 2025,

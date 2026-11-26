@@ -1,17 +1,17 @@
 {
   "schema": "vocalocollege/report-index/1.0",
-  "generated_at": "2026-10-02T02:32:16.585Z",
+  "generated_at": "2026-11-26T13:02:01.146Z",
   "note": "本报告是记录，不是评比。不含院校/社团的作品数排行。",
   "years": [
     {
       "year": 2026,
       "file": "reports/2026.json",
-      "works": 95,
-      "schools": 38,
-      "clubs": 41,
+      "works": 227,
+      "schools": 72,
+      "clubs": 75,
       "vocals": 23,
-      "newSchools": 23,
-      "newClubs": 25,
+      "newSchools": 41,
+      "newClubs": 42,
       "newVocals": 11,
       "collaborations": 6,
       "sp": 3
@@ -19,12 +19,12 @@
     {
       "year": 2025,
       "file": "reports/2025.json",
-      "works": 37,
-      "schools": 20,
-      "clubs": 22,
+      "works": 125,
+      "schools": 43,
+      "clubs": 47,
       "vocals": 14,
-      "newSchools": 14,
-      "newClubs": 18,
+      "newSchools": 35,
+      "newClubs": 40,
       "newVocals": 6,
       "collaborations": 2,
       "sp": 1

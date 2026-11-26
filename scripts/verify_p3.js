@@ -156,7 +156,7 @@ section('Data center - computed numbers');
     };
   `);
 
-  ok(r.donutTotal === '155', 'donut total = 155 (got ' + r.donutTotal + ')');
+  ok(r.donutTotal === '375', 'donut total = 375 (got ' + r.donutTotal + ')');
   // .chart-legend__item 同时命中环形图图例与行内图例，故取 ≥4
   ok(r.legend.length >= 4, 'legend has >=4 entries (got ' + r.legend.length + ')');
   ok(r.legend.join('|').indexOf('原创44') >= 0, 'legend shows 原创 44');
@@ -167,7 +167,7 @@ section('Data center - computed numbers');
   // 类型表合计：OC44 RT26 VC47 IC5 DW33 合计155
   if (r.totalRow) {
     const nums = r.totalRow.filter(x => /^\d+$/.test(x.trim())).map(Number);
-    ok(nums.indexOf(155) >= 0, 'table total row contains 155 (got ' + JSON.stringify(r.totalRow) + ')');
+    ok(nums.indexOf(375) >= 0, 'table total row contains 375 (got ' + JSON.stringify(r.totalRow) + ')');
   } else ok(false, 'table total row exists');
 
   ok(r.yearLabels.indexOf('2024') >= 0 && r.yearLabels.indexOf('2025') >= 0 && r.yearLabels.indexOf('2026') >= 0,

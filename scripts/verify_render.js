@@ -76,7 +76,7 @@ for (const p of PAGES) {
     add(domOnly.includes('最新收录'), '含 LATEST WORKS 段');
     add(domOnly.includes('数据中心'), '含 DATA 段');
     add(domOnly.includes('探索'), '含 EXPLORE 段');
-    add(/stat-num">155</.test(domOnly), '作品总数 155 已渲染');
+    add(/stat-num">375</.test(domOnly), '作品总数 375 已渲染');
     add((domOnly.match(/class="stat-num"/g) || []).length >= 8, 'stat-block 已渲染出内容');
     // 往期节目：6 张期卡片
     add((domOnly.match(/class="ec"/g) || []).length >= 7, '往期节目卡片 ≥7（1 最新 + 6 列表）');

@@ -119,8 +119,44 @@
         footLeft = '';
       }
 
+      // --- 悬停提示（原生 title）：标题 / Vocal / 属性 / 社团 / 发布时间 ---
+      // 规格：DW 不使用此悬停提示（期页面 DW 走 <dw-row>；作品库混排时亦不挂 title）。
+      var tipHTML = '';
+      if (w.type !== 'DW') {
+        var tipLines = [];
+        var fullTitle = w.title || w.title_short || '';
+        tipLines.push('作品标题：' + fullTitle);
+
+        // Vocal：优先解析后的规范名，回退原文；无则不写该行
+        var vocalTxt = w._vocalLabel ||
+          (w.vocal_names_raw && w.vocal_names_raw.length ? w.vocal_names_raw.join('、') : '');
+        if (vocalTxt) tipLines.push('Vocal：' + vocalTxt);
+
+        // 属性：类型符号 + 中文名；双分类时一并列出
+        if (w.type) {
+          var typeTxt = w.type;
+          (w.type_secondary || []).forEach(function (t) { typeTxt += '/' + t; });
+          var zh = TYPE_NAME[w.type] || '';
+          if (zh) typeTxt += ' ' + zh;
+          tipLines.push('属性：' + typeTxt);
+        }
+
+        // 所属社团：无则不写该行
+        var clubTxt = w._clubLabelFull || w._clubLabel ||
+          ((w.club_names_raw || []).join('、'));
+        if (clubTxt) tipLines.push('所属社团：' + clubTxt);
+
+        // 发布时间
+        var pubTxt = w.published_at_raw
+          ? String(w.published_at_raw).slice(0, 16)
+          : (w.published_at ? String(w.published_at).replace('T', ' ').slice(0, 19) : '');
+        if (pubTxt) tipLines.push('发布时间：' + pubTxt);
+
+        tipHTML = ' title="' + esc(tipLines.join('\n')) + '"';
+      }
+
       this.innerHTML =
-        '<a class="wc__link"' + (url ? ' href="' + esc(url) + '" target="_blank" rel="noopener noreferrer"' : '') + '>' +
+        '<a class="wc__link"' + (url ? ' href="' + esc(url) + '" target="_blank" rel="noopener noreferrer"' : '') + tipHTML + '>' +
           '<span class="wc__cover">' +
             (cover
               ? '<img src="' + esc(cover) + '" alt="' + esc(w.title_short || w.title) + '" loading="lazy" decoding="async"' +

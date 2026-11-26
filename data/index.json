@@ -23,7 +23,7 @@
       "typed": 10,
       "untyped": 0,
       "sp": 0,
-      "edition_notes": 3,
+      "edition_notes": 0,
       "generation": "gen1",
       "source_file": "2024/index.html",
       "status": {
@@ -39,7 +39,7 @@
       "typed": 22,
       "untyped": 0,
       "sp": 0,
-      "edition_notes": 4,
+      "edition_notes": 1,
       "generation": "gen2",
       "source_file": "2025/index.html",
       "status": {
@@ -51,11 +51,11 @@
       "id": "2025-vol2",
       "file": "data/editions/2025-vol2.json",
       "label": "2025 高校术力口之声 Vol.2",
-      "works": 20,
-      "typed": 20,
+      "works": 74,
+      "typed": 74,
       "untyped": 0,
       "sp": 1,
-      "edition_notes": 4,
+      "edition_notes": 2,
       "generation": "gen3",
       "source_file": "2025-vol2/index.html",
       "status": {
@@ -67,11 +67,11 @@
       "id": "2026-vol1",
       "file": "data/editions/2026-vol1.json",
       "label": "2026 高校术力口之声 Vol.1",
-      "works": 23,
-      "typed": 23,
+      "works": 78,
+      "typed": 78,
       "untyped": 0,
       "sp": 1,
-      "edition_notes": 7,
+      "edition_notes": 4,
       "generation": "gen4",
       "source_file": "2026-vol1/index.html",
       "status": {
@@ -83,11 +83,11 @@
       "id": "2026-vol2",
       "file": "data/editions/2026-vol2.json",
       "label": "2026 高校术力口之声 Vol.2",
-      "works": 33,
-      "typed": 33,
+      "works": 144,
+      "typed": 144,
       "untyped": 0,
       "sp": 1,
-      "edition_notes": 6,
+      "edition_notes": 1,
       "generation": "gen5",
       "source_file": "2026-vol2/index.html",
       "status": {
@@ -103,7 +103,7 @@
       "typed": 47,
       "untyped": 0,
       "sp": 1,
-      "edition_notes": 5,
+      "edition_notes": 4,
       "generation": "gen6",
       "source_file": "2026-3/resource.csv",
       "status": {
@@ -113,8 +113,8 @@
     }
   ],
   "totals": {
-    "works": 155,
-    "typed": 155,
+    "works": 375,
+    "typed": 375,
     "untyped": 0,
     "editions": 6
   },
@@ -161,8 +161,8 @@
     "2026-vol3 为首次大批量收录 DW 的期数（33 件）；DW 在网站以粗条目形式展示"
   ],
   "coverage": {
-    "works_total": 155,
-    "works_typed": 155,
+    "works_total": 375,
+    "works_typed": 375,
     "works_untyped": 0,
     "type_coverage_ratio": 1
   },
@@ -328,10 +328,10 @@
       "title": null
     }
   ],
-  "data_updated_at": "2026-10-02",
+  "data_updated_at": "2026-11-26",
   "snapshots": {
-    "count": 3,
+    "count": 4,
     "first_date": "2026-09-28",
-    "latest": "2026-10-02"
+    "latest": "2026-11-26"
   }
 }

@@ -48,6 +48,36 @@ main { display: block; padding: var(--sp-6) 0 var(--sp-8); }
   flex-shrink: 0;
 }
 .brand:hover { text-decoration: none; }
+
+/* --- 栏目 Logo ---
+   黑白两版叠放，按主题切换透明度：浅色模式显示黑字版，深色模式显示白字版。
+   用 CSS 叠放而非 <picture>，避免切换主题时重新请求图片。
+   尺寸按 4431×925 的原始比例（约 4.79:1）等比缩放。 */
+.brand__logo {
+  position: relative;
+  display: block;
+  height: 30px;
+  width: auto;
+  aspect-ratio: 4431 / 925;
+  flex-shrink: 0;
+}
+.brand__logo img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: left center;
+  transition: opacity var(--t-fast);
+  /* 图片本身已含透明背景，无需额外处理 */
+  display: block;
+}
+/* 浅色模式：显示黑字版 */
+.brand__logo img:last-child { opacity: 0; }
+[data-theme='dark'] .brand__logo img:first-child { opacity: 0; }
+[data-theme='dark'] .brand__logo img:last-child { opacity: 1; }
+
+/* 旧文字标识（保留备用，不再默认显示） */
 .brand__mark {
   width: 26px; height: 26px;
   border-radius: var(--r-sm);
@@ -60,6 +90,17 @@ main { display: block; padding: var(--sp-6) 0 var(--sp-8); }
 }
 .brand__text { font-size: var(--fs-base); letter-spacing: 0.01em; }
 .brand__text span { color: var(--secondary); font-weight: 500; }
+
+/* 无障碍：Logo 已含可读文本时提供替代文字 */
+.brand--logo .brand__sr {
+  position: absolute;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
 
 .site-nav {
   display: flex;
@@ -208,6 +249,8 @@ main { display: block; padding: var(--sp-6) 0 var(--sp-8); }
   /* 页头在手机上更紧凑：品牌只留标记，缩小间距 */
   .site-header__inner { gap: var(--sp-2); }
   .brand__text { display: none; }
+  /* Logo 在手机上等比例缩小，保持可读但不挤占导航空间 */
+  .brand__logo { height: 24px; }
 
   .grid { gap: var(--sp-3); }
   /* 手机上两列比一列更利于浏览作品（方案第十章：优先保证作品浏览） */
